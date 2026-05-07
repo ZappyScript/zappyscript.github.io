@@ -1,0 +1,27 @@
+== Lava Foot Soup-and-Saltrice ==
+Source: Online:Lava Foot Soup-and-Saltrice (UESP raw wikitext)
+
+{{Online Recipe Summary
+|icon=Lava Foot Soup-And-Saltrice
+|type=Delicacy
+|delicacytype=Food
+|level=1
+|quality=2
+|improvement=1
+|id=112425
+|ing1=Saltrice
+|ing2=Flour
+|ing3=Potato
+|ing4=Scrib Jelly
+|skipcat4=y
+|icontype4=reagent
+|nonstandard=y
+|effects=Increase Max Stamina by 4936 and Stamina Recovery by 493 for 2 hours. These effects are scaled based on your level.
+|desc=A seasonal meal enjoyed during the New Life Festival. A good serving of this Dark Elf meal keeps the scrib on the surface of the broth.
+}}
+
+Summary:
+- Type: Food (Delicacy)
+- Quality: Green (2)
+- Effects: +4936 Max Stamina, +493 Stamina Recovery for 2 hours (scaled)
+- Ingredients: Saltrice, Flour, Potato, Scrib Jelly

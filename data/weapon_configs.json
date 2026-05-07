@@ -1,0 +1,60 @@
+{
+  "configs": {
+    "Dragonknight": {
+      "pve-stam-dps": { "front": "Dual Wield (Daggers)", "back": "Two-Handed (Greatsword)", "notes": "Current meta" },
+      "pve-mag-dps": { "front": "Dual Wield (Daggers)", "back": "Inferno Staff", "notes": "Traditional dual inferno" },
+      "pvp-brawl": { "front": "Dual Wield (Maces)", "back": "Ice Staff", "notes": "DW maces + ice staff" },
+      "pvp-burst": { "front": "Two-Handed (Greatsword)", "back": "One Hand & Shield", "notes": "2H + S&B defense" },
+      "pve-tank": { "front": "One Hand & Shield", "back": "Ice Staff", "notes": "Standard tank" },
+      "pve-healer": { "front": "Restoration Staff", "back": "Destruction Staff (Lightning)", "notes": "Standard healer" }
+    },
+    "Sorcerer": {
+      "pve-stam-dps": { "front": "Dual Wield (Daggers)", "back": "Two-Handed (Greatsword)", "notes": "Subclassing meta" },
+      "pve-mag-dps": { "front": "Dual Wield (Daggers)", "back": "Inferno Staff", "notes": "Classic dual inferno" },
+      "pvp-brawl": { "front": "Destruction Staff (Lightning)", "back": "Destruction Staff (Ice)", "notes": "Classic sorc dual destro" },
+      "pvp-burst": { "front": "Destruction Staff (Lightning)", "back": "Destruction Staff (Ice)", "notes": "Streak + burst" },
+      "pve-tank": { "front": "One Hand & Shield", "back": "Ice Staff", "notes": "Less common tank" },
+      "pve-healer": { "front": "Restoration Staff", "back": "Destruction Staff (Lightning)", "notes": "Standard healer" }
+    },
+    "Nightblade": {
+      "pve-stam-dps": { "front": "Dual Wield (Daggers)", "back": "Bow", "notes": "Classic NB. Also DW+2H" },
+      "pve-mag-dps": { "front": "Dual Wield (Daggers)", "back": "Inferno Staff", "notes": "Swallow Soul + fire blockade" },
+      "pvp-gank": { "front": "Dual Wield (Daggers)", "back": "Two-Handed (Greatsword)", "notes": "Classic gank" },
+      "pvp-brawl": { "front": "Two-Handed (Greatsword)", "back": "Bow", "notes": "2H front + Bow back" },
+      "pve-tank": { "front": "One Hand & Shield", "back": "Ice Staff", "notes": "Uncommon tank" },
+      "pve-healer": { "front": "Restoration Staff", "back": "Destruction Staff (Ice)", "notes": "Frost procs" }
+    },
+    "Templar": {
+      "pve-stam-dps": { "front": "Dual Wield (Daggers)", "back": "Two-Handed (Greatsword)", "notes": "Current meta" },
+      "pve-mag-dps": { "front": "Dual Wield (Daggers)", "back": "Inferno Staff", "notes": "Traditional" },
+      "pvp-brawl": { "front": "Dual Wield (Maces)", "back": "Ice Staff", "notes": "DW maces + ice staff" },
+      "pvp-burst": { "front": "Two-Handed (Greatsword)", "back": "One Hand & Shield", "notes": "2H + S&B" },
+      "pve-tank": { "front": "One Hand & Shield", "back": "Ice Staff", "notes": "Standard" },
+      "pve-healer": { "front": "Restoration Staff", "back": "Destruction Staff (Inferno)", "notes": "Premier healer" }
+    },
+    "Warden": {
+      "pve-stam-dps": { "front": "Dual Wield (Daggers)", "back": "Two-Handed (Greatsword)", "notes": "Current meta" },
+      "pve-mag-dps": { "front": "Dual Wield (Daggers)", "back": "Inferno Staff", "notes": "Traditional" },
+      "pvp-brawl": { "front": "Dual Wield (Maces)", "back": "One Hand & Shield", "notes": "DW maces + S&B" },
+      "pvp-burst": { "front": "Two-Handed (Greatsword)", "back": "Bow", "notes": "Sub Assault + 2H" },
+      "pve-tank": { "front": "Ice Staff", "back": "Ice Staff", "notes": "UNIQUE double frost staff" },
+      "pve-healer": { "front": "Restoration Staff", "back": "Destruction Staff (Ice)", "notes": "Standard healer" }
+    },
+    "Necromancer": {
+      "pve-stam-dps": { "front": "Dual Wield (Daggers)", "back": "Two-Handed (Greatsword)", "notes": "Current meta" },
+      "pve-mag-dps": { "front": "Dual Wield (Daggers)", "back": "Inferno Staff", "notes": "Traditional" },
+      "pvp-brawl": { "front": "Destruction Staff (Lightning)", "back": "One Hand & Shield", "notes": "Destro + S&B" },
+      "pvp-burst": { "front": "Dual Wield (Daggers)", "back": "Two-Handed (Greatsword)", "notes": "Stam necro burst" },
+      "pve-tank": { "front": "One Hand & Shield", "back": "Ice Staff", "notes": "Standard" },
+      "pve-healer": { "front": "Restoration Staff", "back": "Destruction Staff (Ice)", "notes": "Ice for Brittle/Maim" }
+    },
+    "Arcanist": {
+      "pve-stam-dps": { "front": "Dual Wield (Daggers)", "back": "Two-Handed (Greatsword)", "notes": "Current meta" },
+      "pve-mag-dps": { "front": "Dual Wield (Daggers)", "back": "Inferno Staff", "notes": "Crux front, blockade back" },
+      "pvp-brawl": { "front": "Dual Wield (Maces)", "back": "Destruction Staff (Ice)", "notes": "DW maces + ice staff" },
+      "pvp-burst": { "front": "Dual Wield (Daggers)", "back": "Two-Handed (Greatsword)", "notes": "Fatecarver combos" },
+      "pve-tank": { "front": "One Hand & Shield", "back": "Ice Staff", "notes": "Standard" },
+      "pve-healer": { "front": "Restoration Staff", "back": "Destruction Staff (Inferno)", "notes": "Standard healer" }
+    }
+  }
+}

@@ -1,0 +1,75 @@
+== Potions Overview ==
+Source: Online:Potions (UESP raw wikitext)
+
+Potions of various types can be found in many places, for sale by general Merchants, in containers, in Alchemy Bottles loose on tables, etc., and on the corpses of your slain enemies.
+
+== Generic Potions ==
+
+=== Health Potions ===
+In addition to immediately restoring your Health, these will also grant Major Fortitude, which increases your Health Regeneration by 20% for the duration.
+
+Level scaling (CP160 max values):
+- Essence of Health (CP150-160): Restores 6684 Health, 22.1-22.4s duration
+
+=== Magicka Potions ===
+In addition to immediately restoring your Magicka, these will also grant Major Intellect, which increases your Magicka Regeneration by 20% for the duration.
+
+Level scaling (CP160 max values):
+- Essence of Magicka (CP150-160): Restores 6066 Magicka, 22.1-22.4s duration
+
+=== Stamina Potions ===
+In addition to immediately restoring your Stamina, these will also grant Major Endurance, which increases your Stamina Regeneration by 20% for the duration.
+
+Level scaling (CP160 max values):
+- Essence of Stamina (CP150-160): Restores 6066 Stamina, 22.1-22.4s duration
+
+== Alliance Potions (Cyrodiil, purchased with Alliance Points) ==
+
+=== Alliance Health Draught ===
+Similar to generic Health Potions but longer duration + immunity to knockback and disabling effects.
+CP160: 6684 Health, 31.4s duration, 11.2s immunity
+
+=== Alliance Spell Draught ===
+Similar to generic Magicka Potions but longer duration + Major Sorcery (20% Spell Damage increase).
+CP160: 6066 Magicka, 31.4s duration
+
+=== Alliance Battle Draught ===
+Similar to generic Stamina Potions but longer duration + Major Brutality (20% Weapon Damage increase).
+CP160: 6066 Stamina, 31.4s duration
+
+== Crown Store Potions ==
+
+| Potion                           | Effects                                                                                                           |
+|----------------------------------|-------------------------------------------------------------------------------------------------------------------|
+| Crown Health Potion              | Restore 7526 Health. Major Fortitude (+30% Health Regen) for 36.3s. (45s cooldown)                                |
+| Crown Magicka Potion             | Restore 6796 Magicka. Major Intellect (+30% Magicka Regen) for 36.3s. (45s cooldown)                             |
+| Crown Stamina Potion             | Restore 6796 Stamina. Major Endurance (+30% Stamina Regen) for 36.3s. (45s cooldown)                             |
+| Gold Coast Survivor Elixir       | Restore 8369 Health. Major Fortitude +30% 36.3s. Invisibility + Unstoppable 8s. (45s cooldown)                    |
+| Gold Coast Spellcaster Elixir    | Restore 7582 Magicka. Major Intellect +30% 36.3s. Major Sorcery +20% SD, Major Prophecy +2629 SC 36.3s. (45s cd) |
+| Gold Coast Warrior Elixir        | Restore 7582 Stamina. Major Endurance +30% 36.3s. Major Brutality +20% WD, Major Savagery +2629 WC 36.3s. (45s cd)|
+| Crown Tri-Restoration Potion     | Restore 8369 Health, 7582 Magicka, 7582 Stamina. Major Fortitude/Intellect/Endurance +30% 36.3s. (45s cd)         |
+| Gold Coast Swift Survivor Elixir | Restore 8369 Health. Major Fortitude +30% 36.3s. Major Expedition +30% MS 10.5s. Unstoppable 8s. (45s cd)         |
+| Crown Invisibility Potion        | Disappear from sight for 11.5 seconds. (45s cooldown)                                                             |
+
+== Rogue's Potions ==
+Found in Thieves Troves, from Shadowy Supplier, or Dark Brotherhood Reward Satchels.
+
+=== Roguish Escape Draught ===
+Generic Stamina potion + Major Expedition (+30% Movement Speed) for duration.
+CP160: 6066 Stamina, 22.4s duration
+
+=== Roguish Stealth Draught ===
+Generic Stamina potion + Invisibility for about half the total duration.
+CP160: 6066 Stamina, 22.4s duration, 11.2s invisibility
+
+== Quest Potions ==
+| Potion                        | Effects                                                                                    |
+|-------------------------------|--------------------------------------------------------------------------------------------|
+| Cyan Tincture                 | Restore Magicka. Major Intellect +20% Regen. Major Sorcery +20% Spell Damage.              |
+| Glowing Cyan Tincture         | Restore Magicka. Major Intellect. Major Sorcery +20% SD. Major Prophecy +2191 SC.           |
+| Glowing Green Tincture        | Restore Stamina. Major Endurance. Major Brutality +20% WD. Major Savagery +2191 WC.         |
+| Green Tincture                | Restore Stamina. Major Endurance. Major Brutality +20% WD.                                   |
+| Heavy Red Tincture            | Restore Health. Major Fortitude. Immune to knockback/disabling effects.                      |
+| Orange Tincture               | Increase Stealth Detection by 20 meters.                                                     |
+| Shifting Violet Tincture      | Vanish. Major Expedition +30% Movement Speed.                                                |
+| White Tincture (Tri-stat)     | Restore Health/Magicka/Stamina. Major Fortitude/Intellect/Endurance.                         |

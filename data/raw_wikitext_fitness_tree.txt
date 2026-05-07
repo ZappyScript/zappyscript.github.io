@@ -1,0 +1,132 @@
+== Raw Wikitext: Online:Fitness (Champion Red Tree) ==
+
+== [[ON:Fitness|Fitness]] ==
+The Fitness tree grants you perks related to reducing, avoiding and mitigating damage.
+{| class="wikitable" style="width:75%"
+|-
+! colspan=2 | Base Perks !! Effect !! Cost per Stage !! Stages
+|-
+|[[File:ON-champion-Star 02.png|40px]]||'''[[ON:Tumbling|Tumbling]]'''||Reduces the cost of Roll Dodge by 120 Stamina per stage.||style="text-align:center"|15||style="text-align:center"|2
+|-
+|[[File:ON-champion-Star 02.png|40px]]||'''[[ON:Sprinter|Sprinter]]'''||Reduces the cost of Sprint by 20 Stamina per stage.||style="text-align:center"|10||style="text-align:center"|2
+|-
+|[[File:ON-champion-Star 02.png|40px]]||'''[[ON:Tireless Guardian|Tireless Guardian]]'''||Reduces the cost of Block by 20 Stamina per stage.||style="text-align:center"|10||style="text-align:center"|2
+|}
+{| class="wikitable" style="width:75%"
+|-
+! colspan=2 | Base Active Perks !! Effect !! Cost per Stage !! Stages
+|-
+|[[File:ON-champion-Star 01.png|40px]]||'''[[ON:Boundless Vitality|Boundless Vitality]]'''||Grants 28 Max Health per stage.||style="text-align:center"|1||style="text-align:center"|50
+|-
+|[[File:ON-champion-Star 01.png|40px]]||'''[[ON:Fortified|Fortified]]'''||Grants 34.6 Armor per stage.||style="text-align:center"|1||style="text-align:center"|50
+|-
+|[[File:ON-champion-Star 01.png|40px]]||'''[[ON:Rejuvenation|Rejuvenation]]'''||Grants 1.8 Health, Magicka and Stamina recovery per stage.||style="text-align:center"|1||style="text-align:center"|50
+|}
+{| class="wikitable" style="width:75%"
+|-
+! colspan=2 | Passive Perks !! Effect !! Cost per Stage !! Stages
+|-
+|[[File:ON-champion-Star 02.png|40px]]||'''[[ON:Defiance (champion)|Defiance]]'''||Reduces the cost of Break Free by 110 Stamina per stage.||style="text-align:center"|10||style="text-align:center"|2
+|-
+|[[File:ON-champion-Star 02.png|40px]]||'''[[ON:Hero's Vigor|Hero's Vigor]]'''||Grants 280 Max Health per stage.||style="text-align:center"|10||style="text-align:center"|2
+|-
+|[[File:ON-champion-Star 02.png|40px]]||'''[[ON:Piercing Gaze|Piercing Gaze]]'''||Increases your Stealth Detection by 1 meter per stage.||style="text-align:center"|10||style="text-align:center"|3
+|-
+|[[File:ON-champion-Star 02.png|40px]]||'''[[ON:Tempered Soul|Tempered Soul]]'''||Return to life after resurrection with 5% more resources per stage.||style="text-align:center"|25||style="text-align:center"|2
+|-
+|[[File:ON-champion-Star 02.png|40px]]||'''[[ON:Fortification|Fortification]]'''||Increases the amount of damage you can block by 2% per stage.||style="text-align:center"|15||style="text-align:center"|2
+|-
+|[[File:ON-champion-Star 02.png|40px]]||'''[[ON:Savage Defense|Savage Defense]]'''||Reduces the cost of Bash by 45 Stamina per stage.||style="text-align:center"|15||style="text-align:center"|2
+|-
+|[[File:ON-champion-Star 02.png|40px]]||'''[[ON:Bashing Brutality|Bashing Brutality]]'''||Increases your Bash damage by 60 per stage.||style="text-align:center"|10||style="text-align:center"|2
+|}
+{| class="wikitable" style="width:75%"
+|-
+! colspan=2 | Active Perks !! Effect !! Cost per Stage !! Stages
+|-
+|[[File:ON-champion-Star 01.png|40px]]||'''[[ON:Hardened|Hardened]]'''||Increases the duration of Crowd Control Immunity by 3% per stage.||style="text-align:center"|10||style="text-align:center"|5
+|-
+|[[File:ON-champion-Star 01.png|40px]]||'''[[ON:Peace of Mind|Peace of Mind]]'''||Increases Magicka and Health Recovery while under the effects of Crowd Control Immunity by 40 per stage.||style="text-align:center"|10||style="text-align:center"|5
+|-
+|[[File:ON-champion-Star 01.png|40px]]||'''[[ON:Slippery|Slippery]]'''||When you are affected by a disabling effect, you automatically Break Free for no cost. After using this effect, you become Winded and cannot trigger this effect or others like it for 21 seconds.||style="text-align:center"|50||style="text-align:center"|1
+|-
+|[[File:ON-champion-Star 01.png|40px]]||'''[[ON:Unchained|Unchained]]'''||When you use Break Free, the cost of your next Stamina ability used within 5 seconds is reduced by 11% per stage.||style="text-align:center"|10||style="text-align:center"|5
+|-
+|[[File:ON-champion-Star 01.png|40px]]||'''[[ON:Juggernaut (champion)|Juggernaut]]'''||While under the effects of Crowd Control Immunity, you take 2% less damage per stage.||style="text-align:center"|10||style="text-align:center"|5
+|-
+|[[File:ON-champion-Star 01.png|40px]]||'''[[ON:Expert Evasion|Expert Evasion]]'''||Your next Roll Dodge is free of cost. After consuming this effect, you cannot gain it again for 30 seconds.||style="text-align:center"|50||style="text-align:center"|1
+|-
+|[[File:ON-champion-Star 01.png|40px]]||'''[[ON:Rousing Speed|Rousing Speed]]'''||Reduces the cost of Sprint by 50 Stamina per stage, while under the effects of Crowd Control Immunity.||style="text-align:center"|10||style="text-align:center"|5
+|-
+|[[File:ON-champion-Star 01.png|40px]]||'''[[ON:Survival Instincts|Survival Instincts]]'''||While afflicted with a Status Effect, your core combat skills cost 5% less per stage.||style="text-align:center"|10||style="text-align:center"|5
+|-
+|[[File:ON-champion-Star 02.png|40px]]||'''[[ON:Spirit Mastery|Spirit Mastery]]'''||Decreases the time it takes to resurrect an ally by 33%.||style="text-align:center"|50||style="text-align:center"|1
+|-
+|[[File:ON-champion-Star 01.png|40px]]||'''[[ON:Shield Master|Shield Master]]'''||Reduces the cost of your damage shield abilities by 2% per stage.||style="text-align:center"|10||style="text-align:center"|5
+|-
+|[[File:ON-champion-Star 01.png|40px]]||'''[[ON:Bastion|Bastion]]'''||Increases the effectiveness of your damage shields and damage against shielded enemies by 3% per stage.||style="text-align:center"|10||style="text-align:center"|5
+|-
+|[[File:ON-champion-Star 01.png|40px]]||'''[[ON:Arcane Alacrity|Arcane Alacrity]]'''||While under the effects of a damage shield your dodge roll costs 160 less stamina per stage.||style="text-align:center"|10||style="text-align:center"|5
+|-
+|[[File:ON-champion-Star 01.png|40px]]||'''[[ON:Strategic Reserve|Strategic Reserve]]'''||Gain 30 Health Recovery for every 10 Ultimate you have.||style="text-align:center"|50||style="text-align:center"|1
+|-
+|[[File:ON-champion-Star 01.png|40px]]||'''[[ON:Siphoning Spells|Siphoning Spells]]'''||Restore 300 Magicka per stage, whenever you kill an enemy.||style="text-align:center"|10||style="text-align:center"|5
+|-
+|[[File:ON-champion-Star 01.png|40px]]||'''[[ON:Bloody Renewal|Bloody Renewal]]'''||Restore 300 Stamina per stage, whenever you kill an enemy.||style="text-align:center"|10||style="text-align:center"|5
+|-
+|[[File:ON-champion-Star 01.png|40px]]||'''[[ON:On Guard|On Guard]]'''||While under the effects of Crowd Control Immunity, increases the amount of damage you block by 2% per stage.||style="text-align:center"|10||style="text-align:center"|5
+|}
+
+=== Subconstellation: Survivor's Spite ===
+{| class="wikitable" style="width:75%"
+|-
+! colspan=2 | Passive Perks !! Effect !! Cost per Stage !! Stages
+|-
+|[[File:ON-champion-Star 02.png|40px]]||'''[[ON:Mystic Tenacity|Mystic Tenacity]]'''||Reduces the duration of Elemental Status Effects applied to you by 5% per stage||style="text-align:center"|10||style="text-align:center"|5
+|}
+{| class="wikitable" style="width:75%"
+|-
+! colspan=2 | Active Perks !! Effect !! Cost per Stage !! Stages
+|-
+|[[File:ON-champion-Star 01.png|40px]]||'''[[ON:Pain's Refuge|Pain's Refuge]]'''||Reduces your damage taken by 1% per negative effect active on you, up to a maximum of 20%||style="text-align:center"|50||style="text-align:center"|1
+|-
+|[[File:ON-champion-Star 01.png|40px]]||'''[[ON:Sustained by Suffering|Sustained by Suffering]]'''||Increases your Health, Magicka, and Stamina Recovery by 30 per stage while under the effects of a negative effect.||style="text-align:center"|10||style="text-align:center"|5
+|-
+|[[File:ON-champion-Star 01.png|40px]]||'''[[ON:Relentlessness|Relentlessness]]'''||Being Stunned or Feared causes you to gain Major Protection for 3 seconds, reducing your damage taken by 10%.||style="text-align:center"|50||style="text-align:center"|1
+|}
+
+=== Subconstellation: Wind Chaser ===
+{| class="wikitable" style="width:75%"
+|-
+! colspan=2 | Passive Perks !! Effect !! Cost per Stage !! Stages
+|-
+|[[File:ON-champion-Star 02.png|40px]]||'''[[ON:Hasty|Hasty]]'''||Increases your movement speed when Sprinting by 2% per stage.||style="text-align:center"|8||style="text-align:center"|2
+|}
+{| class="wikitable" style="width:75%"
+|-
+! colspan=2 | Active Perks !! Effect !! Cost per Stage !! Stages
+|-
+|[[File:ON-champion-Star 01.png|40px]]||'''[[ON:Refreshing Stride|Refreshing Stride]]'''||While Sprinting you gain 100 Health and Magicka Recovery per stage.||style="text-align:center"|10||style="text-align:center"|5
+|-
+|[[File:ON-champion-Star 01.png|40px]]||'''[[ON:Thrill of the Hunt|Thrill of the Hunt]]'''||Whenever you kill an enemy you gain Major Expedition for 3 seconds per stage, increasing your Movement Speed by 30%.||style="text-align:center"|25||style="text-align:center"|2
+|-
+|[[File:ON-champion-Star 01.png|40px]]||'''[[ON:Celerity|Celerity]]'''||Increases your Movement Speed by 2% per stage.||style="text-align:center"|10||style="text-align:center"|5
+|}
+
+=== Subconstellation: Walking Fortress ===
+{| class="wikitable" style="width:75%"
+|-
+! colspan=2 | Passive Perks !! Effect !! Cost per Stage !! Stages
+|-
+|[[File:ON-champion-Star 02.png|40px]]||'''[[ON:Nimble Protector|Nimble Protector]]'''||Increases your Movement Speed while Bracing by 3% per stage.||style="text-align:center"|3||style="text-align:center"|2
+|}
+{| class="wikitable" style="width:75%"
+|-
+! colspan=2 | Active Perks !! Effect !! Cost per Stage !! Stages
+|-
+|[[File:ON-champion-Star 01.png|40px]]||'''[[ON:Ward Master|Ward Master]]'''||Reduces your damage taken by 2% per stage while Blocking and under the effects of a Damage Shield.||style="text-align:center"|10||style="text-align:center"|5
+|-
+|[[File:ON-champion-Star 01.png|40px]]||'''[[ON:Soothing Shield|Soothing Shield]]'''||When you successfully block and attack you have a 15% chance to restore 151 Health per stage.||style="text-align:center"|10||style="text-align:center"|5
+|-
+|[[File:ON-champion-Star 01.png|40px]]||'''[[ON:Bracing Anchor|Bracing Anchor]]'''||While in combat, increase the amount of damage you can block by 4% per stage, but reduces your Movement Speed by 16% at all stages.||style="text-align:center"|10||style="text-align:center"|5
+|}

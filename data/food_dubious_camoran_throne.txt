@@ -1,0 +1,32 @@
+== Dubious Camoran Throne ==
+Source: Online:Dubious Camoran Throne (UESP raw wikitext)
+
+{{Online Recipe Summary
+|icon=Dubious Camoran Throne
+|type=Delicacy
+|delicacytype=Beverage
+|level=1
+|quality=3
+|improvement=1
+|id=120763
+|ing1=White Meat
+|ing2=Beetle Scuttle
+|qty2=3
+|skipcat2=y
+|icontype2=reagent
+|ing3=Insect Parts
+|skipcat3=y
+|icontype3=lure
+|ing4=Guts
+|skipcat4=y
+|icontype4=lure
+|nonstandard=y
+|effects=Increase Stamina Recovery by 315 and Max Stamina by 2856 and Max Health by 3094 for 2 hours. These effects are scaled based on your level.
+|desc=A dessert cocktail of jagga, rotmeth, and sweetbread puree.  Definitely Green Pact Compliant.
+}}
+
+Summary:
+- Type: Beverage (Delicacy)
+- Quality: Blue (3)
+- Effects: +315 Stamina Recovery, +2856 Max Stamina, +3094 Max Health for 2 hours (scaled)
+- Ingredients: White Meat, Beetle Scuttle (x3), Insect Parts, Guts

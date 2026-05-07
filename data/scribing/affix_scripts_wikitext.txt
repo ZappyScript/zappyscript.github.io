@@ -1,0 +1,788 @@
+======== Online:Berserk ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-tertiary-Berserk.png|right]]
+
+'''Berserk''' is an Affix Script used in [[ON:Scribing|Scribing]].  It can be earned by completing [[ON:Undaunted|Undaunted]] daily delve quests, DLC daily incursion quests, or daily district quests in the [[ON:Imperial City|Imperial City]].  Or it may be purchased from [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|The Scholarium]] for {{ESO Price|20,000}} ({{ESO Price|4,000}}) or [[ON:Filer Ool|Filer Ool]] in the [[ON:Infinite Archive|Infinite Archive]] for {{ESO AF|10,000}} ({{ESO AF|2,000}}).  (The prices are lower if another character has already learned the script.)
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Smash}}||Smash
+|Grants you [[ON:Minor Berserk|Minor Berserk]] for 20 seconds, increasing damage done by 5%.
+|-
+|{{ESO Grimoire Icon|Traveling Knife}}||Traveling Knife
+|Grants you [[ON:Minor Berserk|Minor Berserk]] for 20 seconds, increasing damage done by 5%.
+|-
+|{{ESO Grimoire Icon|Banner Bearer}}||Banner Bearer
+|Grants [[ON:Minor Berserk|Minor Berserk]], increasing damage done by 5%.
+|}
+
+==Notes==
+*The only identifiable [[Lore:Daedric Alphabet|Daedric text]] on the script is simply the letter "B".
+
+{{Online_Scribing}}
+[[Category:Online-Affix Scripts]]
+
+======== Online:Breach (script) ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-tertiary-Breach.png|right]]
+
+'''Breach''' is an Affix Script used in [[ON:Scribing|Scribing]].  It is earned for free during [[ON:The Second Era of Scribing|The Second Era of Scribing]] quest.
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Mender's Bond}}||Mender's Bond
+|Afflicts [[ON:Minor Breach|Minor Breach]] to enemies in the link for 10 seconds, reducing {{ESO Resistance Link|Physical|||y}} and {{ESO Resistance Link|Spell}} by 2974.
+|-
+|rowspan=2|{{ESO Grimoire Icon|Smash}}||rowspan=2|Smash
+|Afflicts enemies with [[ON:Minor Breach|Minor Breach]] for 20 seconds, reducing {{ESO Resistance Link|Physical|||y}} and {{ESO Resistance Link|Spell}} by 2974.
+|-
+!''{{FC|red|Incompatible with Warding Smash and Healing Smash}}''
+|-
+|rowspan=2|{{ESO Grimoire Icon|Wield Soul}}||rowspan=2|Wield Soul
+|Afflicts the enemy with [[ON:Major Breach|Major Breach]] for 10 seconds, reducing {{ESO Resistance Link|Physical|||y}} and {{ESO Resistance Link|Spell}} by 5948.
+|-
+!''{{FC|red|Incompatible with Warding Soul and Healing Soul}}''
+|-
+|rowspan=2|{{ESO Grimoire Icon|Soul Burst}}||rowspan=2|Soul Burst
+|Afflicts enemies with [[ON:Minor Breach|Minor Breach]] for 20 seconds, reducing {{ESO Resistance Link|Physical|||y}} and {{ESO Resistance Link|Spell}} by 2974.
+|-
+!''{{FC|red|Incompatible with Warding Burst and Healing Burst}}''
+|-
+|rowspan=2|{{ESO Grimoire Icon|Torchbearer}}||rowspan=2|Torchbearer
+|Afflicts [[ON:Minor Breach|Minor Breach]] for 20 seconds with each sweep, reducing {{ESO Resistance Link|Physical|||y}} and {{ESO Resistance Link|Spell}} by 2974.
+|-
+!''{{FC|red|Incompatible with Heroic Torch and Healing Torch}}''
+|-
+|rowspan=2|{{ESO Grimoire Icon|Ulfsild's Contingency}}||rowspan=2|Ulfsild's Contingency
+|Afflicts [[ON:Minor Breach|Minor Breach]] for 22 seconds, reducing {{ESO Resistance Link|Physical|||y}} and {{ESO Resistance Link|Spell}} by 2974.
+|-
+!''{{FC|red|Incompatible with Warding Contingency and Healing Contingency}}''<sup>†</sup>
+|}
+<sup>†</sup>All Affix scripts are compatible with Ulfsild's Contingency if using the "Growing Impact" Signature Script.
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Breach".
+
+{{Online_Scribing}}
+[[Category:Online-Affix Scripts]]
+
+======== Online:Brittle ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-tertiary-Brittle.png|right]]
+
+'''Brittle''' is an Affix Script used in [[ON:Scribing|Scribing]].  It can be earned by completing [[ON:Undaunted|Undaunted]] daily delve quests, DLC daily incursion quests, or daily district quests in the [[ON:Imperial City|Imperial City]].  Or it may be purchased from [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|The Scholarium]] for {{ESO Price|20,000}} ({{ESO Price|4,000}}) or [[ON:Filer Ool|Filer Ool]] in the [[ON:Infinite Archive|Infinite Archive]] for {{ESO AF|10,000}} ({{ESO AF|2,000}}).  (The prices are lower if another character has already learned the script.)
+
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Elemental Explosion}}||Elemental Explosion
+|Afflicts enemies with [[ON:Minor Brittle|Minor Brittle]] for 20 seconds, increasing their [[ON:Critical Damage|Critical Damage]] taken by 10%.
+|-
+|{{ESO Grimoire Icon|Mender's Bond}}||Mender's Bond
+|Afflicts [[ON:Minor Brittle|Minor Brittle]] to enemies in the link for 10 seconds, increasing their [[ON:Critical Damage|Critical Damage]] taken by 10%.
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Brittle".
+
+{{Online_Scribing}}
+[[Category:Online-Affix Scripts]]
+
+======== Online:Brutality and Sorcery ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-tertiary-Brutality_Sorcery.png|right]]
+
+'''Brutality and Sorcery''' is an Affix Script used in [[ON:Scribing|Scribing]].  It can be earned by completing [[ON:Undaunted|Undaunted]] daily delve quests, DLC daily incursion quests, or daily district quests in the [[ON:Imperial City|Imperial City]].  Or it may sometimes be purchased from [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|The Scholarium]] for {{ESO Price|20,000}} ({{ESO Price|4,000}}) or [[ON:Filer Ool|Filer Ool]] in the [[ON:Infinite Archive|Infinite Archive]] for {{ESO AF|10,000}} ({{ESO AF|2,000}}), depending on if the vendor has it available during their weekly rotation.  (The prices are lower if another character has already learned the script.)
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Elemental Explosion}}||Elemental Explosion
+|If an enemy was hit, grants you [[ON:Major Brutality|Major Brutality]] and [[ON:Major Sorcery|Major Sorcery]] for 20 seconds, increasing [[ON:Weapon Damage|Weapon]] and [[ON:Spell Damage|Spell Damage]] by 20%.
+|-
+|{{ESO Grimoire Icon|Wield Soul}}||Wield Soul
+|Grants [[ON:Major Brutality|Major Brutality]] and [[ON:Major Sorcery|Major Sorcery]] for 10 seconds, increasing [[ON:Weapon Damage|Weapon]] and [[ON:Spell Damage|Spell Damage]] by 20%.
+|-
+|{{ESO Grimoire Icon|Banner Bearer}}||Banner Bearer
+|Grants [[ON:Major Brutality|Major Brutality]] and [[ON:Major Sorcery|Major Sorcery]], increasing [[ON:Weapon Damage|Weapon]] and [[ON:Spell Damage|Spell Damage]] by 20%.
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Brutal Sorcery".
+
+{{Online_Scribing}}
+[[Category:Online-Affix Scripts]]
+
+======== Online:Courage ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-tertiary-Courage.png|right]]
+
+'''Courage''' is an Affix Script used in [[ON:Scribing|Scribing]].  It can be earned by completing [[ON:Undaunted|Undaunted]] daily delve quests, DLC daily incursion quests, or daily district quests in the [[ON:Imperial City|Imperial City]].  Or it may be purchased from [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|The Scholarium]] for {{ESO Price|20,000}} ({{ESO Price|4,000}}) or [[ON:Filer Ool|Filer Ool]] in the [[ON:Infinite Archive|Infinite Archive]] for {{ESO AF|10,000}} ({{ESO AF|2,000}}).  (The prices are lower if another character has already learned the script.)
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Mender's Bond}}||Mender's Bond
+|Grants [[ON:Minor Courage|Minor Courage]] to the ally and allies in the link for 10 seconds, increasing [[ON:Weapon Damage|Weapon]] and [[ON:Spell Damage|Spell Damage]] by 215.
+|-
+|{{ESO Grimoire Icon|Soul Burst}}||Soul Burst
+|Grants [[ON:Minor Courage|Minor Courage]] for 20 seconds, increasing [[ON:Weapon Damage|Weapon]] and [[ON:Spell Damage|Spell Damage]] by 215.
+|-
+|{{ESO Grimoire Icon|Banner Bearer}}||Banner Bearer
+|Grants [[ON:Minor Courage|Minor Courage]], increasing [[ON:Weapon Damage|Weapon]] and [[ON:Spell Damage|Spell Damage]] by 215.
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Cou", but is cut off before the remainder of the word, presumably "Courage".
+
+{{Online_Scribing}}
+[[Category:Online-Affix Scripts]]
+
+======== Online:Cowardice (script) ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-tertiary-Cowardice.png|right]]
+
+'''Cowardice''' is an Affix Script used in [[ON:Scribing|Scribing]].  It can be earned by completing [[ON:Undaunted|Undaunted]] daily delve quests, DLC daily incursion quests, or daily district quests in the [[ON:Imperial City|Imperial City]].  Or it may be purchased from [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|The Scholarium]] for {{ESO Price|20,000}} ({{ESO Price|4,000}}) or [[ON:Filer Ool|Filer Ool]] in the [[ON:Infinite Archive|Infinite Archive]] for {{ESO AF|10,000}} ({{ESO AF|2,000}}).  (The prices are lower if another character has already learned the script.)
+
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Elemental Explosion}}||Elemental Explosion
+|Afflicts enemies with [[ON:Minor Cowardice|Minor Cowardice]] for 20 seconds, reducing [[ON:Weapon Damage|Weapon]] and [[ON:Spell Damage|Spell Damage]] by 215.
+|-
+|{{ESO Grimoire Icon|Shield Throw}}||Shield Throw
+|Afflicts the enemy with [[ON:Major Cowardice|Major Cowardice]] for 10 seconds, reducing [[ON:Weapon Damage|Weapon]] and [[ON:Spell Damage|Spell Damage]] by 430.
+|-
+|rowspan=2|{{ESO Grimoire Icon|Wield Soul}}||rowspan=2|Wield Soul
+|Afflicts the enemy with [[ON:Major Cowardice|Major Cowardice]] for 10 seconds, reducing [[ON:Weapon Damage|Weapon]] and [[ON:Spell Damage|Spell Damage]] by 430.
+|-
+!''{{FC|red|Incompatible with Warding Soul and Healing Soul}}''
+|-
+|rowspan=2|{{ESO Grimoire Icon|Torchbearer}}||rowspan=2|Torchbearer
+|Afflicts enemies with [[ON:Minor Cowardice|Minor Cowardice]] for 20 seconds with each sweep, reducing [[ON:Weapon Damage|Weapon]] and [[ON:Spell Damage|Spell Damage]] by 215.
+|-
+!''{{FC|red|Incompatible with Heroic Torch and Healing Torch}}''
+|-
+|{{ESO Grimoire Icon|Trample}}||Trample
+|Afflicts enemies with [[ON:Minor Cowardice|Minor Cowardice]] for 20 seconds, reducing [[ON:Weapon Damage|Weapon]] and [[ON:Spell Damage|Spell Damage]] by 215.
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Fear".
+
+{{Online_Scribing}}
+[[Category:Online-Affix Scripts]]
+
+======== Online:Defile (script) ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-tertiary-Defile.png|right]]
+
+'''Defile''' is an Affix Script used in [[ON:Scribing|Scribing]].  It can be earned by completing [[ON:Undaunted|Undaunted]] daily delve quests, DLC daily incursion quests, or daily district quests in the [[ON:Imperial City|Imperial City]].  Or it may be purchased from [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|The Scholarium]] for {{ESO Price|20,000}} ({{ESO Price|4,000}}) or [[ON:Filer Ool|Filer Ool]] in the [[ON:Infinite Archive|Infinite Archive]] for {{ESO AF|10,000}} ({{ESO AF|2,000}}).  (The prices are lower if another character has already learned the script.)
+
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Elemental Explosion}}||Elemental Explosion
+|Afflicts enemies with [[ON:Minor Defile|Minor Defile]], which reduces [[ON:Healing Received|healing received]] and [[ON:Damage Shield|damage shield]] strength by 6% for 20 seconds.
+|-
+|rowspan=2|{{ESO Grimoire Icon|Wield Soul}}||rowspan=2|Wield Soul
+|Afflicts the enemy with [[ON:Major Defile|Major Defile]], which reduces [[ON:Healing Received|healing received]] and [[ON:Damage Shield|damage shield]] strength by 12% for 10 seconds.
+|-
+!''{{FC|red|Incompatible with Warding Soul and Healing Soul}}''
+|-
+|{{ESO Grimoire Icon|Trample}}||Trample
+|Afflicts enemies with [[ON:Minor Defile|Minor Defile]], which reduces [[ON:Healing Received|healing received]] and [[ON:Damage Shield|damage shield]] strength by 6% for 20 seconds.
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "? Healing". (The first word is illegible.)
+
+{{Online_Scribing}}
+[[Category:Online-Affix Scripts]]
+
+======== Online:Empower (script) ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-tertiary-Empower.png|right]]
+
+'''Empower''' is an Affix Script used in [[ON:Scribing|Scribing]].  It can be earned by completing [[ON:Undaunted|Undaunted]] daily delve quests, DLC daily incursion quests, or daily district quests in the [[ON:Imperial City|Imperial City]].  Or it may be purchased from [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|The Scholarium]] for {{ESO Price|20,000}} ({{ESO Price|4,000}}) or [[ON:Filer Ool|Filer Ool]] in the [[ON:Infinite Archive|Infinite Archive]] for {{ESO AF|10,000}} ({{ESO AF|2,000}}).  (The prices are lower if another character has already learned the script.)
+
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Mender's Bond}}||Mender's Bond
+|Grants [[ON:Empower|Empower]] to the ally and allies in the link for 10 seconds, increasing the damage of [[ON:Heavy Attack|Heavy Attack]]s against monsters by 70%.
+|-
+|{{ESO Grimoire Icon|Wield Soul}}||Wield Soul
+|Grants [[ON:Empower|Empower]] for 10 seconds, increasing the damage of [[ON:Heavy Attack|Heavy Attack]]s against monsters by 70%.
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads simply "Big".
+
+{{Online_Scribing}}
+[[Category:Online-Affix Scripts]]
+
+======== Online:Enervation (script) ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-tertiary-Enervation.png|right]]
+
+'''Enervation''' is an Affix Script used in [[ON:Scribing|Scribing]].  It can be earned by completing [[ON:Undaunted|Undaunted]] daily delve quests, DLC daily incursion quests, or daily district quests in the [[ON:Imperial City|Imperial City]].  Or it may be purchased from [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|The Scholarium]] for {{ESO Price|20,000}} ({{ESO Price|4,000}}) or [[ON:Filer Ool|Filer Ool]] in the [[ON:Infinite Archive|Infinite Archive]] for {{ESO AF|10,000}} ({{ESO AF|2,000}}).  (The prices are lower if another character has already learned the script.)
+
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Elemental Explosion}}||Elemental Explosion
+|Afflicts enemies with [[ON:Minor Enervation|Minor Enervation]] for 20 seconds, reducing [[ON:Critical Damage|Critical Damage]] by 10%.
+|-
+|{{ESO Grimoire Icon|Shield Throw}}||Shield Throw
+|Afflicts the enemy with [[ON:Minor Enervation|Minor Enervation]] for 10 seconds, reducing [[ON:Critical Damage|Critical Damage]] by 10%.
+|-
+|rowspan=2|{{ESO Grimoire Icon|Ulfsild's Contingency}}||rowspan=2|Ulfsild's Contingency
+|Afflicts [[ON:Minor Enervation|Minor Enervation]] for 22 seconds, reducing [[ON:Critical Damage|Critical Damage]] by 10%.
+|-
+!''{{FC|red|Incompatible with Warding Contingency and Healing Contingency}}''<sup>†</sup>
+|}
+<sup>†</sup>All Affix scripts are compatible with Ulfsild's Contingency if using the "Growing Impact" Signature Script.
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script is illegible.
+
+{{Online_Scribing}}
+[[Category:Online-Affix Scripts]]
+
+======== Online:Evasion (script) ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-tertiary-Evasion.png|right]]
+
+'''Evasion''' is an Affix Script used in [[ON:Scribing|Scribing]].  It can be earned by completing [[ON:Undaunted|Undaunted]] daily delve quests, DLC daily incursion quests, or daily district quests in the [[ON:Imperial City|Imperial City]].  Or it may be purchased from [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|The Scholarium]] for {{ESO Price|20,000}} ({{ESO Price|4,000}}) or [[ON:Filer Ool|Filer Ool]] in the [[ON:Infinite Archive|Infinite Archive]] for {{ESO AF|10,000}} ({{ESO AF|2,000}}).  (The prices are lower if another character has already learned the script.)
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Shield Throw}}||Shield Throw
+|Grants you [[ON:Major Evasion|Major Evasion]] for 10 seconds on return, reducing damage from area attacks by 20%.
+|-
+|{{ESO Grimoire Icon|Vault}}||Vault
+|Grants you [[ON:Major Evasion|Major Evasion]] for 20 seconds, reducing damage from area attacks by 20%.
+|-
+|{{ESO Grimoire Icon|Torchbearer}}||Torchbearer
+|Grants [[ON:Minor Evasion|Minor Evasion]] for 20 seconds with each sweep, reducing damage from area attacks by 10%.
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Evasion".
+
+{{Online_Scribing}}
+[[Category:Online-Affix Scripts]]
+
+======== Online:Expedition ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-tertiary-Expedition.png|right]]
+
+'''Expedition''' is an Affix Script used in [[ON:Scribing|Scribing]].  It can be earned by completing [[ON:Undaunted|Undaunted]] daily delve quests, DLC daily incursion quests, or daily district quests in the [[ON:Imperial City|Imperial City]].  Or it may be purchased from [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|The Scholarium]] for {{ESO Price|20,000}} ({{ESO Price|4,000}}) or [[ON:Filer Ool|Filer Ool]] in the [[ON:Infinite Archive|Infinite Archive]] for {{ESO AF|10,000}} ({{ESO AF|2,000}}).  (The prices are lower if another character has already learned the script.)
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Smash}}||Smash
+|Grants [[ON:Minor Expedition|Minor Expedition]] for 20 seconds, increasing [[ON:Movement Speed|Movement Speed]] by 15%.
+|-
+|{{ESO Grimoire Icon|Traveling Knife}}||Traveling Knife
+|Grants you [[ON:Minor Expedition|Minor Expedition]] for 20 seconds, increasing [[ON:Movement Speed|Movement Speed]] by 15%.
+|-
+|{{ESO Grimoire Icon|Vault}}||Vault
+|Grants [[ON:Minor Expedition|Minor Expedition]] for 20 seconds, increasing [[ON:Movement Speed|Movement Speed]] by 15%.
+|-
+|{{ESO Grimoire Icon|Soul Burst}}||Soul Burst
+|Grants [[ON:Minor Expedition|Minor Expedition]] for 20 seconds, increasing [[ON:Movement Speed|Movement Speed]] by 15%.
+|-
+|{{ESO Grimoire Icon|Trample}}||Trample
+|Grants you [[ON:Minor Expedition|Minor Expedition]] for 20 seconds, increasing [[ON:Movement Speed|Movement Speed]] by 15%.
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Expedition".
+
+{{Online_Scribing}}
+[[Category:Online-Affix Scripts]]
+
+======== Online:Force ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-tertiary-Force.png|right]]
+
+'''Force''' is an Affix Script used in [[ON:Scribing|Scribing]].  It can be earned by completing [[ON:Undaunted|Undaunted]] daily delve quests, DLC daily incursion quests, or daily district quests in the [[ON:Imperial City|Imperial City]].  Or it may be purchased from [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|The Scholarium]] for {{ESO Price|20,000}} ({{ESO Price|4,000}}) or [[ON:Filer Ool|Filer Ool]] in the [[ON:Infinite Archive|Infinite Archive]] for {{ESO AF|10,000}} ({{ESO AF|2,000}}).  (The prices are lower if another character has already learned the script.)
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Smash}}||Smash
+|Grants [[ON:Minor Force|Minor Force]] for 20 seconds, increasing [[ON:Critical Damage|Critical Damage]] by 10%.
+|-
+|{{ESO Grimoire Icon|Vault}}||Vault
+|Grants [[ON:Minor Force|Minor Force]] for 20 seconds, increasing [[ON:Critical Damage|Critical Damage]] by 10%.
+|-
+|{{ESO Grimoire Icon|Ulfsild's Contingency}}||Ulfsild's Contingency
+|Grants [[ON:Minor Force|Minor Force]] for 22 seconds, increasing [[ON:Critical Damage|Critical Damage]] by 10%.
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Force".
+
+{{Online_Scribing}}
+[[Category:Online-Affix Scripts]]
+
+======== Online:Heroism (script) ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-tertiary-Heroism.png|right]]
+
+'''Heroism''' is an Affix Script used in [[ON:Scribing|Scribing]].  It can be earned by completing [[ON:Undaunted|Undaunted]] daily delve quests, DLC daily incursion quests, or daily district quests in the [[ON:Imperial City|Imperial City]].  Or it may be purchased from [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|The Scholarium]] for {{ESO Price|20,000}} ({{ESO Price|4,000}}) or [[ON:Filer Ool|Filer Ool]] in the [[ON:Infinite Archive|Infinite Archive]] for {{ESO AF|10,000}} ({{ESO AF|2,000}}).  (The prices are lower if another character has already learned the script.)
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Banner Bearer}}||Banner Bearer
+|Grants [[ON:Minor Heroism|Minor Heroism]], generating {{ESO Ultimate Link|1}} every 1.5 seconds.
+|-
+|{{ESO Grimoire Icon|Mender's Bond}}||Mender's Bond
+|Grants [[ON:Minor Heroism|Minor Heroism]] to the ally and allies in the link for 10 seconds, generating {{ESO Ultimate Link|1}} every 1.5 seconds.
+|-
+|{{ESO Grimoire Icon|Torchbearer}}||Torchbearer
+|Grants [[ON:Minor Heroism|Minor Heroism]] for 20 seconds with each sweep, generating {{ESO Ultimate Link|1}} every 1.5 seconds.
+|-
+|{{ESO Grimoire Icon|Trample}}||Trample
+|Grants you [[ON:Major Heroism|Major Heroism]] for 10 seconds, generating {{ESO Ultimate Link|3}} every 1.5 seconds.
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Hero".
+
+{{Online_Scribing}}
+[[Category:Online-Affix Scripts]]
+
+======== Online:Intellect and Endurance ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-tertiary-Intellect_Endurance.png|right]]
+
+'''Intellect and Endurance''' is an Affix Script used in [[ON:Scribing|Scribing]].  It can be earned by completing [[ON:Undaunted|Undaunted]] daily delve quests, DLC daily incursion quests, or daily district quests in the [[ON:Imperial City|Imperial City]].  Or it may be purchased from [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|The Scholarium]] for {{ESO Price|20,000}} ({{ESO Price|4,000}}) or [[ON:Filer Ool|Filer Ool]] in the [[ON:Infinite Archive|Infinite Archive]] for {{ESO AF|10,000}} ({{ESO AF|2,000}}).  (The prices are lower if another character has already learned the script.)
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Mender's Bond}}||Mender's Bond
+|Grants [[ON:Minor Intellect|Minor Intellect]] and [[ON:Minor Endurance|Minor Endurance]] to the ally and allies in the link for 10 seconds, increasing {{ESO Magicka Link}} and {{ESO Stamina Link}} Recovery by 15%.
+|-
+|{{ESO Grimoire Icon|Wield Soul}}||Wield Soul
+|Grants [[ON:Minor Intellect|Minor Intellect]] and [[ON:Minor Endurance|Minor Endurance]] for 20 seconds, increasing {{ESO Magicka Link}} and {{ESO Stamina Link}} Recovery by 15%.
+|-
+|{{ESO Grimoire Icon|Soul Burst}}||Soul Burst
+|Grants [[ON:Major Intellect|Major Intellect]] and [[ON:Major Endurance|Major Endurance]], increasing {{ESO Magicka Link}} and {{ESO Stamina Link}} Recovery by 30% for 10 seconds.
+|-
+|{{ESO Grimoire Icon|Ulfsild's Contingency}}||Ulfsild's Contingency
+|Grants [[ON:Minor Intellect|Minor Intellect]] and [[ON:Minor Endurance|Minor Endurance]] for 22 seconds, increasing {{ESO Magicka Link}} and {{ESO Stamina Link}} Recovery by 15%.
+|-
+|{{ESO Grimoire Icon|Banner Bearer}}||Banner Bearer
+|Grants [[ON:Minor Intellect|Minor Intellect]] and [[ON:Minor Endurance|Minor Endurance]], increasing {{ESO Magicka Link}} and {{ESO Stamina Link}} Recovery by 15%.
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script appears to read "Intellect".  (It is blurry and cut off on the edge.  No sign of "Endurance" appears on the script.)
+
+{{Online_Scribing}}
+[[Category:Online-Affix Scripts]]
+
+======== Online:Interrupt (script) ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-tertiary-Interrupt.png|right]]
+
+'''Interrupt''' is an Affix Script used in [[ON:Scribing|Scribing]].  It can be earned by completing [[ON:Undaunted|Undaunted]] daily delve quests, DLC daily incursion quests, or daily district quests in the [[ON:Imperial City|Imperial City]].  Or it may be purchased from [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|The Scholarium]] for {{ESO Price|20,000}} ({{ESO Price|4,000}}) or [[ON:Filer Ool|Filer Ool]] in the [[ON:Infinite Archive|Infinite Archive]] for {{ESO AF|10,000}} ({{ESO AF|2,000}}).  (The prices are lower if another character has already learned the script.)
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Shield Throw}}||Shield Throw
+|[[ON:Interrupt|Interrupt]]s enemies that are casting.
+|-
+|rowspan=2|{{ESO Grimoire Icon|Smash}}||rowspan=2|Smash
+|[[ON:Interrupt|Interrupt]]s enemies that are casting.
+|-
+!''{{FC|red|Incompatible with Warding Smash and Healing Smash}}''
+|-
+|rowspan=2|{{ESO Grimoire Icon|Soul Burst}}||rowspan=2|Soul Burst
+|[[ON:Interrupt|Interrupt]]s enemies that are casting.
+|-
+!''{{FC|red|Incompatible with Warding Burst and Healing Burst}}''
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Interrupt".
+
+{{Online_Scribing}}
+[[Category:Online-Affix Scripts]]
+
+======== Online:Lifesteal ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-tertiary-Lifesteal.png|right]]
+
+'''Lifesteal''' is an Affix Script used in [[ON:Scribing|Scribing]].  It can be earned by completing [[ON:Undaunted|Undaunted]] daily delve quests, DLC daily incursion quests, or daily district quests in the [[ON:Imperial City|Imperial City]].  Or it may be purchased from [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|The Scholarium]] for {{ESO Price|20,000}} ({{ESO Price|4,000}}) or [[ON:Filer Ool|Filer Ool]] in the [[ON:Infinite Archive|Infinite Archive]] for {{ESO AF|10,000}} ({{ESO AF|2,000}}).  (The prices are lower if another character has already learned the script.)
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Elemental Explosion}}||Elemental Explosion
+|Afflicts enemies with [[ON:Minor Lifesteal|Minor Lifesteal]] for 20 seconds, healing attackers for {{ESO Health Link|600}} every 1 second.
+|-
+|{{ESO Grimoire Icon|Traveling Knife}}||Traveling Knife
+|Afflicts enemies with [[ON:Minor Lifesteal|Minor Lifesteal]] for 20 seconds, healing attackers for {{ESO Health Link|600}} every 1 second.
+|-
+|rowspan=2|{{ESO Grimoire Icon|Vault}}||rowspan=2|Vault
+|Afflicts enemies with [[ON:Minor Lifesteal|Minor Lifesteal]] for 20 seconds, healing attackers for {{ESO Health Link|600}} every 1 second.
+|-
+!''{{FC|red|Incompatible with Healing Vault}}''
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Steal Life".
+
+{{Online_Scribing}}
+[[Category:Online-Affix Scripts]]
+
+======== Online:Magickasteal ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-tertiary-Magicka Steal.png|right]]
+
+'''Magickasteal''' is an Affix Script used in [[ON:Scribing|Scribing]].  It can be earned by completing [[ON:Undaunted|Undaunted]] daily delve quests, DLC daily incursion quests, or daily district quests in the [[ON:Imperial City|Imperial City]].  Or it may be purchased from [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|The Scholarium]] for {{ESO Price|20,000}} ({{ESO Price|4,000}}) or [[ON:Filer Ool|Filer Ool]] in the [[ON:Infinite Archive|Infinite Archive]] for {{ESO AF|10,000}} ({{ESO AF|2,000}}).  (The prices are lower if another character has already learned the script.)
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Elemental Explosion}}||Elemental Explosion
+|Afflicts enemies with [[ON:Minor Magickasteal|Minor Magickasteal]] for 20 seconds, restoring {{ESO Magicka Link|168}} to attackers every 1 second.
+|-
+|rowspan=2|{{ESO Grimoire Icon|Soul Burst}}||rowspan=2|Soul Burst
+|Afflicts enemies with [[ON:Minor Magickasteal|Minor Magickasteal]] for 20 seconds, restoring {{ESO Magicka Link|168}} to attackers every 1 second.
+|-
+!''{{FC|red|Incompatible with Warding Burst and Healing Burst}}''
+|-
+|rowspan=2|{{ESO Grimoire Icon|Ulfsild's Contingency}}||rowspan=2|Ulfsild's Contingency
+|Afflicts enemies with [[ON:Minor Magickasteal|Minor Magickasteal]] for 22 seconds, restoring {{ESO Magicka Link|168}} to attackers every 1 second.
+|-
+!''{{FC|red|Incompatible with Warding Contingency and Healing Contingency}}''<sup>†</sup>
+|}
+<sup>†</sup>All Affix scripts are compatible with Ulfsild's Contingency if using the "Growing Impact" Signature Script.
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Steal Magicka".
+
+{{Online_Scribing}}
+[[Category:Online-Affix Scripts]]
+
+======== Online:Maim (script) ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-tertiary-Maim.png|right]]
+
+'''Maim''' is an Affix Script used in [[ON:Scribing|Scribing]].  It can be found at the [[ON:Riften|Riften]] Mages Guild, on a shelf at the south side of the upper level.
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Mender's Bond}}||Mender's Bond
+|Afflicts [[ON:Minor Maim|Minor Maim]] to enemies in the link for 10 seconds, reducing damage done by 5%.
+|-
+|{{ESO Grimoire Icon|Shield Throw}}||Shield Throw
+|Afflicts the enemy with [[ON:Major Maim|Major Maim]] for 10 seconds, reducing damage done by 10%.
+|-
+|rowspan=2|{{ESO Grimoire Icon|Smash}}||rowspan=2|Smash
+|Afflicts enemies with [[ON:Minor Maim|Minor Maim]] for 20 seconds, reducing damage done by 5%.
+|-
+!''{{FC|red|Incompatible with Warding Smash and Healing Smash}}''
+|-
+|{{ESO Grimoire Icon|Traveling Knife}}||Traveling Knife
+|Afflicts enemies with [[ON:Minor Maim|Minor Maim]] for 20 seconds, reducing damage done by 5%.
+|-
+|rowspan=2|{{ESO Grimoire Icon|Vault}}||rowspan=2|Vault
+|Afflicts enemies with [[ON:Minor Maim|Minor Maim]] for 20 seconds, reducing damage done by 5%.
+|-
+!''{{FC|red|Incompatible with Healing Vault}}''
+|-
+|rowspan=2|{{ESO Grimoire Icon|Soul Burst}}||rowspan=2|Soul Burst
+|Afflicts enemies with [[ON:Minor Maim|Minor Maim]] for 20 seconds, reducing damage done by 5%.
+|-
+!''{{FC|red|Incompatible with Warding Burst and Healing Burst}}''
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Maim".
+
+{{Online_Scribing}}
+[[Category:Online-Affix Scripts]]
+
+======== Online:Mangle ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-tertiary-Mangle.png|right]]
+
+'''Mangle''' is an Affix Script used in [[ON:Scribing|Scribing]].   It can be earned by completing [[ON:Undaunted|Undaunted]] daily delve quests, DLC daily incursion quests, or daily district quests in the [[ON:Imperial City|Imperial City]].  Or it may be purchased from [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|The Scholarium]] for {{ESO Price|20,000}} ({{ESO Price|4,000}}) or [[ON:Filer Ool|Filer Ool]] in the [[ON:Infinite Archive|Infinite Archive]] for {{ESO AF|10,000}} ({{ESO AF|2,000}}).  (The prices are lower if another character has already learned the script.)
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|rowspan=2|{{ESO Grimoire Icon|Smash}}||rowspan=2|Smash
+|Afflicts enemies with [[ON:Minor Mangle|Minor Mangle]] for 20 seconds, reducing Max Health by 10%.
+|-
+!''{{FC|red|Incompatible with Warding Smash and Healing Smash}}''
+|-
+|rowspan=2|{{ESO Grimoire Icon|Torchbearer}}||rowspan=2|Torchbearer
+|Afflicts enemies with [[ON:Minor Mangle|Minor Mangle]] for 20 seconds with each sweep, reducing Max Health by 10%.
+|-
+!''{{FC|red|Incompatible with Heroic Torch and Healing Torch}}''
+|-
+|{{ESO Grimoire Icon|Trample}}||Trample
+|Afflicts enemies with [[ON:Minor Mangle|Minor Mangle]] for 20 seconds, reducing Max Health by 10%.
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Mangle".
+
+{{Online_Scribing}}
+[[Category:Online-Affix Scripts]]
+
+======== Online:Off Balance (script) ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-tertiary-Off Balance.png|right]]
+
+'''Off Balance''' is an Affix Script used in [[ON:Scribing|Scribing]].  It is earned as a reward for [[ON:The Wing of the Indrik|The Wing of the Indrik]] quest.
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Elemental Explosion}}||Elemental Explosion
+|Sets enemies [[ON:Off Balance|Off Balance]] for 7 seconds.
+|-
+|{{ESO Grimoire Icon|Shield Throw}}||Shield Throw
+|Sets the enemy [[ON:Off Balance|Off Balance]] for 7 seconds.
+|-
+|{{ESO Grimoire Icon|Traveling Knife}}||Traveling Knife
+|Sets enemies [[ON:Off Balance|Off Balance]] for 7 seconds.
+|-
+|rowspan=2|{{ESO Grimoire Icon|Vault}}||rowspan=2|Vault
+|Sets enemies [[ON:Off Balance|Off Balance]] for 7 seconds.
+|-
+!''{{FC|red|Incompatible with Healing Vault}}''
+|-
+|{{ESO Grimoire Icon|Trample}}||Trample
+|Sets enemies [[ON:Off Balance|Off Balance]] for 7 seconds.
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Off Balance".
+
+{{Online_Scribing}}
+[[Category:Online-Affix Scripts]]
+
+======== Online:Protection (script) ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-tertiary-Protection.png|right]]
+
+'''Protection''' is an Affix Script used in [[ON:Scribing|Scribing]].  It can be earned by completing [[ON:Undaunted|Undaunted]] daily delve quests, DLC daily incursion quests, or daily district quests in the [[ON:Imperial City|Imperial City]].  Or it may be purchased from [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|The Scholarium]] for {{ESO Price|20,000}} ({{ESO Price|4,000}}) or [[ON:Filer Ool|Filer Ool]] in the [[ON:Infinite Archive|Infinite Archive]] for {{ESO AF|10,000}} ({{ESO AF|2,000}}).  (The prices are lower if another character has already learned the script.)
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Mender's Bond}}||Mender's Bond
+|Grants [[ON:Minor Protection|Minor Protection]] to the ally and allies in the link for 10 seconds, reducing damage taken by 5%.
+|-
+|{{ESO Grimoire Icon|Ulfsild's Contingency}}||Ulfsild's Contingency
+|Grants [[ON:Minor Protection|Minor Protection]] for 22 seconds, reducing damage taken by 5%.
+|-
+|{{ESO Grimoire Icon|Banner Bearer}}||Banner Bearer
+|Grants [[ON:Minor Protection|Minor Protection]], reducing damage taken by 5%.
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Protection".
+
+{{Online_Scribing}}
+[[Category:Online-Affix Scripts]]
+
+======== Online:Resolve (script) ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-tertiary-Resolve.png|right]]
+
+'''Resolve''' is an Affix Script used in [[ON:Scribing|Scribing]].  It is earned as a reward for [[ON:The Wing of the Indrik|The Wing of the Indrik]] quest.
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Shield Throw}}||Shield Throw
+|Grants you [[ON:Major Resolve|Major Resolve]] for 10 seconds on return, increasing {{ESO Resistance Link|Physical|||y}} and {{ESO Resistance Link|Spell}} by 5948.
+|-
+|{{ESO Grimoire Icon|Wield Soul}}||Wield Soul
+|Grants [[ON:Major Resolve|Major Resolve]] for 10 seconds, increasing {{ESO Resistance Link|Physical|||y}} and {{ESO Resistance Link|Spell}} by 5948.
+|-
+|{{ESO Grimoire Icon|Soul Burst}}||Soul Burst
+|Grants [[ON:Minor Resolve|Minor Resolve]] for 20 seconds, increasing {{ESO Resistance Link|Physical|||y}} and {{ESO Resistance Link|Spell}} by 2974.
+|-
+|{{ESO Grimoire Icon|Torchbearer}}||Torchbearer
+|Grants [[ON:Minor Resolve|Minor Resolve]] for 20 seconds with each sweep, increasing {{ESO Resistance Link|Physical|||y}} and {{ESO Resistance Link|Spell}} by 2974.
+|-
+|{{ESO Grimoire Icon|Ulfsild's Contingency}}||Ulfsild's Contingency
+|Grants [[ON:Minor Resolve|Minor Resolve]] for 22 seconds, increasing {{ESO Resistance Link|Physical|||y}} and {{ESO Resistance Link|Spell}} by 2974.
+|-
+|{{ESO Grimoire Icon|Banner Bearer}}||Banner Bearer
+|Grants [[ON:Minor Resolve|Minor Resolve]], increasing {{ESO Resistance Link|Physical|||y}} and {{ESO Resistance Link|Spell}} by 2974.
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Resolve".
+
+{{Online_Scribing}}
+[[Category:Online-Affix Scripts]]
+
+======== Online:Savagery and Prophecy ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-tertiary-Savage_Prophecy.png|right]]
+
+'''Savagery and Prophecy''' is an Affix Script used in [[ON:Scribing|Scribing]].   It can be earned by completing [[ON:Undaunted|Undaunted]] daily delve quests, DLC daily incursion quests, or daily district quests in the [[ON:Imperial City|Imperial City]].  Or it may be purchased from [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|The Scholarium]] for {{ESO Price|20,000}} ({{ESO Price|4,000}}) or [[ON:Filer Ool|Filer Ool]] in the [[ON:Infinite Archive|Infinite Archive]] for {{ESO AF|10,000}} ({{ESO AF|2,000}}).  (The prices are lower if another character has already learned the script.)
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Traveling Knife}}||Traveling Knife
+|Grants you [[ON:Major Savagery|Major Savagery]] and [[ON:Major Prophecy|Major Prophecy]] for 20 seconds, increasing Weapon and Spell Critical rating by 2629.
+|-
+|{{ESO Grimoire Icon|Vault}}||Vault
+|Grants you [[ON:Major Savagery|Major Savagery]] and [[ON:Major Prophecy|Major Prophecy]] for 20 seconds, increasing Weapon and Spell Critical rating by 2629.
+|-
+|{{ESO Grimoire Icon|Banner Bearer}}||Banner Bearer
+|Grants you [[ON:Major Savagery|Major Savagery]] and [[ON:Major Prophecy|Major Prophecy]], increasing Weapon and Spell Critical rating by 2629.
+|-
+|{{ESO Grimoire Icon|Trample}}||Trample
+|Grants you [[ON:Major Savagery|Major Savagery]] and [[ON:Major Prophecy|Major Prophecy]] for 20 seconds, increasing Weapon and Spell Critical rating by 2629.
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Super".
+
+{{Online_Scribing}}
+[[Category:Online-Affix Scripts]]
+
+======== Online:Uncertainty (script) ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-tertiary-Uncertainty.png|right]]
+
+'''Uncertainty''' is an Affix Script used in [[ON:Scribing|Scribing]].  It can be earned by completing [[ON:Undaunted|Undaunted]] daily delve quests, DLC daily incursion quests, or daily district quests in the [[ON:Imperial City|Imperial City]].  Or it may be purchased from [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|The Scholarium]] for {{ESO Price|20,000}} ({{ESO Price|4,000}}) or [[ON:Filer Ool|Filer Ool]] in the [[ON:Infinite Archive|Infinite Archive]] for {{ESO AF|10,000}} ({{ESO AF|2,000}}).  (The prices are lower if another character has already learned the script.)
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Traveling Knife}}||Traveling Knife
+|Afflicts enemies with [[ON:Minor Uncertainty|Minor Uncertainty]] for 20 seconds, reducing their Weapon and Spell Critical rating by 1320.
+|-
+|rowspan=2|{{ESO Grimoire Icon|Torchbearer}}||rowspan=2|Torchbearer
+|Afflicts enemies with [[ON:Minor Uncertainty|Minor Uncertainty]] for 20 seconds, reducing their Weapon and Spell Critical rating by 1320.
+|-
+!''{{FC|red|Incompatible with Heroic Torch and Healing Torch}}''
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Doubt".
+
+{{Online_Scribing}}
+[[Category:Online-Affix Scripts]]
+
+======== Online:Vitality (script) ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-tertiary-Vitality.png|right]]
+
+'''Vitality''' is an Affix Script used in [[ON:Scribing|Scribing]].  It can be found north of the [[ON:Rawl'kha|Rawl'kha]] Mages Guild building, on top of a crate-sized block of masonry at the edge of the patio connecting the Mages Guild building and the Mages Guild Living Quarters.
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Mender's Bond}}||Mender's Bond
+|Grants [[ON:Minor Vitality|Minor Vitality]] to the ally and allies in the link for 10 seconds, increasing [[ON:Healing Received|healing received]] by 6%.
+|-
+|{{ESO Grimoire Icon|Shield Throw}}||Shield Throw
+|Grants you [[ON:Major Vitality|Major Vitality]] for 10 seconds on return, increasing [[ON:Healing Received|healing received]] and [[ON:Damage Shield|damage shield]] strength by 12%.
+|-
+|{{ESO Grimoire Icon|Smash}}||Smash
+|Grants [[ON:Minor Vitality|Minor Vitality]] for 20 seconds, increasing [[ON:Healing Received|healing received]] by 6%.
+|-
+|{{ESO Grimoire Icon|Wield Soul}}||Wield Soul
+|Grants [[ON:Major Vitality|Major Vitality]] for 10 seconds, increasing [[ON:Healing Received|healing received]] and [[ON:Damage Shield|damage shield]] strength by 12%.
+|-
+|{{ESO Grimoire Icon|Torchbearer}}||Torchbearer
+|Grants [[ON:Minor Vitality|Minor Vitality]] for 20 seconds with each sweep, increasing [[ON:Healing Received|healing received]] by 6%.
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Life".
+
+{{Online_Scribing}}
+[[Category:Online-Affix Scripts]]
+
+======== Online:Vulnerability (script) ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-tertiary-Vulnerability.png|right]][[File:ON-items-script-Vulnerability.png|thumb|left|Bound Affix Script: Vulnerability in the Evermore Mages Guild]]
+
+'''Vulnerability''' is an Affix Script used in [[ON:Scribing|Scribing]]. A [[Online:Binding|bound]] copy can be found inside the [[ON:Evermore|Evermore]] [[Online:Mages Guild (Evermore)|Mages Guild]], at the foot of a pillar encircling the central area.
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Traveling Knife}}||Traveling Knife
+|Afflicts enemies with [[ON:Minor Vulnerability|Minor Vulnerability]] for 20 seconds, increasing damage taken by 5%.
+|-
+|rowspan=2|{{ESO Grimoire Icon|Vault}}||rowspan=2|Vault
+|Afflicts enemies with [[ON:Minor Vulnerability|Minor Vulnerability]] for 20 seconds, increasing damage taken by 5%.
+|-
+!''{{FC|red|Incompatible with Healing Vault}}''
+|-
+|rowspan=2|{{ESO Grimoire Icon|Ulfsild's Contingency}}||rowspan=2|Ulfsild's Contingency
+|Afflicts [[ON:Minor Vulnerability|Minor Vulnerability]] for 22 seconds, increasing damage taken by 5%.
+|-
+!''{{FC|red|Incompatible with Warding Contingency and Healing Contingency}}''<sup>†</sup>
+|-
+|{{ESO Grimoire Icon|Trample}}||Trample
+|Afflicts enemies with [[ON:Minor Vulnerability|Minor Vulnerability]] for 20 seconds, increasing damage taken by 5%.
+|}
+<sup>†</sup>All Affix scripts are compatible with Ulfsild's Contingency if using the "Growing Impact" Signature Script.
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Vuln".  The remainder of the word is cut off on the edge.
+
+{{Online_Scribing}}
+[[Category:Online-Affix Scripts]]
+

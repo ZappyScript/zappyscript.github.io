@@ -1,0 +1,70 @@
+{
+  "effects": [
+    {
+      "name": "Burning",
+      "trigger": "Flame Damage",
+      "effect": "Flame DoT based on Max Magicka and Spell Damage for 4s, ticks every 2s",
+      "duration": 4
+    },
+    {
+      "name": "Chilled",
+      "trigger": "Frost Damage",
+      "effect": "Instant frost damage + Minor Maim (reducing damage by 5%) for 4s. Ice staff also applies Minor Brittle (increasing critical damage taken)",
+      "duration": 4,
+      "debuff": "Minor Maim",
+      "debuff_value": 5
+    },
+    {
+      "name": "Concussion",
+      "trigger": "Shock Damage",
+      "effect": "Instant shock damage (increased by 15% if already applied recently) + Minor Vulnerability (increasing damage taken by 5%) for 4s",
+      "duration": 4,
+      "debuff": "Minor Vulnerability",
+      "debuff_value": 5
+    },
+    {
+      "name": "Poisoned",
+      "trigger": "Poison Damage",
+      "effect": "Poison DoT for 4s, ticks every 2s. Increased by up to 100% based on target's missing Health",
+      "duration": 4
+    },
+    {
+      "name": "Diseased",
+      "trigger": "Disease Damage",
+      "effect": "Instant direct disease damage that splashes in 6m radius (up to once every 4s) + Minor Defile (decreasing healing received and damage shield strength by 6%) for 4s",
+      "duration": 4,
+      "debuff": "Minor Defile",
+      "debuff_value": 6
+    },
+    {
+      "name": "Hemorrhaging",
+      "trigger": "Bleed Damage",
+      "effect": "Bleed DoT for 4s, ticks every 2s. Stacks up to 3 times, each stack increases damage by 25%",
+      "duration": 4
+    },
+    {
+      "name": "Sundered",
+      "trigger": "Physical Damage",
+      "effect": "Instant physical damage + Minor Breach (-2974 resist) + 100 Wep/Spell Dmg for 4s",
+      "duration": 4,
+      "debuff": "Minor Breach",
+      "debuff_value": 2974
+    },
+    {
+      "name": "Overcharged",
+      "trigger": "Magic Damage",
+      "effect": "Instant magic damage + restores 65 Magicka to caster + Minor Magickasteal (restores 168 magicka/s to players damaging target) for 4s",
+      "duration": 4,
+      "debuff": "Minor Magickasteal",
+      "debuff_value": 168
+    }
+  ],
+  "proc_rates": {
+    "weapon_enchant": 20,
+    "single_target_direct": 10,
+    "aoe": 5,
+    "dot": 3,
+    "aoe_dot": 1,
+    "light_heavy_attack": 0
+  }
+}

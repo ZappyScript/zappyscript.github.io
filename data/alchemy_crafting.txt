@@ -1,0 +1,48 @@
+== Alchemy Crafting ==
+Source: Online:Alchemy (UESP raw wikitext)
+
+Alchemy is a crafting profession in Elder Scrolls Online. You can use it to create many types of potions and poisons. You must be at an alchemist's lab in order to create any items.
+
+=== Key Mechanics ===
+- Potions: Combine 1 solvent (water-based) with 2-3 reagents
+- Poisons: Combine 1 solvent (oil-based) with 2-3 reagents
+- Two reagents with the same effect must be combined to produce that effect
+- Using a more powerful solvent boosts the power of your potion
+- Potions can be crafted in batches of 1-4
+- Poisons are created in batches of 4-16 (depending on Chemistry passive)
+- Each strike has a 20% chance of triggering poison effect
+
+=== Skill Perks (Passive Abilities) ===
+| Skill                  | Description                                                          |
+|------------------------|----------------------------------------------------------------------|
+| Solvent Proficiency    | Unlocks higher-level solvents (7 ranks)                              |
+| Keen Eye: Reagents     | Highlights reagents in the world (3 ranks)                           |
+| Medicinal Use          | Increases duration of potions (3 ranks)                              |
+| Chemistry              | Increases batch size for potions/poisons (3 ranks)                   |
+| Laboratory Use         | Allows use of 3 reagents (1 rank)                                    |
+| Snakeblood             | Reduces/eliminates negative effects in potions (3 ranks)             |
+
+Total skill points needed: 20
+
+=== Notes on Crafted Potions ===
+Crafted potions are stronger than found/generic potions. Common endgame crafted potions include:
+
+Weapon Power Potions (Brutality + Savagery + Endurance):
+- Reagents: Blessed Thistle + Dragonthorn + Wormwood (or similar combos)
+- Effects: Major Brutality (+20% Weapon Damage), Major Savagery (+2629 Weapon Critical), restore Stamina
+
+Spell Power Potions (Sorcery + Prophecy + Intellect):
+- Reagents: Cornflower + Lady's Smock + Water Hyacinth (or similar combos)
+- Effects: Major Sorcery (+20% Spell Damage), Major Prophecy (+2629 Spell Critical), restore Magicka
+
+Tri-Stat Potions:
+- Reagents: Bugloss + Columbine + Mountain Flower
+- Effects: Restore Health, Magicka, and Stamina
+
+Immovability Potions:
+- Reagents: Columbine + Mountain Flower + Wormwood (or Namira's Rot)
+- Effects: Unstoppable (immune to knockback and disabling effects), restore resources
+
+=== Reagent Combination Reference ===
+See UESP's ESO Alchemy calculator: http://esolog.uesp.net/viewPotions.php
+The full two-reagent and three-reagent formulae are available on the wiki via transcluded templates.

@@ -1,0 +1,38 @@
+== Bewitched Sugar Skulls ==
+Source: Online:Bewitched Sugar Skulls (UESP raw wikitext)
+
+{{Online Recipe Summary
+|icon=Bewitched Sugar Skulls
+|type=Delicacy
+|delicacytype=Food
+|level=1
+|quality=4
+|itemquality=5
+|improvement=1
+|id=153629
+|ing1=Scrib Jelly
+|qty1=2
+|skipcat1=y
+|icontype1=reagent
+|ing2=Flour
+|qty2=5
+|ing3=Columbine
+|qty3=2
+|skipcat3=y
+|icontype3=reagent
+|ing4=Bervez Juice
+|qty4=2
+|ing5=Honey
+|qty5=5
+|nonstandard=y
+|effects=Increase Max Health by 4620, Max Stamina and Max Magicka by 4250, and Health Recovery by 462 for 2 hours. These effects are scaled based on your level.
+|desc=A small collection of colorful skulls of sugar, mealed almond, and other, stranger things. They possess an air of enchantment.
+}}
+
+Summary:
+- Type: Food (Delicacy)
+- Quality: Purple recipe (4), Gold item quality (5)
+- Effects: +4620 Max Health, +4250 Max Stamina, +4250 Max Magicka, +462 Health Recovery for 2 hours (scaled)
+- Ingredients: Scrib Jelly (x2), Flour (x5), Columbine (x2), Bervez Juice (x2), Honey (x5)
+- Acquisition: Recipe from Dremora Plunder Skulls or regular Plunder Skulls during Witches Festival
+- Achievement: Gruesome Snack

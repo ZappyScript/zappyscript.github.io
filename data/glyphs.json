@@ -1,0 +1,283 @@
+{
+  "level": "CP160",
+  "potency_runes": {
+    "additive": "Repora",
+    "subtractive": "Itade"
+  },
+  "quality_tiers": ["normal", "fine", "superior", "epic", "legendary"],
+  "armor": [
+    {
+      "name": "Glyph of Health",
+      "essence_rune": "Oko",
+      "effect": "Adds Max Health",
+      "values": { "normal": 734, "fine": 774, "superior": 839, "epic": 882, "legendary": 954 }
+    },
+    {
+      "name": "Glyph of Magicka",
+      "essence_rune": "Makko",
+      "effect": "Adds Max Magicka",
+      "values": { "normal": 668, "fine": 704, "superior": 763, "epic": 802, "legendary": 868 }
+    },
+    {
+      "name": "Glyph of Stamina",
+      "essence_rune": "Deni",
+      "effect": "Adds Max Stamina",
+      "values": { "normal": 668, "fine": 704, "superior": 763, "epic": 802, "legendary": 868 }
+    },
+    {
+      "name": "Glyph of Prismatic Defense",
+      "essence_rune": "Hakeijo",
+      "effect": "Adds Max Health, Max Magicka, and Max Stamina",
+      "values_health": { "normal": 367, "fine": 387, "superior": 419, "epic": 441, "legendary": 477 },
+      "values_magicka_stamina": { "normal": 334, "fine": 352, "superior": 381, "epic": 401, "legendary": 434 }
+    }
+  ],
+  "armor_notes": "Full values apply to Head, Chest, Legs, Shield. Shoulder, Hands, Belt, Feet receive 40% of listed values.",
+  "weapon": [
+    {
+      "name": "Glyph of Flame",
+      "essence_rune": "Rakeipa",
+      "potency": "additive",
+      "effect": "Deals Fire Damage",
+      "values": { "normal": 1948, "fine": 2059, "superior": 2232, "epic": 2339, "legendary": 2534 }
+    },
+    {
+      "name": "Glyph of Frost",
+      "essence_rune": "Dekeipa",
+      "potency": "additive",
+      "effect": "Deals Frost Damage",
+      "values": { "normal": 1948, "fine": 2059, "superior": 2232, "epic": 2339, "legendary": 2534 }
+    },
+    {
+      "name": "Glyph of Shock",
+      "essence_rune": "Meip",
+      "potency": "additive",
+      "effect": "Deals Shock Damage",
+      "values": { "normal": 1948, "fine": 2059, "superior": 2232, "epic": 2339, "legendary": 2534 }
+    },
+    {
+      "name": "Glyph of Poison",
+      "essence_rune": "Kuoko",
+      "potency": "additive",
+      "effect": "Deals Poison Damage",
+      "values": { "normal": 1948, "fine": 2059, "superior": 2232, "epic": 2339, "legendary": 2534 }
+    },
+    {
+      "name": "Glyph of Foulness",
+      "essence_rune": "Haoko",
+      "potency": "additive",
+      "effect": "Deals Disease Damage",
+      "values": { "normal": 1948, "fine": 2059, "superior": 2232, "epic": 2339, "legendary": 2534 }
+    },
+    {
+      "name": "Glyph of Decrease Health",
+      "essence_rune": "Okoma",
+      "potency": "subtractive",
+      "effect": "Deals Oblivion Damage (unresistable)",
+      "values": { "normal": 3747, "fine": 3961, "superior": 4294, "epic": 4500, "legendary": 4875 }
+    },
+    {
+      "name": "Glyph of Hardening",
+      "essence_rune": "Deteri",
+      "potency": "additive",
+      "effect": "Grants a Damage Shield for 5 seconds",
+      "values": { "normal": 2531, "fine": 2641, "superior": 2857, "epic": 3038, "legendary": 3290 }
+    },
+    {
+      "name": "Glyph of Weapon Damage",
+      "essence_rune": "Okori",
+      "potency": "additive",
+      "effect": "Increases Weapon and Spell Damage for 5 seconds",
+      "values": { "normal": 268, "fine": 282, "superior": 306, "epic": 320, "legendary": 348 }
+    },
+    {
+      "name": "Glyph of Weakening",
+      "essence_rune": "Okori",
+      "potency": "subtractive",
+      "effect": "Reduces target Weapon and Spell Damage for 5 seconds",
+      "values": { "normal": 268, "fine": 282, "superior": 306, "epic": 320, "legendary": 348 }
+    },
+    {
+      "name": "Glyph of Crushing",
+      "essence_rune": "Deteri",
+      "potency": "subtractive",
+      "effect": "Reduces target Physical and Spell Resistance for 5 seconds",
+      "values": { "normal": 1247, "fine": 1302, "superior": 1408, "epic": 1498, "legendary": 1622 }
+    },
+    {
+      "name": "Glyph of Absorb Health",
+      "essence_rune": "Oko",
+      "potency": "subtractive",
+      "effect": "Deals Magic Damage and restores Health",
+      "values_damage": { "normal": 1461, "fine": 1544, "superior": 1674, "epic": 1754, "legendary": 1900 },
+      "values_restore": { "normal": 662, "fine": 700, "superior": 758, "epic": 795, "legendary": 861 }
+    },
+    {
+      "name": "Glyph of Absorb Magicka",
+      "essence_rune": "Makko",
+      "potency": "subtractive",
+      "effect": "Deals Magic Damage and restores Magicka",
+      "values_damage": { "normal": 1461, "fine": 1544, "superior": 1674, "epic": 1754, "legendary": 1900 },
+      "values_restore": { "normal": 272, "fine": 288, "superior": 312, "epic": 327, "legendary": 354 }
+    },
+    {
+      "name": "Glyph of Absorb Stamina",
+      "essence_rune": "Deni",
+      "potency": "subtractive",
+      "effect": "Deals Physical Damage and restores Stamina",
+      "values_damage": { "normal": 1461, "fine": 1544, "superior": 1674, "epic": 1754, "legendary": 1900 },
+      "values_restore": { "normal": 272, "fine": 288, "superior": 312, "epic": 327, "legendary": 354 }
+    },
+    {
+      "name": "Glyph of Prismatic Onslaught",
+      "essence_rune": "Hakeijo",
+      "potency": "subtractive",
+      "effect": "Deals Magic Damage and restores Health, Magicka, and Stamina",
+      "values_damage": { "normal": 1461, "fine": 1544, "superior": 1674, "epic": 1754, "legendary": 1900 },
+      "values_health": { "normal": 331, "fine": 350, "superior": 379, "epic": 397, "legendary": 430 },
+      "values_magicka_stamina": { "normal": 136, "fine": 144, "superior": 156, "epic": 163, "legendary": 177 }
+    }
+  ],
+  "jewelry": [
+    {
+      "name": "Glyph of Increase Magical Harm",
+      "essence_rune": "Makderi",
+      "potency": "additive",
+      "effect": "Increases Weapon and Spell Damage (also adds 10 Magicka Recovery)",
+      "values": { "normal": 134, "fine": 141, "superior": 153, "epic": 160, "legendary": 174 }
+    },
+    {
+      "name": "Glyph of Increase Physical Harm",
+      "essence_rune": "Taderi",
+      "potency": "additive",
+      "effect": "Increases Weapon and Spell Damage (also adds 10 Stamina Recovery)",
+      "values": { "normal": 134, "fine": 141, "superior": 153, "epic": 160, "legendary": 174 }
+    },
+    {
+      "name": "Glyph of Magicka Recovery",
+      "essence_rune": "Makkoma",
+      "potency": "additive",
+      "effect": "Increases Magicka Recovery",
+      "values": { "normal": 121, "fine": 133, "superior": 145, "epic": 157, "legendary": 169 }
+    },
+    {
+      "name": "Glyph of Stamina Recovery",
+      "essence_rune": "Denima",
+      "potency": "additive",
+      "effect": "Increases Stamina Recovery",
+      "values": { "normal": 121, "fine": 133, "superior": 145, "epic": 157, "legendary": 169 }
+    },
+    {
+      "name": "Glyph of Health Recovery",
+      "essence_rune": "Okoma",
+      "potency": "additive",
+      "effect": "Increases Health Recovery",
+      "values": { "normal": 121, "fine": 133, "superior": 145, "epic": 157, "legendary": 169 }
+    },
+    {
+      "name": "Glyph of Prismatic Recovery",
+      "essence_rune": "Indeko",
+      "potency": "additive",
+      "effect": "Increases Health, Magicka, and Stamina Recovery",
+      "values": { "normal": 60, "fine": 66, "superior": 72, "epic": 78, "legendary": 84 }
+    },
+    {
+      "name": "Glyph of Reduce Spell Cost",
+      "essence_rune": "Makkoma",
+      "potency": "subtractive",
+      "effect": "Reduces Magicka cost of abilities",
+      "values": { "normal": 154, "fine": 167, "superior": 179, "epic": 191, "legendary": 203 }
+    },
+    {
+      "name": "Glyph of Reduce Feat Cost",
+      "essence_rune": "Denima",
+      "potency": "subtractive",
+      "effect": "Reduces Stamina cost of abilities",
+      "values": { "normal": 154, "fine": 167, "superior": 179, "epic": 191, "legendary": 203 }
+    },
+    {
+      "name": "Glyph of Reduce Skill Cost",
+      "essence_rune": "Indeko",
+      "potency": "subtractive",
+      "effect": "Reduces Health, Magicka, and Stamina cost of abilities",
+      "values": { "normal": 101, "fine": 110, "superior": 118, "epic": 126, "legendary": 133 }
+    },
+    {
+      "name": "Glyph of Decrease Spell Harm",
+      "essence_rune": "Makderi",
+      "potency": "subtractive",
+      "effect": "Increases Spell Resistance",
+      "values": { "normal": 713, "fine": 744, "superior": 805, "epic": 856, "legendary": 927 }
+    },
+    {
+      "name": "Glyph of Decrease Physical Harm",
+      "essence_rune": "Taderi",
+      "potency": "subtractive",
+      "effect": "Increases Physical Resistance",
+      "values": { "normal": 713, "fine": 744, "superior": 805, "epic": 856, "legendary": 927 }
+    },
+    {
+      "name": "Glyph of Frost Resist",
+      "essence_rune": "Dekeipa",
+      "potency": "subtractive",
+      "effect": "Increases Frost Resistance",
+      "values": { "normal": 2708, "fine": 2857, "superior": 3095, "epic": 3250, "legendary": 3520 }
+    },
+    {
+      "name": "Glyph of Flame Resist",
+      "essence_rune": "Rakeipa",
+      "potency": "subtractive",
+      "effect": "Increases Fire Resistance",
+      "values": { "normal": 2708, "fine": 2857, "superior": 3095, "epic": 3250, "legendary": 3520 }
+    },
+    {
+      "name": "Glyph of Shock Resist",
+      "essence_rune": "Meip",
+      "potency": "subtractive",
+      "effect": "Increases Shock Resistance",
+      "values": { "normal": 2708, "fine": 2857, "superior": 3095, "epic": 3250, "legendary": 3520 }
+    },
+    {
+      "name": "Glyph of Poison Resist",
+      "essence_rune": "Kuoko",
+      "potency": "subtractive",
+      "effect": "Increases Poison Resistance",
+      "values": { "normal": 2708, "fine": 2857, "superior": 3095, "epic": 3250, "legendary": 3520 }
+    },
+    {
+      "name": "Glyph of Disease Resist",
+      "essence_rune": "Haoko",
+      "potency": "subtractive",
+      "effect": "Increases Disease Resistance",
+      "values": { "normal": 2708, "fine": 2857, "superior": 3095, "epic": 3250, "legendary": 3520 }
+    },
+    {
+      "name": "Glyph of Bashing",
+      "essence_rune": "Kaderi",
+      "potency": "additive",
+      "effect": "Increases Bash Damage (Weapon and Spell Damage for Bash)",
+      "values": { "normal": 293, "fine": 307, "superior": 320, "epic": 334, "legendary": 348 }
+    },
+    {
+      "name": "Glyph of Bracing",
+      "essence_rune": "Kaderi",
+      "potency": "subtractive",
+      "effect": "Reduces Block cost",
+      "values": { "normal": 154, "fine": 167, "superior": 179, "epic": 191, "legendary": 203 }
+    },
+    {
+      "name": "Glyph of Potion Boost",
+      "essence_rune": "Oru",
+      "potency": "additive",
+      "effect": "Increases Potion duration (seconds)",
+      "values": { "normal": 3.1, "fine": 3.2, "superior": 3.3, "epic": 3.5, "legendary": 3.6 }
+    },
+    {
+      "name": "Glyph of Potion Speed",
+      "essence_rune": "Oru",
+      "potency": "subtractive",
+      "effect": "Reduces Potion cooldown (seconds)",
+      "values": { "normal": 1, "fine": 2, "superior": 3, "epic": 4, "legendary": 5 }
+    }
+  ]
+}

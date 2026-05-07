@@ -1,0 +1,37 @@
+== Artaeum Takeaway Broth ==
+Source: Online:Artaeum Takeaway Broth (UESP raw wikitext)
+
+{{Mod Header|Summerset}}
+{{Online Recipe Summary
+|icon=Brown Chunky Soup
+|type=Delicacy
+|delicacytype=Food
+|level=1
+|quality=4
+|improvement=6
+|id=139018
+|ing1=Fish
+|qty1=20
+|ing2=Melon
+|skipcat2=y
+|qty2=5
+|ing3=Torchbug Thorax
+|skipcat3=y
+|icontype3=reagent
+|qty3=5
+|ing4=Powdered Mother of Pearl
+|skipcat4=y
+|icontype4=reagent
+|qty4=5
+|nonstandard=y
+|effects=Increase Max Health by 3326 and Health Recovery by 406 and Max Stamina by 3080 and Stamina Recovery by 338 for 2 hours. These effects are scaled based on your level.
+|desc=A broth of many different fish and mussels, boiled continuously for a fortnight before being called ready. Hearty, if pungent.
+}}
+
+Summary:
+- Type: Food (Delicacy)
+- Quality: Purple (4)
+- Improvement: 6
+- Effects: +3326 Max Health, +406 Health Recovery, +3080 Max Stamina, +338 Stamina Recovery for 2 hours (scaled)
+- Ingredients: Fish (x20), Melon (x5), Torchbug Thorax (x5), Powdered Mother of Pearl (x5)
+- Acquisition: Recipe found in Waterlogged Psijic Satchel from fishing on Artaeum. Recipe is account-bound.

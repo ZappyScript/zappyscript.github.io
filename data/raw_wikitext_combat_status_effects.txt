@@ -1,0 +1,52 @@
+== Raw Wikitext: Status Effects Section from Online:Combat ==
+
+===Status Effects===
+Upon damaging with certain types of damage there is a chance to cause certain debilitating effects to an enemy which either deal damage over time or apply a debuff to an enemy. These effects are called status effects.
+
+Chances of applying status effect are different for different types of attacks and are as follows:
+{|class=wikitable
+!Attack type!!|Chance to apply status effect
+|-
+|Weapon Enchantment's damage||20% base chance
+|-
+|Weapon Alchemical Poison's damage||20% base chance
+|-
+|Single-target direct attack ability||10% base chance
+|-
+|Area-of-effect abilities||5 % base chance
+|-
+|Single-target damage-over-time abilities||3% base chance
+|-
+|Area-of-effect damage-over-time abilities||1% base chance
+|-
+|All weapons' Light and Heavy attack||0% base chance
+|-
+|[[ON:Werewolf|Werewolf]] Light/Partially Charged/Heavy attack|| 3%/5%/10% base chance
+|}
+Damage-over-time abilities have a chance to apply status effect on every tick of damage.
+
+The base chance of applying status effect can be multiplied by the [[ON:Charged|Charged]] weapon trait, Skill Passives like [[ON:Elemental_Force|Elemental Force]] from the [[ON:Destruction_Staff|Destruction staff]] [[ON:Skills|skill]] tree, Sets like [[ON:Threads of War|Threads of War]] and the [[ON:Champion|Champion]] passives [[ON:Champion#Extended Might|Flawless Ritual]] and [[ON:Champion#Extended Might|Battle Mastery]].
+
+====[[ON:Burning|Burning]]====
+The Burning status can be applied by dealing [[ON:Flame Damage|Flame Damage]] to a target. When you apply the Burning status effect on an enemy, they take flame damage over time based on your {{ESO Magicka Link|Max}} and {{ESO Spell Damage Link}}. Burning effect lasts 4 seconds and ticks every 2 seconds.
+
+====[[ON:Chilled|Chilled]]====
+The Chilled status can be applied by dealing [[ON:Frost Damage|Frost Damage]] to a target. A Chilled enemy takes instant frost damage and suffers from [[ON:Buffs#Debuffs|Minor Maim]] debuff for 4 seconds, reducing their damage by 5%. If you have an ice staff as your active weapon at the time it is applied, it will also apply [[ON:Buffs#Debuffs|Minor Brittle]], increasing their critical damage taken.
+
+====[[ON:Concussion|Concussion]]====
+The Concussion status can be applied by dealing [[ON:Shock Damage|Shock Damage]] to a target. A Concussed enemy takes instant shock damage, increased by 15% if Concussion was already recently applied, and suffers from [[ON:Buffs#Vulnerability|Minor Vulnerability]] for 4 seconds, increasing their damage taken by 5%.
+
+====[[ON:Poisoned|Poisoned]]====
+The Poisoned status can be applied by dealing [[ON:Poison Damage|Poison Damage]] to a target. When you apply poisoned status effect on an enemy, they take Poison damage over time, increased by up to 100% based on their missing {{ESO Health Link}}. Poisoned effect lasts 4 seconds and ticks every 2 seconds.
+
+====[[ON:Diseased|Diseased]]====
+The Diseased status can be applied by dealing [[ON:Disease Damage|Disease Damage]] to a target. A Diseased enemy takes instant direct disease damage that splashes in a 6 meter radius to enemies, up to once every 4 seconds. The enemy also suffers from [[ON:Buffs#Debuffs|Minor Defile]] debuff for 4 seconds, decreasing their healing received and damage shield strength by 6%.
+
+====[[ON:Hemorrhaging|Hemorrhaging]]====
+The Hemorrhaging status can be applied by dealing [[ON:Bleed Damage|Bleed Damage]] to a target. When you apply Hemorrhaging status effect on an enemy, they take bleed damage over time, stacking up to 3 times. Each stack increases the damage by 25%. Hemorrhaging effect lasts 4 seconds and ticks every 2 seconds.
+
+====[[ON:Sundered|Sundered]]====
+The Sundered status can be applied by dealing [[ON:Physical Damage|Physical Damage]] to a target. A Sundered enemy takes instant physical damage and suffers from [[ON:Buffs#Debuffs|Minor Breach]] debuff for 4 seconds, decreasing their physical and spell resistance by 2974. Applying Sundered will also increase your {{ESO Weapon Damage Link}} and {{ESO Spell Damage Link}} by 100 for 4 seconds.
+
+====[[ON:Overcharged|Overcharged]]====
+The Overcharged status can be applied by dealing [[ON:Magic Damage|Magic Damage]] to a target. An Overcharged enemy takes instant magic damage and restores 65 {{ESO Magicka Link}} to the caster. They also suffer from [[ON:Buffs#Debuffs|Minor Magickasteal]] for 4 seconds, which restores 168 magicka per second to players dealing damage to them.

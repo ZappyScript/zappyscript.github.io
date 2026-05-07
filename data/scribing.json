@@ -1,0 +1,3556 @@
+{
+  "grimoires": [
+    {
+      "name": "Banner Bearer",
+      "skill_line": "Support",
+      "description": "Bring out a banner to inspire yourself and nearby group members.",
+      "cast_time": "Instant",
+      "cost": "459 Magicka and 459 Stamina every two seconds",
+      "radius": "8 meters",
+      "focus_scripts": [
+        {
+          "script": "Flame Damage",
+          "effects": [
+            "Increases damage done with damage over time effects by 6%.",
+            "Cost: 459 Magicka and 459 Stamina every two seconds"
+          ],
+          "skill_name": "Fiery Banner"
+        },
+        {
+          "script": "Immobilize",
+          "effects": [
+            "You cleanse yourself of snares and immobilizations and are immune to them while the banner is active.",
+            "Cost: 720 Health and 720 Stamina every two seconds"
+          ],
+          "skill_name": "Binding Banner"
+        },
+        {
+          "script": "Magic Damage",
+          "effects": [
+            "Increases Magical damage done by 6%.",
+            "Cost: 459 Magicka and 459 Stamina every two seconds"
+          ],
+          "skill_name": "Magical Banner"
+        },
+        {
+          "script": "Mitigation",
+          "effects": [
+            "Reduces damage taken by 6%.",
+            "Cost: 459 Magicka and 459 Stamina every two seconds"
+          ],
+          "skill_name": "Fortifying Banner"
+        },
+        {
+          "script": "Multi-Target",
+          "effects": [
+            "Increases damage done with area of effect attacks by 6%.",
+            "Cost: 459 Magicka and 459 Stamina every two seconds"
+          ],
+          "skill_name": "Shattering Banner"
+        },
+        {
+          "script": "Physical Damage",
+          "effects": [
+            "Increases Martial damage done by 6%.",
+            "Cost: 459 Magicka and 459 Stamina every two seconds"
+          ],
+          "skill_name": "Sundering Banner"
+        },
+        {
+          "script": "Restore Resources",
+          "effects": [
+            "Reduce the cost of non-Ultimate abilities by 8%.",
+            "Cost: 459 Magicka and 459 Stamina every two seconds"
+          ],
+          "skill_name": "Restorative Banner"
+        },
+        {
+          "script": "Shock Damage",
+          "effects": [
+            "Increases damage done with direct damage by 6%.",
+            "Cost: 459 Magicka and 459 Stamina every two seconds",
+            "}"
+          ],
+          "skill_name": "Shocking Banner"
+        }
+      ],
+      "signature_scripts": [
+        {
+          "script": "Cavalier's Charge",
+          "effects": [
+            "Increase your Weapon and Spell Damage by 6 for every 1% bonus Movement Speed, up to a max of 450."
+          ]
+        },
+        {
+          "script": "Class Mastery",
+          "effects": [
+            "Depends on class. See Class Mastery page for full details."
+          ]
+        },
+        {
+          "script": "Crusader's Defiance",
+          "effects": [
+            "Reduce the effectiveness of negative snares by 30%."
+          ]
+        },
+        {
+          "script": "Druid's Resurgence",
+          "effects": [
+            "Increases Health, Magicka, and Stamina Recovery of other group members by 139."
+          ]
+        },
+        {
+          "script": "Sage's Remedy",
+          "effects": [
+            "Heals for 949 Health every 2 seconds."
+          ]
+        },
+        {
+          "script": "Thief's Swiftness",
+          "effects": [
+            "Reduce the cost of Sprint by 22%."
+          ]
+        },
+        {
+          "script": "Warmage's Defense",
+          "effects": [
+            "Grants a damage shield every 3 seconds for 3 seconds that absorbs up to 1293 damage."
+          ]
+        },
+        {
+          "script": "Wayfarer's Mastery",
+          "effects": [
+            "You count as being in a PvP area for Battle Resurrection, reducing the time it takes to resurrect another player.",
+            "}"
+          ]
+        }
+      ],
+      "affix_scripts": [
+        {
+          "script": "Berserk",
+          "effects": [
+            "Grants Minor Berserk, increasing damage done by 5%."
+          ]
+        },
+        {
+          "script": "Brutality and Sorcery",
+          "effects": [
+            "Grants Major Brutality and Major Sorcery, increasing Weapon and Spell Damage by 20%."
+          ]
+        },
+        {
+          "script": "Courage",
+          "effects": [
+            "Grants Minor Courage, increasing Weapon and Spell Damage by 215."
+          ]
+        },
+        {
+          "script": "Heroism",
+          "effects": [
+            "Grants Minor Heroism, generating 1 Ultimate every 1.5 seconds."
+          ]
+        },
+        {
+          "script": "Intellect and Endurance",
+          "effects": [
+            "Grants Minor Intellect and Minor Endurance, increasing Magicka and Stamina Recovery by 15%."
+          ]
+        },
+        {
+          "script": "Protection",
+          "effects": [
+            "Grants Minor Protection, reducing damage taken by 5%."
+          ]
+        },
+        {
+          "script": "Resolve",
+          "effects": [
+            "Grants Minor Resolve, increasing Physical and Spell Resistance by 2974."
+          ]
+        },
+        {
+          "script": "Savagery and Prophecy",
+          "effects": [
+            "Grants you Major Savagery and Major Prophecy, increasing Weapon and Spell Critical rating by 2629.",
+            "}"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Elemental Explosion",
+      "skill_line": "Destruction Staff",
+      "description": "Channel the power in your staff to fling a bolt of volatile magic, causing an elemental explosion at the target location.",
+      "cast_time": "2 seconds",
+      "cost": "3704 Magicka",
+      "radius": "10 meters",
+      "target": "Ground",
+      "focus_scripts": [
+        {
+          "script": "Dispel",
+          "effects": [
+            "Remove up to 3 enemy area effect abilities."
+          ],
+          "skill_name": "Dispelling Explosion"
+        },
+        {
+          "script": "Flame Damage",
+          "effects": [
+            "Deals 8225 Flame damage to enemies."
+          ],
+          "skill_name": "Fiery Explosion"
+        },
+        {
+          "script": "Frost Damage",
+          "effects": [
+            "Deals 8225 Frost damage to enemies."
+          ],
+          "skill_name": "Chilling Explosion"
+        },
+        {
+          "script": "Knockback",
+          "effects": [
+            "Knocks Enemies back 12 meters."
+          ],
+          "skill_name": "Repelling Explosion"
+        },
+        {
+          "script": "Magic Damage",
+          "effects": [
+            "Deals 8225 Magic damage to enemies."
+          ],
+          "skill_name": "Magical Explosion"
+        },
+        {
+          "script": "Shock Damage",
+          "effects": [
+            "Deals 8225 Shock damage to enemies."
+          ],
+          "skill_name": "Shocking Explosion"
+        },
+        {
+          "script": "Stun",
+          "effects": [
+            "Stuns enemies for 5 seconds."
+          ],
+          "skill_name": "Dazing Explosion"
+        },
+        {
+          "script": "Trauma",
+          "effects": [
+            "Afflicts enemies with 4032 Healing Absorption for 3 seconds. Duration 3 seconds.",
+            "}"
+          ],
+          "skill_name": "Traumatic Explosion"
+        }
+      ],
+      "signature_scripts": [
+        {
+          "script": "Assassin's Misery",
+          "effects": [
+            "Afflicts enemies with Burning, Chill, and Concussion."
+          ]
+        },
+        {
+          "script": "Class Mastery",
+          "effects": [
+            "Depends on class. See Class Mastery page for full details."
+          ]
+        },
+        {
+          "script": "Druid's Resurgence",
+          "effects": [
+            "Restores 441 Magicka to you per enemy hit."
+          ]
+        },
+        {
+          "script": "Hunter's Snare",
+          "effects": [
+            "Create a field of distortion under the first enemy hit for 6 seconds, reducing the Movement Speed of enemies inside by 40%."
+          ]
+        },
+        {
+          "script": "Immobilizing Strike",
+          "effects": [
+            "Immobilizes enemies for 3 seconds."
+          ]
+        },
+        {
+          "script": "Lingering Torment",
+          "effects": [
+            "Deals 5950 Magic Damage over 20 seconds to enemies."
+          ]
+        },
+        {
+          "script": "Warmage's Defense",
+          "effects": [
+            "Grants you a damage shield that absorbs 3204 damage per enemy hit for 6 seconds.",
+            "}"
+          ]
+        }
+      ],
+      "affix_scripts": [
+        {
+          "script": "Brittle",
+          "effects": [
+            "Afflicts enemies with Minor Brittle for 20 seconds, increasing their Critical Damage taken by 10%."
+          ]
+        },
+        {
+          "script": "Brutality and Sorcery",
+          "effects": [
+            "If an enemy was hit, grants you Major Brutality and Major Sorcery for 20 seconds, increasing Weapon and Spell Damage by 20%."
+          ]
+        },
+        {
+          "script": "Cowardice",
+          "effects": [
+            "Afflicts enemies with Minor Cowardice for 20 seconds, reducing Weapon and Spell Damage by 215."
+          ]
+        },
+        {
+          "script": "Defile",
+          "effects": [
+            "Afflicts enemies with Minor Defile, which reduces healing received and damage shield strength by 6% for 20 seconds."
+          ]
+        },
+        {
+          "script": "Enervation",
+          "effects": [
+            "Afflicts enemies with Minor Enervation for 20 seconds, reducing Critical Damage by 10%."
+          ]
+        },
+        {
+          "script": "Lifesteal",
+          "effects": [
+            "Afflicts enemies with Minor Lifesteal for 20 seconds, healing attackers for 600 Health every 1 second."
+          ]
+        },
+        {
+          "script": "Magickasteal",
+          "effects": [
+            "Afflicts enemies with Minor Magickasteal for 20 seconds, restoring 168 Magicka to attackers every 1 second."
+          ]
+        },
+        {
+          "script": "Off Balance",
+          "effects": [
+            "Sets enemies Off Balance for 7 seconds.",
+            "}"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Mender's Bond",
+      "skill_line": "Restoration Staff",
+      "description": "Tether yourself to an ally, manifesting a life link between you and them.",
+      "cast_time": "Instant",
+      "cost": "3969 Magicka",
+      "range": "20 meters",
+      "duration": "12 seconds",
+      "focus_scripts": [
+        {
+          "script": "Damage Shield",
+          "effects": [
+            "Grants the ally and other allies in the link a damage shield that absorbs 942 damage every 1 second."
+          ],
+          "skill_name": "Warding Bond"
+        },
+        {
+          "script": "Generate Ultimate",
+          "effects": [
+            "Transfers 1 Ultimate from you to the ally every 1 second."
+          ],
+          "skill_name": "Heroic Bond"
+        },
+        {
+          "script": "Healing",
+          "effects": [
+            "Heals the ally and other allies in the link for 754 Health every 1 second."
+          ],
+          "skill_name": "Healing Bond"
+        },
+        {
+          "script": "Immobilize",
+          "effects": [
+            "Removes and grants immunity to snares and other immobilizations for 1 second to the ally and other allies in the link."
+          ],
+          "skill_name": "Binding Bond"
+        },
+        {
+          "script": "Magic Damage",
+          "effects": [
+            "Grant's the ally magical thorns which deal 440 Magic Damage to attackers, scaling off the ally's stats."
+          ],
+          "skill_name": "Magical Bond"
+        },
+        {
+          "script": "Mitigation",
+          "effects": [
+            "Transfers 10% of the damage the allied player or companion and other allied players or companions in the link take to you."
+          ],
+          "skill_name": "Fortifying Bond"
+        },
+        {
+          "script": "Restore Resources",
+          "effects": [
+            "Restores 215 Magicka and Stamina to the ally and other allies in the link every 1 second.Resources",
+            "}"
+          ],
+          "skill_name": "Restorative Bond"
+        }
+      ],
+      "signature_scripts": [
+        {
+          "script": "Class Mastery",
+          "effects": [
+            "Depends on class. See Class Mastery page for full details."
+          ]
+        },
+        {
+          "script": "Crusader's Defiance",
+          "effects": [
+            "Grants immunity to disabling effects for 3 seconds to the ally."
+          ]
+        },
+        {
+          "script": "Druid's Resurgence",
+          "effects": [
+            "Restores 74 Magicka and 74 Stamina every second for 6 seconds to the ally and other allies when they leave the link."
+          ]
+        },
+        {
+          "script": "Hunter's Snare",
+          "effects": [
+            "Reduces the Movement Speed of enemies in the link by 30% for 2 seconds."
+          ]
+        },
+        {
+          "script": "Knight's Valor",
+          "effects": [
+            "Increases Block amount by 8% and reduces Block cost by 8% for the ally and other allies in the link."
+          ]
+        },
+        {
+          "script": "Sage's Remedy",
+          "effects": [
+            "Heals the ally and other allies when they leave the link for 12774 Health over 5 seconds."
+          ]
+        },
+        {
+          "script": "Warmage's Defense",
+          "effects": [
+            "Grants a damage shield when other allies leave the link that absorbs 1749 damage for 6 seconds.",
+            "}"
+          ]
+        }
+      ],
+      "affix_scripts": [
+        {
+          "script": "Breach",
+          "effects": [
+            "Afflicts Minor Breach to enemies in the link for 10 seconds, reducing Physical Resistance and Spell Resistance."
+          ]
+        },
+        {
+          "script": "Brittle",
+          "effects": [
+            "Afflicts Minor Brittle to enemies in the link for 10 seconds, increasing their Critical Damage taken by 10%."
+          ]
+        },
+        {
+          "script": "Courage",
+          "effects": [
+            "Grants Minor Courage to the ally and allies in the link for 10 seconds, increasing Weapon and Spell Damage by 215."
+          ]
+        },
+        {
+          "script": "Empower",
+          "effects": [
+            "Grants Empower to the ally and allies in the link for 10 seconds, increasing the damage of Heavy Attacks against monsters by 70%."
+          ]
+        },
+        {
+          "script": "Heroism",
+          "effects": [
+            "Grants Minor Heroism to the ally and allies in the link for 10 seconds, generating 1 Ultimate every 1.5 seconds."
+          ]
+        },
+        {
+          "script": "Intellect and Endurance",
+          "effects": [
+            "Grants Minor Intellect and Minor Endurance to the ally and allies in the link for 10 seconds, increasing Magicka and Stamina Recovery by 15%."
+          ]
+        },
+        {
+          "script": "Maim",
+          "effects": [
+            "Afflicts Minor Maim to enemies in the link for 10 seconds, reducing damage done by 5%."
+          ]
+        },
+        {
+          "script": "Protection",
+          "effects": [
+            "Grants Minor Protection to the ally and allies in the link for 10 seconds, reducing damage taken by 5%."
+          ]
+        },
+        {
+          "script": "Vitality",
+          "effects": [
+            "Grants Minor Vitality to the ally and allies in the link for 10 seconds, increasing healing received by 6%.",
+            "}"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Shield Throw",
+      "skill_line": "One Hand and Shield",
+      "description": "Hurl your shield at an enemy, which then returns to you.",
+      "cast_time": "Instant",
+      "cost": "3553 Stamina",
+      "range": "28 meters",
+      "target": "Enemy",
+      "focus_scripts": [
+        {
+          "script": "Immobilize",
+          "effects": [
+            "Deals 2145 Physical Damage to an enemy and immobilizes them for 3 seconds.",
+            "Range: 28 meters",
+            "Cost: 3553 Stamina"
+          ],
+          "skill_name": "Binding Throw"
+        },
+        {
+          "script": "Knockback",
+          "effects": [
+            "Deals 2145 Physical Damage to an enemy and knocks them back 8 meters.",
+            "Range: 28 meters",
+            "Cost: 3553 Stamina"
+          ],
+          "skill_name": "Repelling Throw"
+        },
+        {
+          "script": "Magic Damage",
+          "effects": [
+            "Deals 4290 Magic Damage to an enemy.",
+            "Range: 28 meters",
+            "Cost: 2646 Magicka"
+          ],
+          "skill_name": "Magical Throw"
+        },
+        {
+          "script": "Multi-Target",
+          "effects": [
+            "Deals 2145 Physical Damage to an enemy and bounces up to 2 times to random nearby enemies, dealing 2860 Physical Damage and 3575 Physical Damage.",
+            "Range: 28 meters",
+            "Cost: 3553 Stamina"
+          ],
+          "skill_name": "Shattering Throw"
+        },
+        {
+          "script": "Physical Damage",
+          "effects": [
+            "Deals 4290 Physical Damage to an enemy.",
+            "Range: 28 meters",
+            "Cost: 2538 Stamina"
+          ],
+          "skill_name": "Sundering Throw"
+        },
+        {
+          "script": "Pull",
+          "effects": [
+            "Deals 2145 Physical Damage to an enemy, pulls them to you, and taunts them for 15 seconds if they are not already taunted.",
+            "Range: 22 meters",
+            "Cost: 3553 Stamina"
+          ],
+          "skill_name": "Leashing Throw"
+        },
+        {
+          "script": "Taunt",
+          "effects": [
+            "Deals 2145 Physical Damage to an enemy and taunts them for 15 seconds.",
+            "Range: 28 meters",
+            "Cost: 2538 Stamina",
+            "}"
+          ],
+          "skill_name": "Goading Throw"
+        }
+      ],
+      "signature_scripts": [
+        {
+          "script": "Class Mastery",
+          "effects": [
+            "Depends on class. See Class Mastery page for full details."
+          ]
+        },
+        {
+          "script": "Druid's Resurgence",
+          "effects": [
+            "Increases your Health, Magicka, and Stamina Recovery by 152 for 10 seconds on return."
+          ]
+        },
+        {
+          "script": "Fencer's Parry",
+          "effects": [
+            "Deflects the next direct damage attack made against you within 3 seconds on return. This can occur once every 3 seconds."
+          ]
+        },
+        {
+          "script": "Knight's Valor",
+          "effects": [
+            "Deals 315 Physical Damage and Bashes the enemy."
+          ]
+        },
+        {
+          "script": "Lingering Torment",
+          "effects": [
+            "Deals 3570 Physical Damage over 10 seconds to the enemy. This effect can trigger your weapon enchantment."
+          ]
+        },
+        {
+          "script": "Sage's Remedy",
+          "effects": [
+            "Heals you for 2591 Health on return, scaling off your Max Health."
+          ]
+        },
+        {
+          "script": "Thief's Swiftness",
+          "effects": [
+            "Grants you the ability to pass through enemies for 5 seconds on return."
+          ]
+        },
+        {
+          "script": "Wayfarer's Mastery",
+          "effects": [
+            "Increases your Bash damage by 333 for 5 seconds on return.",
+            "}"
+          ]
+        }
+      ],
+      "affix_scripts": [
+        {
+          "script": "Cowardice",
+          "effects": [
+            "Afflicts the enemy with Major Cowardice for 10 seconds, reducing Weapon and Spell Damage by 430."
+          ]
+        },
+        {
+          "script": "Enervation",
+          "effects": [
+            "Afflicts the enemy with Minor Enervation for 10 seconds, reducing Critical Damage by 10%."
+          ]
+        },
+        {
+          "script": "Evasion",
+          "effects": [
+            "Grants you Major Evasion for 10 seconds on return, reducing damage from area attacks by 20%."
+          ]
+        },
+        {
+          "script": "Interrupt",
+          "effects": [
+            "Interrupts enemies that are casting."
+          ]
+        },
+        {
+          "script": "Maim",
+          "effects": [
+            "Afflicts the enemy with Major Maim for 10 seconds, reducing damage done by 10%."
+          ]
+        },
+        {
+          "script": "Off Balance",
+          "effects": [
+            "Sets the enemy Off Balance for 7 seconds."
+          ]
+        },
+        {
+          "script": "Resolve",
+          "effects": [
+            "Grants you Major Resolve for 10 seconds on return, increasing Physical and Spell Resistance by 5948."
+          ]
+        },
+        {
+          "script": "Vitality",
+          "effects": [
+            "Grants you Major Vitality for 10 seconds on return, increasing healing received and damage shield strength by 12%.",
+            "}"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Smash",
+      "skill_line": "Two Handed",
+      "description": "Drag your weapon along the ground to smash a cone in front of you.",
+      "cast_time": "0.6 seconds.",
+      "cost": "3299 Stamina",
+      "radius": "8 meters",
+      "target": "Cone",
+      "focus_scripts": [
+        {
+          "script": "Bleed Damage",
+          "effects": [
+            "colspan=2|",
+            "Deals 4113 Bleed Damage to enemies. Beneficial and Signature scripts only apply to you.",
+            "Cost: 3299 Stamina"
+          ],
+          "skill_name": "Bloody Smash"
+        },
+        {
+          "script": "Damage Shield",
+          "effects": [
+            "colspan=2|",
+            "Grants you and your allies a damage shield that absorbs 6047 damage for 6 seconds. Beneficial and Signature scripts only apply to you.",
+            "Cost: 4315 Stamina"
+          ]
+        },
+        {
+          "script": "Healing",
+          "effects": [
+            "colspan=2|",
+            "Heals you and your allies for 6047 Health. Beneficial and Signature scripts only apply to you.",
+            "Cost: 4315 Stamina"
+          ]
+        },
+        {
+          "script": "Knockback",
+          "effects": [
+            "colspan=2|",
+            "Deals 2055 Physical Damage to enemies and knocks them back 8 meters and stuns them for 1.8 seconds. Beneficial and Signature scripts only apply to you.",
+            "Cost: 3299 Stamina"
+          ],
+          "skill_name": "Dazing Smash"
+        },
+        {
+          "script": "Magic Damage",
+          "effects": [
+            "colspan=2|",
+            "Deals 4133 Magic Damage to enemies. Beneficial and Signature scripts only apply to you.",
+            "Cost: 3440 Magicka"
+          ],
+          "skill_name": "Magical Smash"
+        },
+        {
+          "script": "Physical Damage",
+          "effects": [
+            "colspan=2|",
+            "Deals 4133 Physical Damage to enemies. Beneficial and Signature scripts only apply to you.",
+            "Cost: 3299 Stamina"
+          ],
+          "skill_name": "Sundering Smash"
+        },
+        {
+          "script": "Stun",
+          "effects": [
+            "colspan=2|",
+            "Deals 2055 Physical Damage to enemies and fears them for 3 seconds. Beneficial and Signature scripts only apply to you.",
+            "Cost: 3299 Stamina"
+          ],
+          "skill_name": "Dazing Smash"
+        },
+        {
+          "script": "Taunt",
+          "effects": [
+            "colspan=2|",
+            "Deals 2055 Physical Damage to enemies and taunts the first enemy hit to attack you for 15 seconds. Beneficial and Signature scripts only apply to you.",
+            "Cost: 3299 Stamina",
+            "}"
+          ],
+          "skill_name": "Repelling Smash"
+        }
+      ],
+      "signature_scripts": [
+        {
+          "script": "Class Mastery",
+          "effects": [
+            "Depends on class. See Class Mastery page for full details."
+          ]
+        },
+        {
+          "script": "Crusader's Defiance",
+          "effects": [
+            "Removes and grants immunity to snares and immobilizations for 4 seconds."
+          ]
+        },
+        {
+          "script": "Druid's Resurgence",
+          "effects": [
+            "Restores 1104 Stamina over 10 seconds."
+          ]
+        },
+        {
+          "script": "Fencer's Parry",
+          "effects": [
+            "Deflects the next direct damage attack made against you within 3 seconds. This can occur once every 3 seconds."
+          ]
+        },
+        {
+          "script": "Immobilizing Strike",
+          "effects": [
+            "Immobilizes enemies for 3 seconds."
+          ]
+        },
+        {
+          "script": "Leeching Thirst",
+          "effects": [
+            "Heals you for 33% of the damage done."
+          ]
+        },
+        {
+          "script": "Lingering Torment",
+          "effects": [
+            "Deals 5950 Physical Damage over 20 seconds to enemies."
+          ]
+        },
+        {
+          "script": "Sage's Remedy",
+          "effects": [
+            "Heals for 3500 Health over 10 seconds."
+          ]
+        },
+        {
+          "script": "Wayfarer's Mastery",
+          "effects": [
+            "Grants you the bonus of the Follow Up passive ability.",
+            "}"
+          ]
+        }
+      ],
+      "affix_scripts": [
+        {
+          "script": "Berserk",
+          "effects": [
+            "Grants Minor Berserk for 20 seconds, increasing damage done by 5%."
+          ]
+        },
+        {
+          "script": "Breach",
+          "effects": [
+            "Afflicts enemies with Minor Breach for 20 seconds, reducing Physical and Spell Resistance by 2974."
+          ]
+        },
+        {
+          "script": "Expedition",
+          "effects": [
+            "Grants Minor Expedition for 20 seconds, increasing Movement Speed by 15%."
+          ]
+        },
+        {
+          "script": "Force",
+          "effects": [
+            "Grants Minor Force for 20 seconds, increasing Critical Damage by 10%."
+          ]
+        },
+        {
+          "script": "Interrupt",
+          "effects": [
+            "Interrupts enemies that are casting."
+          ]
+        },
+        {
+          "script": "Maim",
+          "effects": [
+            "Afflicts enemies with Minor Maim for 20 seconds, reducing damage done by 5%."
+          ]
+        },
+        {
+          "script": "Mangle",
+          "effects": [
+            "Afflicts enemies with Minor Mangle for 20 seconds, reducing Max Health by 10%."
+          ]
+        },
+        {
+          "script": "Vitality",
+          "effects": [
+            "Grants Minor Vitality for 20 seconds, increasing healing received by 6%.",
+            "}"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Soul Burst",
+      "skill_line": "Soul Magic",
+      "description": "Unleash a powerful burst of soul magic around you.",
+      "cast_time": "Instant",
+      "cost": "3553 Magicka",
+      "radius": "8 meters",
+      "target": "Area",
+      "focus_scripts": [
+        {
+          "script": "Damage Shield",
+          "effects": [
+            "colspan=2|",
+            "Grants you and your allies a damage shield that absorbs 5568 damage for 6 seconds, scaling off the higher of your Max Health or Magicka, and capped at 55% of your Max Health. Beneficial and Affix scripts apply to you or an ally.",
+            "Cost: 3553 Magicka"
+          ]
+        },
+        {
+          "script": "Healing",
+          "effects": [
+            "colspan=2|",
+            "Heals you and your allies for 5666 Health. Beneficial and Affix scripts apply to you and your allies.",
+            "Cost: 4568 Magicka"
+          ]
+        },
+        {
+          "script": "Immobilize",
+          "effects": [
+            "colspan=2|",
+            "Immobilizes enemies for 3 seconds. Beneficial and Affix scripts only apply to you.",
+            "3553 Magicka"
+          ],
+          "skill_name": "Binding Burst"
+        },
+        {
+          "script": "Magic Damage",
+          "effects": [
+            "colspan=2|",
+            "Deals 3777 Magic Damage to enemies. Beneficial and Affix scripts only apply to you.",
+            "Cost: 3553 Magicka"
+          ],
+          "skill_name": "Magical Burst"
+        },
+        {
+          "script": "Physical Damage",
+          "effects": [
+            "colspan=2|",
+            "Deals 3777 Physical Damage to enemies. Beneficial and Affix scripts only apply to you.",
+            "Cost: 2892 Stamina"
+          ],
+          "skill_name": "Sundering Burst"
+        },
+        {
+          "script": "Pull",
+          "effects": [
+            "colspan=2|",
+            "After 2 seconds, pull enemies within 8 meters to you. Beneficial and Affix scripts only apply to you.",
+            "Cost: 3553 Magicka"
+          ],
+          "skill_name": "Leashing Burst"
+        },
+        {
+          "script": "Shock Damage",
+          "effects": [
+            "colspan=2|",
+            "Deals 3777 Shock Damage to enemies. Beneficial and Affix scripts only apply to you.",
+            "Cost: 3553 Magicka"
+          ],
+          "skill_name": "Shocking Burst"
+        },
+        {
+          "script": "Frost Damage",
+          "effects": [
+            "colspan=2|",
+            "Deals 3777 Frost Damage to enemies. Beneficial and Affix scripts only apply to you.",
+            "Cost: 3553 Magicka"
+          ],
+          "skill_name": "Chilling Burst"
+        },
+        {
+          "script": "Bleed Damage",
+          "effects": [
+            "colspan=2|",
+            "Deals 3777 Bleed Damage to enemies. Beneficial and Affix scripts only apply to you.",
+            "Cost: 2892 Stamina"
+          ],
+          "skill_name": "Bloody Burst"
+        },
+        {
+          "script": "Disease Damage",
+          "effects": [
+            "colspan=2|",
+            "Deals 3777 Disease Damage to enemies. Beneficial and Affix scripts only apply to you.",
+            "Cost: 2892 Stamina",
+            "}"
+          ],
+          "skill_name": "Pestilent Burst"
+        }
+      ],
+      "signature_scripts": [
+        {
+          "script": "Anchorite's Cruelty",
+          "effects": [
+            "Consumes a Soul Gem to deal 2.8% of the enemy's Max Health as Oblivion Damage every 2 seconds for 10 seconds, up to a maximum of 2800 damage. Deals up to 100% more damage to enemies under 50% Health, and can occur once every 10 seconds."
+          ]
+        },
+        {
+          "script": "Anchorite's Potency",
+          "effects": [
+            "Consumes a Soul Gem to generate 3 Ultimate , up to once every 5 seconds."
+          ]
+        },
+        {
+          "script": "Class Mastery",
+          "effects": [
+            "Depends on class. See Class Mastery page for full details."
+          ]
+        },
+        {
+          "script": "Crusader's Defiance",
+          "effects": [
+            "Removes up to 1 negative effect."
+          ]
+        },
+        {
+          "script": "Hunter's Snare",
+          "effects": [
+            "Reduces the Movement Speed of enemies by 30% for 6 seconds."
+          ]
+        },
+        {
+          "script": "Lingering Torment",
+          "effects": [
+            "Deals 6290 Magic Damage over 20 seconds to enemies."
+          ]
+        },
+        {
+          "script": "Sage's Remedy",
+          "effects": [
+            "Heals for 3775 Health over 10 seconds.",
+            "}"
+          ]
+        }
+      ],
+      "affix_scripts": [
+        {
+          "script": "Breach",
+          "effects": [
+            "Afflicts enemies with Minor Breach for 20 seconds, reducing Physical and Spell Resistance by 2974."
+          ]
+        },
+        {
+          "script": "Courage",
+          "effects": [
+            "Grants Minor Courage for 20 seconds, increasing Weapon and Spell Damage by 215."
+          ]
+        },
+        {
+          "script": "Expedition",
+          "effects": [
+            "Grants Minor Expedition for 20 seconds, increasing Movement Speed by 15%."
+          ]
+        },
+        {
+          "script": "Intellect and Endurance",
+          "effects": [
+            "Grants Minor Intellect and Minor Endurance for 20 seconds, increasing Magicka and Stamina Recovery by 15%."
+          ]
+        },
+        {
+          "script": "Interrupt",
+          "effects": [
+            "Interrupts enemies that are casting."
+          ]
+        },
+        {
+          "script": "Magickasteal",
+          "effects": [
+            "Afflicts enemies with Minor Magickasteal for 20 seconds, restoring 168 Magicka to attackers every 1 second."
+          ]
+        },
+        {
+          "script": "Maim",
+          "effects": [
+            "Afflicts enemies with Minor Maim for 20 seconds, reducing damage done by 5%."
+          ]
+        },
+        {
+          "script": "Resolve",
+          "effects": [
+            "Grants Minor Resolve for 20 seconds, increasing Physical and Spell Resistance by 2974.",
+            "}"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Torchbearer",
+      "skill_line": "Fighters Guild",
+      "description": "Conjure an imbued torch and sweep the area in front of you three times with its power.",
+      "cost": "2495 Stamina",
+      "radius": "8 meters",
+      "target": "Cone",
+      "focus_scripts": [
+        {
+          "script": "Bleed Damage",
+          "effects": [
+            "colspan=2|",
+            "Deals 3186 Bleed Damage to enemies with each sweep. Beneficial Signature and Affix scripts only apply to you.",
+            "Cost: 2495 Stamina"
+          ],
+          "skill_name": "Bloody Torch"
+        },
+        {
+          "script": "Flame Damage",
+          "effects": [
+            "colspan=2|",
+            "Deals 3186 Flame Damage to enemies with each sweep. Beneficial Signature and Affix scripts only apply to you.",
+            "Cost: 2495 Stamina"
+          ],
+          "skill_name": "Fiery Torch"
+        },
+        {
+          "script": "Generate Ultimate",
+          "effects": [
+            "colspan=2|",
+            "Generates 1 Ultimate to you and your allies with each sweep. Beneficial Signature and Affix scripts apply to you and your allies.",
+            "Cost: 3742 Stamina"
+          ]
+        },
+        {
+          "script": "Healing",
+          "effects": [
+            "colspan=2|",
+            "Heals you and your allies for 4343 Health with each sweep. Beneficial Signature and Affix scripts apply to you and your allies.",
+            "Cost: 3742 Stamina"
+          ]
+        },
+        {
+          "script": "Knockback",
+          "effects": [
+            "colspan=2|",
+            "Knocks enemies back 5 meters with each sweep.",
+            "Cost: 2495 Stamina"
+          ],
+          "skill_name": "Repelling Torch"
+        },
+        {
+          "script": "Physical Damage",
+          "effects": [
+            "colspan=2|",
+            "Deals 3186 Physical Damage to enemies with each sweep. Beneficial Signature and Affix scripts only apply to you.",
+            "Cost: 2911 Stamina"
+          ],
+          "skill_name": "Sundering Torch"
+        },
+        {
+          "script": "Stun",
+          "effects": [
+            "colspan=2|",
+            "Reduces the Movement Speed of enemies by 40% for 4 seconds on the first sweep, immobilizes for 3 seconds on the second sweep, and stuns for 3 seconds on the third sweep. Beneficial Signature and Affix scripts only apply to you.",
+            "Cost: 2911 Stamina",
+            "}"
+          ],
+          "skill_name": "Dazing Torch"
+        }
+      ],
+      "signature_scripts": [
+        {
+          "script": "Class Mastery",
+          "effects": [
+            "Depends on class. See Class Mastery page for full details."
+          ]
+        },
+        {
+          "script": "Crusader's Defiance",
+          "effects": [
+            "Removes up to 1 negative effect with each sweep. This can occur once every 2 seconds per target."
+          ]
+        },
+        {
+          "script": "Druid's Resurgence",
+          "effects": [
+            "Restores 74 Stamina with each sweep."
+          ]
+        },
+        {
+          "script": "Gladiator's Tenacity",
+          "effects": [
+            "Reduces damage taken by 30% for 2.2 seconds."
+          ]
+        },
+        {
+          "script": "Hunter's Snare",
+          "effects": [
+            "Reduces the Movement Speed of enemies by 30% for 6 seconds."
+          ]
+        },
+        {
+          "script": "Lingering Torment",
+          "effects": [
+            "Deals 2760 Physical Damage over 20 seconds to enemies."
+          ]
+        },
+        {
+          "script": "Warrior's Opportunity",
+          "effects": [
+            "Increases damage done to enemies with disabling effects by 10% for 6 seconds with each sweep.",
+            "}"
+          ]
+        }
+      ],
+      "affix_scripts": [
+        {
+          "script": "Breach",
+          "effects": [
+            "Afflicts Minor Breach for 20 seconds with each sweep, reducing Physical and Spell Resistance by 2974."
+          ]
+        },
+        {
+          "script": "Cowardice",
+          "effects": [
+            "Afflicts enemies with Minor Cowardice for 20 seconds with each sweep, reducing Weapon and Spell Damage by 215."
+          ]
+        },
+        {
+          "script": "Evasion",
+          "effects": [
+            "Grants Minor Evasion for 20 seconds with each sweep, reducing damage from area attacks by 10%."
+          ]
+        },
+        {
+          "script": "Heroism",
+          "effects": [
+            "Grants Minor Heroism for 20 seconds with each sweep, generating 1 Ultimate every 1.5 seconds."
+          ]
+        },
+        {
+          "script": "Mangle",
+          "effects": [
+            "Afflicts enemies with Minor Mangle for 20 seconds with each sweep, reducing Max Health by 10%."
+          ]
+        },
+        {
+          "script": "Resolve",
+          "effects": [
+            "Grants Minor Resolve for 20 seconds with each sweep, increasing Physical and Spell Resistance by 2974."
+          ]
+        },
+        {
+          "script": "Uncertainty",
+          "effects": [
+            "Afflicts enemies with Minor Uncertainty for 20 seconds, reducing their Weapon and Spell Critical rating by 1320."
+          ]
+        },
+        {
+          "script": "Vitality",
+          "effects": [
+            "Grants Minor Vitality for 20 seconds with each sweep, increasing healing received by 6%.",
+            "}"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Trample",
+      "skill_line": "Assault",
+      "description": "Pierce the air with a shrill whistle, calling your mount forth to trample enemies in a line. This ability cannot be re-activated while your mount is already attacking.",
+      "cast_time": "1.5 seconds.",
+      "cost": "3046 Stamina",
+      "radius": "5 meters",
+      "target": "Area",
+      "duration": "2 seconds",
+      "focus_scripts": [
+        {
+          "script": "Disease Damage",
+          "effects": [
+            "Deals 6233 Disease Damage to all enemies.",
+            "Cost: 3046 Stamina"
+          ],
+          "skill_name": "Pestilent Trample"
+        },
+        {
+          "script": "Dispel",
+          "effects": [
+            "Deals 3116 Physical Damage to all enemies. Removes up to 1 damage shield effect from enemy players.",
+            "Cost: 3553 Magicka",
+            "This script has no effect (beyond the base physical damage) against NPC enemies, so it should only be used in PvP."
+          ],
+          "skill_name": "Dispelling Trample"
+        },
+        {
+          "script": "Knockback",
+          "effects": [
+            "Deals 3116 Physical Damage to all enemies and knocks them back 8 meters.",
+            "Cost: 3553 Magicka",
+            "If you line this up properly, enemies may be knocked back further into the path of the trample, causing them to be hit and knocked back again. It's possible to hit the same target up to 4 times in a single cast if cast from close range with sufficient room behind them that they aren't stopped by a wall or other obstacle."
+          ],
+          "skill_name": "Repelling Trample"
+        },
+        {
+          "script": "Magic Damage",
+          "effects": [
+            "Deals 6233 Magic Damage to all enemies.",
+            "Cost: 3046 Magicka"
+          ],
+          "skill_name": "Magical Trample"
+        },
+        {
+          "script": "Physical Damage",
+          "effects": [
+            "Deals 6233 Physical Damage to all enemies.",
+            "Cost: 2479 Stamina"
+          ],
+          "skill_name": "Sundering Trample"
+        },
+        {
+          "script": "Stun",
+          "effects": [
+            "Deals 3116 Physical Damage to all enemies and stuns them for 3 seconds.",
+            "Cost: 2092 Stamina"
+          ],
+          "skill_name": "Dazing Trample"
+        },
+        {
+          "script": "Trauma",
+          "effects": [
+            "Afflicts all enemies with 3116 Healing Absorption for 3 seconds.",
+            "Cost: 3553 Magicka",
+            "}"
+          ],
+          "skill_name": "Traumatic Trample"
+        }
+      ],
+      "signature_scripts": [
+        {
+          "script": "Assassin's Misery",
+          "effects": [
+            "Afflicts enemies with the Concussion, Sundered, and Hemorrhaging status effects."
+          ]
+        },
+        {
+          "script": "Cavalier's Charge",
+          "effects": [
+            "Increases the damage done by this ability as it travels outwards, increasing by 20% every 0.5 seconds."
+          ]
+        },
+        {
+          "script": "Class Mastery",
+          "effects": [
+            "Depends on class. See Class Mastery page for full details."
+          ]
+        },
+        {
+          "script": "Hunter's Snare",
+          "effects": [
+            "Leave behind a field of caltrops for 10 seconds, dealing 106 Physical Damage every second and reducing enemy Movement Speed by 50%."
+          ]
+        },
+        {
+          "script": "Immobilizing Strike",
+          "effects": [
+            "Immobilizes enemies for 3 seconds."
+          ]
+        },
+        {
+          "script": "Lingering Torment",
+          "effects": [
+            "Deals 4160 Physical Damage over 20 seconds to enemies."
+          ]
+        },
+        {
+          "script": "Thief's Swiftness",
+          "effects": [
+            "Leaves behind an area of speed for 10 seconds which increases the Movement Speed of you and your allies within by 15%."
+          ]
+        },
+        {
+          "script": "Warrior's Opportunity",
+          "effects": [
+            "Each enemy hit increases the damage to other enemies by 5%, stacking up to 20 times."
+          ]
+        },
+        {
+          "script": "Wayfarer's Mastery",
+          "effects": [
+            "Adds 30 seconds to the duration of your existing Continuous Attack passive ability effect. This can occur once every 1 minute.PvP",
+            "}"
+          ]
+        }
+      ],
+      "affix_scripts": [
+        {
+          "script": "Brutality and Sorcery",
+          "effects": [
+            "Grants you Major Brutality and Major Sorcery for 10 seconds, increasing Weapon and Spell Damage by 20%."
+          ]
+        },
+        {
+          "script": "Cowardice",
+          "effects": [
+            "Afflicts enemies with Minor Cowardice for 20 seconds, reducing Weapon and Spell Damage by 215."
+          ]
+        },
+        {
+          "script": "Defile",
+          "effects": [
+            "Afflicts enemies with Minor Defile, which reduces healing received and damage shield strength by 6% for 20 seconds."
+          ]
+        },
+        {
+          "script": "Expedition",
+          "effects": [
+            "Grants you Minor Expedition for 20 seconds, increasing Movement Speed by 15%."
+          ]
+        },
+        {
+          "script": "Heroism",
+          "effects": [
+            "Grants you Major Heroism for 10 seconds, generating 3 Ultimate every 1.5 seconds."
+          ]
+        },
+        {
+          "script": "Mangle",
+          "effects": [
+            "Afflicts enemies with Minor Mangle for 20 seconds, reducing Max Health by 10%."
+          ]
+        },
+        {
+          "script": "Off Balance",
+          "effects": [
+            "Sets enemies Off Balance for 7 seconds."
+          ]
+        },
+        {
+          "script": "Protection",
+          "effects": [
+            "Grants you Major Protection for 10 seconds, reducing damage taken by 10%."
+          ]
+        },
+        {
+          "script": "Savagery and Prophecy",
+          "effects": [
+            "Grants you Major Savagery and Major Prophecy for 20 seconds, increasing Weapon and Spell Critical rating by 2629."
+          ]
+        },
+        {
+          "script": "Vulnerability",
+          "effects": [
+            "Afflicts enemies with Minor Vulnerability for 20 seconds, increasing damage taken by 5%.",
+            "}"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Traveling Knife",
+      "skill_line": "Dual Wield",
+      "description": "Twirl and throw an enchanted dagger at an enemy, which returns to you after a short delay and hits additional enemies in the path.",
+      "cast_time": "Instant",
+      "cost": "3402 Stamina",
+      "range": "15 meters",
+      "target": "Enemy",
+      "focus_scripts": [
+        {
+          "script": "Bleed Damage",
+          "effects": [
+            "Deals 2014 Physical Damage to an enemy and 3022 Bleed Damage to enemies between you and them on return.",
+            "Cost: 3402 Stamina"
+          ],
+          "skill_name": "Bloody Knife"
+        },
+        {
+          "script": "Magic Damage",
+          "effects": [
+            "Deals 2014 Magic Damage to an enemy and 3022 Magic Damage to enemies between you and them on return.",
+            "Cost: 3553 Magicka"
+          ],
+          "skill_name": "Magic Knife"
+        },
+        {
+          "script": "Multi-Target",
+          "effects": [
+            "Deals 2014 Physical Damage to an enemy and 3022 to enemies around them.",
+            "Cost: 3402 Stamina"
+          ],
+          "skill_name": "Shattering Knife"
+        },
+        {
+          "script": "Physical Damage",
+          "effects": [
+            "Deals 2014 Physical Damage to an enemy and 3022 Physical Damage to enemies between you and them on return.",
+            "Cost: 3402 Stamina"
+          ],
+          "skill_name": "Sundering Knife"
+        },
+        {
+          "script": "Poison Damage",
+          "effects": [
+            "Deals 2014 Physical Damage to an enemy and 3022 Poison Damage to enemies between you and them on return.",
+            "Cost: 3402 Stamina"
+          ],
+          "skill_name": "Venomous Knife"
+        },
+        {
+          "script": "Pull",
+          "effects": [
+            "Deals 2014 Physical Damage to an enemy and pulls them and enemies between you and them to you on return.",
+            "Cost: 3402 Stamina"
+          ],
+          "skill_name": "Leashing Knife"
+        },
+        {
+          "script": "Stun",
+          "effects": [
+            "Deals 2014 Physical Damage to an enemy and stuns them and enemies between you and them for 3 seconds on return.",
+            "Cost: 3402 Stamina",
+            "}"
+          ],
+          "skill_name": "Dazing Knife"
+        }
+      ],
+      "signature_scripts": [
+        {
+          "script": "Assassin's Misery",
+          "effects": [
+            "Increases the chance to apply status effects on enemies by 100% for 10 seconds."
+          ]
+        },
+        {
+          "script": "Class Mastery",
+          "effects": [
+            "Depends on class. See Class Mastery page for full details."
+          ]
+        },
+        {
+          "script": "Fencer's Parry",
+          "effects": [
+            "Deflects the next direct damage attack used against you within 3 seconds. This can occur once every 3 seconds."
+          ]
+        },
+        {
+          "script": "Hunter's Snare",
+          "effects": [
+            "Reduces the Movement Speed of enemies by 30% for 4 seconds."
+          ]
+        },
+        {
+          "script": "Leeching Thirst",
+          "effects": [
+            "Heals you for 20% of the damage done."
+          ]
+        },
+        {
+          "script": "Lingering Torment",
+          "effects": [
+            "Deals 5950 Physical Damage over 20 seconds to enemies."
+          ]
+        },
+        {
+          "script": "Warmage's Defense",
+          "effects": [
+            "Grants you a damage shield that absorbs 3777 damage for 6 seconds."
+          ]
+        },
+        {
+          "script": "Warrior's Opportunity",
+          "effects": [
+            "Enemies hit take 8% more Martial Damage for 5 seconds."
+          ]
+        },
+        {
+          "script": "Wayfarer's Mastery",
+          "effects": [
+            "Enemies hit are susceptible to your Ruffian passive ability for 6 seconds.",
+            "}"
+          ]
+        }
+      ],
+      "affix_scripts": [
+        {
+          "script": "Berserk",
+          "effects": [
+            "Grants you Minor Berserk for 20 seconds, increasing damage done by 5%."
+          ]
+        },
+        {
+          "script": "Expedition",
+          "effects": [
+            "Grants you Minor Expedition for 20 seconds, increasing Movement Speed by 15%."
+          ]
+        },
+        {
+          "script": "Lifesteal",
+          "effects": [
+            "Afflicts enemies with Minor Lifesteal for 20 seconds, healing attackers for 600 Health every 1 second."
+          ]
+        },
+        {
+          "script": "Maim",
+          "effects": [
+            "Afflicts enemies with Minor Maim for 20 seconds, reducing damage done by 5%."
+          ]
+        },
+        {
+          "script": "Off Balance",
+          "effects": [
+            "Sets enemies Off Balance for 7 seconds."
+          ]
+        },
+        {
+          "script": "Savagery and Prophecy",
+          "effects": [
+            "Grants you Major Savagery and Major Prophecy for 20 seconds, increasing Weapon and Spell Critical rating by 2629."
+          ]
+        },
+        {
+          "script": "Uncertainty",
+          "effects": [
+            "Afflicts enemies with Minor Uncertainty for 20 seconds, reducing their Weapon and Spell Critical rating by 1320."
+          ]
+        },
+        {
+          "script": "Vulnerability",
+          "effects": [
+            "Afflicts enemies with Minor Vulnerability for 20 seconds, increasing damage taken by 5%.",
+            "}"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ulfsild's Contingency",
+      "skill_line": "Mages Guild",
+      "description": "Imbue yourself with the magical runes of Ulfsild. These runes trigger when you cast an ability with a cost, causing a burst of magic around you.",
+      "cast_time": "Instant",
+      "cost": "2808 Magicka",
+      "target": "Self",
+      "duration": "22 seconds.",
+      "focus_scripts": [
+        {
+          "script": "Damage Shield",
+          "effects": [
+            "colspan=2|Grants a damage shield to you and your allies that absorbs 5622 damage for 8 seconds, scaling off the higher of your Max Health or Magicka and capped at 55% of your Max Health. Beneficial Signature and Affix scripts apply to you or an ally."
+          ]
+        },
+        {
+          "script": "Flame Damage",
+          "effects": [
+            "colspan=2|Deals 4155 Flame Damage to enemies. Beneficial Signature and Affix scripts only apply to you."
+          ],
+          "skill_name": "Fiery Contigency"
+        },
+        {
+          "script": "Frost Damage",
+          "effects": [
+            "colspan=2|Deals 4155 Frost Damage to enemies. Beneficial Signature and Affix scripts only apply to you."
+          ],
+          "skill_name": "Chilling Contigency"
+        },
+        {
+          "script": "Shock Damage",
+          "effects": [
+            "colspan=2|Deals 4155 Shock Damage to enemies. Beneficial Signature and Affix scripts only apply to you."
+          ],
+          "skill_name": "Shocking Contigency"
+        },
+        {
+          "script": "Healing",
+          "effects": [
+            "colspan=2|Heals your and your allies for 6233 Health. Beneficial Signature and Affix scripts apply to you and your allies."
+          ]
+        },
+        {
+          "script": "Immobilize",
+          "effects": [
+            "colspan=2|Deals 2077 Magic Damage to enemies and immobilizes them for 6 seconds. Beneficial Signature and Affix scripts only apply to you."
+          ],
+          "skill_name": "Binding Contigency"
+        },
+        {
+          "script": "Knockback",
+          "effects": [
+            "colspan=2|Knocks enemies back 8 meters. Beneficial Signature and Affix scripts only apply to you."
+          ],
+          "skill_name": "Repelling Contigency"
+        },
+        {
+          "script": "Magic Damage",
+          "effects": [
+            "colspan=2|Deals 4155 Magic Damage to enemies. Beneficial Signature and Affix scripts only apply to you.",
+            "}"
+          ],
+          "skill_name": "Magical Contigency"
+        }
+      ],
+      "signature_scripts": [
+        {
+          "script": "Class Mastery",
+          "effects": [
+            "Depends on class. See Class Mastery page for full details."
+          ]
+        },
+        {
+          "script": "Gladiator's Tenacity",
+          "effects": [
+            "Reduces damage taken by 8% for 8 seconds."
+          ]
+        },
+        {
+          "script": "Growing Impact",
+          "effects": [
+            "Creates a rune of power on the ground for 10 seconds which applies the Affix script in an area."
+          ]
+        },
+        {
+          "script": "Hunter's Snare",
+          "effects": [
+            "Reduces the Movement Speed of enemies hit by 30% for 8 seconds."
+          ]
+        },
+        {
+          "script": "Lingering Torment",
+          "effects": [
+            "Deals 6545 Magic Damage over 22 seconds to enemies."
+          ]
+        },
+        {
+          "script": "Sage's Remedy",
+          "effects": [
+            "Heals for 4530 Health over 12 seconds."
+          ]
+        },
+        {
+          "script": "Warrior's Opportunity",
+          "effects": [
+            "Increase damage done of your next direct attack used within 7 seconds by 2000.",
+            "}"
+          ]
+        }
+      ],
+      "affix_scripts": [
+        {
+          "script": "Breach",
+          "effects": [
+            "Afflicts Minor Breach for 22 seconds, reducing Physical and Spell Resistance by 2974."
+          ]
+        },
+        {
+          "script": "Enervation",
+          "effects": [
+            "Afflicts Minor Enervation for 22 seconds, reducing Critical Damage by 10%."
+          ]
+        },
+        {
+          "script": "Force",
+          "effects": [
+            "Grants Minor Force for 22 seconds, increasing Critical Damage by 10%."
+          ]
+        },
+        {
+          "script": "Intellect and Endurance",
+          "effects": [
+            "Grants Minor Intellect and Minor Endurance for 22 seconds, increasing Magicka and Stamina Recovery by 15%."
+          ]
+        },
+        {
+          "script": "Magickasteal",
+          "effects": [
+            "Afflicts enemies with Minor Magickasteal for 22 seconds, restoring 168 Magicka to attackers every 1 second."
+          ]
+        },
+        {
+          "script": "Protection",
+          "effects": [
+            "Grants Minor Protection for 22 seconds, reducing damage taken by 5%."
+          ]
+        },
+        {
+          "script": "Resolve",
+          "effects": [
+            "Grants Minor Resolve for 22 seconds, increasing Physical and Spell Resistance by 2974."
+          ]
+        },
+        {
+          "script": "Vulnerability",
+          "effects": [
+            "Afflicts Minor Vulnerability for 22 seconds, increasing damage taken by 5%."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Vault",
+      "skill_line": "Bow",
+      "description": "Fire a burst at your feet while flipping backwards 15 meters. Casting again within 4 seconds increases the cost by 33%.",
+      "cast_time": "Instant",
+      "cost": "3402 Stamina",
+      "radius": "6 meters",
+      "target": "Area",
+      "duration": "3 seconds",
+      "focus_scripts": [
+        {
+          "script": "Disease Damage",
+          "effects": [
+            "colspan=2|",
+            "Deals 3777 Disease Damage to enemies. Beneficial Signature and Affix scripts apply only to you.",
+            "Cost: 3402 Stamina"
+          ],
+          "skill_name": "Pestilent Vault"
+        },
+        {
+          "script": "Flame Damage",
+          "effects": [
+            "colspan=2|",
+            "Deals 3777 Flame Damage to enemies. Beneficial Signature and Affix scripts apply only to you.",
+            "Cost: 3553 Magicka"
+          ],
+          "skill_name": "Fiery Vault"
+        },
+        {
+          "script": "Healing",
+          "effects": [
+            "colspan=2|",
+            "Heals you and your allies for 3777 Health. Beneficial Signature and Affix scripts apply to you and your allies.",
+            "Cost: 4374 Stamina"
+          ]
+        },
+        {
+          "script": "Immobilize",
+          "effects": [
+            "colspan=2|",
+            "Deals 1888 Physical Damage to enemies and immobilizes them for 3 seconds. Beneficial Signature and Affix scripts apply only to you.",
+            "Duration: 3 seconds",
+            "Cost: 3402 Stamina"
+          ],
+          "skill_name": "Binding Vault"
+        },
+        {
+          "script": "Physical Damage",
+          "effects": [
+            "colspan=2|",
+            "Deals 3777 Physical Damage to enemies. Beneficial Signature and Affix scripts apply only to you.",
+            "Cost: 3402 Stamina"
+          ],
+          "skill_name": "Sundering Vault"
+        },
+        {
+          "script": "Poison Damage",
+          "effects": [
+            "colspan=2|",
+            "Deals 3777 Poison Damage to enemies. Beneficial Signature and Affix scripts apply only to you.",
+            "Cost: 3402 Stamina"
+          ],
+          "skill_name": "Venomous Vault"
+        },
+        {
+          "script": "Taunt",
+          "effects": [
+            "colspan=2|",
+            "Deals 1888 Physical Damage to enemies and taunts one of them to attack you for 15 seconds. Beneficial Signature and Affix scripts apply only to you.",
+            "Cost: 3402 Stamina",
+            "}"
+          ],
+          "skill_name": "Goading Vault"
+        }
+      ],
+      "signature_scripts": [
+        {
+          "script": "Class Mastery",
+          "effects": [
+            "Depends on class. See Class Mastery page for full details."
+          ]
+        },
+        {
+          "script": "Crusader's Defiance",
+          "effects": [
+            "Removes up to 3 snares or immobilization effects."
+          ]
+        },
+        {
+          "script": "Druid's Resurgence",
+          "effects": [
+            "Restores 1050 Stamina over 10 seconds."
+          ]
+        },
+        {
+          "script": "Hunter's Snare",
+          "effects": [
+            "Reduces the Movement Speed of enemies by 40% for 5 seconds."
+          ]
+        },
+        {
+          "script": "Lingering Torment",
+          "effects": [
+            "Deals 6290 Physical Damage over 20 seconds to enemies."
+          ]
+        },
+        {
+          "script": "Sage's Remedy",
+          "effects": [
+            "Heals for 3775 Health over 10 seconds."
+          ]
+        },
+        {
+          "script": "Thief's Swiftness",
+          "effects": [
+            "Removes a stack of the Roll Dodge cost penalty and reduces fall damage taken by 15% for 20 seconds."
+          ]
+        },
+        {
+          "script": "Wayfarer's Mastery",
+          "effects": [
+            "Grants the bonus of the Hawk Eye passive ability.",
+            "}"
+          ]
+        }
+      ],
+      "affix_scripts": [
+        {
+          "script": "Evasion",
+          "effects": [
+            "Grants you Major Evasion for 20 seconds, reducing damage from area attacks by 20%."
+          ]
+        },
+        {
+          "script": "Expedition",
+          "effects": [
+            "Grants Minor Expedition for 20 seconds, increasing Movement Speed by 15%."
+          ]
+        },
+        {
+          "script": "Force",
+          "effects": [
+            "Grants Minor Force for 20 seconds, increasing Critical Damage by 10%."
+          ]
+        },
+        {
+          "script": "Lifesteal",
+          "effects": [
+            "Afflicts enemies with Minor Lifesteal for 20 seconds, healing attackers 600 Health every 1 second."
+          ]
+        },
+        {
+          "script": "Maim",
+          "effects": [
+            "Afflicts enemies with Minor Maim for 20 seconds, reducing damage done by 5%."
+          ]
+        },
+        {
+          "script": "Off Balance",
+          "effects": [
+            "Sets enemies Off Balance for 7 seconds."
+          ]
+        },
+        {
+          "script": "Savagery and Prophecy",
+          "effects": [
+            "Grants you Major Savagery and Major Prophecy for 20 seconds, increasing Weapon and Spell Critical rating by 2629."
+          ]
+        },
+        {
+          "script": "Vulnerability",
+          "effects": [
+            "Afflicts enemies with Minor Vulnerability for 20 seconds, increasing damage taken by 5%."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Wield Soul",
+      "skill_line": "Soul Magic",
+      "description": "Launch a concentrated blast of soul magic at a target.",
+      "cast_time": "Instant",
+      "cost": "5141 Magicka",
+      "range": "28 meters",
+      "radius": "28 meters",
+      "target": "Area",
+      "duration": "6 seconds",
+      "focus_scripts": [
+        {
+          "script": "Damage Shield",
+          "effects": [
+            "colspan=2|",
+            "Grants you or an ally a damage shield that absorbs 6522 damage for 6 seconds, scaling off the higher of your Max Health or Magicka and capped at 55% of your Max Health. Beneficial Signature and Affix scripts apply to you or an ally.",
+            "Target: Area",
+            "Radius: 28 meters",
+            "Duration: 6 seconds",
+            "Cost: 5141 Magicka"
+          ]
+        },
+        {
+          "script": "Healing",
+          "effects": [
+            "colspan=2|",
+            "Heals you or an ally for 9570 Health. Beneficial Signature and Affix scripts apply to you or an ally.",
+            "Target: Area",
+            "Radius: 28 meters",
+            "Cost: 5141 Magicka"
+          ]
+        },
+        {
+          "script": "Magic Damage",
+          "effects": [
+            "colspan=2|",
+            "Deals 5607 Magic Damage to an enemy. Beneficial Signature and Affix scripts only apply to you.",
+            "Target: Enemy",
+            "Range: 28 meters",
+            "Cost: 3024 Magicka"
+          ],
+          "skill_name": "Magical Soul"
+        },
+        {
+          "script": "Physical Damage",
+          "effects": [
+            "colspan=2|",
+            "Deals 5713 Physical Damage to an enemy. Beneficial Signature and Affix scripts only apply to you.",
+            "Target: Enemy",
+            "Range: 28 meters",
+            "Cost: 2249 Stamina"
+          ],
+          "skill_name": "Sundering Soul"
+        },
+        {
+          "script": "Pull",
+          "effects": [
+            "colspan=2|",
+            "Deals 2803 Magic Damage to an enemy, pulls them to you, and taunts them for 16 seconds if they are not already taunted. Beneficial Signature and Affix scripts only apply to you.",
+            "Target: Enemy",
+            "Range: 22 meters",
+            "Cost: 4234 Magicka"
+          ],
+          "skill_name": "Leashing Soul"
+        },
+        {
+          "script": "Shock Damage",
+          "effects": [
+            "colspan=2|",
+            "Deals 5607 Shock Damage to an enemy. Beneficial Signature and Affix scripts only apply to you.",
+            "Target: Enemy",
+            "Range: 28 meters",
+            "Cost: 3024 Magicka"
+          ],
+          "skill_name": "Shocking Soul"
+        },
+        {
+          "script": "Flame Damage",
+          "effects": [
+            "colspan=2|",
+            "Deals 5607 Flame Damage to an enemy. Beneficial Signature and Affix scripts only apply to you.",
+            "Target: Enemy",
+            "Range: 28 meters",
+            "Cost: 3024 Magicka"
+          ],
+          "skill_name": "Fiery Soul"
+        },
+        {
+          "script": "Stun",
+          "effects": [
+            "colspan=2|",
+            "Deals 2803 Magic Damage to an enemy and stuns for 3 seconds. Beneficial Signature and Affix scripts only apply to you.",
+            "Target: Enemy",
+            "Range: 28 meters",
+            "Duration: 3 seconds",
+            "Cost: 3704 Magicka",
+            "}"
+          ],
+          "skill_name": "Dazing Soul"
+        }
+      ],
+      "signature_scripts": [
+        {
+          "script": "Anchorite's Cruelty",
+          "effects": [
+            "Consumes a Soul Gem to deal 1.5% of the enemy's Max Health as Oblivion Damage every 1 second for 5 seconds, up to a maximum of 1500 damage. Deals up to 100% more damage to enemies under 50% Health and can occur once every 5 seconds."
+          ]
+        },
+        {
+          "script": "Anchorite's Potency",
+          "effects": [
+            "Consumes a Soul Gem to generate 4 Ultimate, up to once every 5 seconds."
+          ]
+        },
+        {
+          "script": "Class Mastery",
+          "effects": [
+            "Depends on class. See Class Mastery page for full details."
+          ]
+        },
+        {
+          "script": "Druid's Resurgence",
+          "effects": [
+            "Restores 600 Magicka and 600 Stamina."
+          ]
+        },
+        {
+          "script": "Lingering Torment",
+          "effects": [
+            "Deals 4665 Magic Damage over 10 seconds to the enemy."
+          ]
+        },
+        {
+          "script": "Sage's Remedy",
+          "effects": [
+            "Heals for 3815 Health over 10 seconds.",
+            "}"
+          ]
+        }
+      ],
+      "affix_scripts": [
+        {
+          "script": "Breach",
+          "effects": [
+            "Afflicts the enemy with Major Breach for 10 seconds, reducing Physical and Spell Resistance by 5984."
+          ]
+        },
+        {
+          "script": "Brutality and Sorcery",
+          "effects": [
+            "Grants Major Brutality and Major Sorcery for 10 seconds, increasing Weapon and Spell Damage by 20%."
+          ]
+        },
+        {
+          "script": "Cowardice",
+          "effects": [
+            "Afflicts the enemy with Major Cowardice for 10 seconds, reducing Weapon and Spell Damage by 430."
+          ]
+        },
+        {
+          "script": "Defile",
+          "effects": [
+            "Afflicts the enemy with Major Defile, which reduces healing received and damage shield strength by 12% for 10 seconds."
+          ]
+        },
+        {
+          "script": "Empower",
+          "effects": [
+            "Grants Empower for 10 seconds, increasing the damage of Heavy Attacks against monsters by 70%."
+          ]
+        },
+        {
+          "script": "Intellect and Endurance",
+          "effects": [
+            "Grants Major Intellect and Major Endurance, increasing Magicka and Stamina Recovery by 30% for 10 seconds."
+          ]
+        },
+        {
+          "script": "Resolve",
+          "effects": [
+            "Grants Major Resolve for 10 seconds, increasing Physical and Spell Resistance by 5984."
+          ]
+        },
+        {
+          "script": "Vitality",
+          "effects": [
+            "Grants Major Vitality for 10 seconds, icnreasing healing received and damage shield strength by 12%.",
+            "}"
+          ]
+        }
+      ]
+    }
+  ],
+  "focus_scripts": [
+    {
+      "name": "Bleed Damage",
+      "type": "focus",
+      "grimoire_effects": [
+        {
+          "grimoire": "Smash",
+          "effect": "Deals 5529 Bleed Damage to enemies. Beneficial Signature and Affix scripts only apply to you."
+        },
+        {
+          "grimoire": "Soul Burst",
+          "effect": "Deals 4808 Bleed Damage to enemies. Beneficial Signature and Affix scripts only apply to you."
+        },
+        {
+          "grimoire": "Traveling Knife",
+          "effect": "Deals 2563 Physical Damage to an enemy and 3846 Bleed Damage to enemies between you and them on return."
+        },
+        {
+          "grimoire": "Torchbearer",
+          "effect": "Deals 3686 Bleed Damage to enemies with each sweep. Beneficial Signature and Affix scripts only apply to you."
+        },
+        {
+          "grimoire": "Ulfsild's Contingency",
+          "effect": "Deals 5288 Bleed Damage to enemies. Beneficial Signature and Affix scripts only apply to you."
+        },
+        {
+          "grimoire": "Vault",
+          "effect": "Deals 4808 Bleed Damage to enemies. Beneficial Signature and Affix scripts only apply to you."
+        },
+        {
+          "grimoire": "Wield Soul",
+          "effect": "Deals 5770 Bleed Damage to enemies. Beneficial Signature and Affix scripts only apply to you. The Daedric text on the script reads \"Bleed Damage\"."
+        }
+      ]
+    },
+    {
+      "name": "Damage Shield",
+      "type": "focus",
+      "grimoire_effects": [
+        {
+          "grimoire": "Mender's Bond",
+          "effect": "Grants the ally and other allies in the link a damage shield that absorbs 942 damage every 1 second."
+        },
+        {
+          "grimoire": "Smash",
+          "effect": "Grants you and your allies a damage shield that absorbs 6047 damage for 6 seconds. Beneficial Signature and Affix scripts only apply to you.{{huh}}"
+        },
+        {
+          "grimoire": "Wield Soul",
+          "effect": "Grants you or an ally a damage shield that absorbs 6522 damage for 6 seconds, scaling off the higher of your Max Health or Magicka and capped at 55% of your Max Health. Beneficial Signature and Affix scripts apply to you or an ally."
+        },
+        {
+          "grimoire": "Soul Burst",
+          "effect": "Grants you and your allies a damage shield that absorbs 5568 damage for 6 seconds, scaling off the higher of your Max Health or Magicka, and capped at 55% of your Max Health. Beneficial and Affix scripts apply to you or an ally."
+        },
+        {
+          "grimoire": "Ulfsild's Contingency",
+          "effect": "Grants a damage shield to you and your allies that absorbs 5622 damage for 8 seconds, scaling off the higher of your Max Health or Magicka and capped at 55% of your Max Health. Beneficial Signature and Affix scripts apply to you or an ally. The Daedric text on the script reads \"Shield\"."
+        }
+      ]
+    },
+    {
+      "name": "Disease Damage",
+      "type": "focus",
+      "grimoire_effects": [
+        {
+          "grimoire": "Vault",
+          "effect": "Deals 3777 Disease Damage to enemies. Beneficial Signature and Affix scripts apply only to you."
+        },
+        {
+          "grimoire": "Trample",
+          "effect": "Deals 6233 Disease Damage to all enemies. The Daedric text on the script reads \"Disease\"."
+        }
+      ]
+    },
+    {
+      "name": "Dispel",
+      "type": "focus",
+      "grimoire_effects": [
+        {
+          "grimoire": "Elemental Explosion",
+          "effect": "Remove up to 3 enemy area effect abilities."
+        },
+        {
+          "grimoire": "Trample",
+          "effect": "Deals 3116 Physical Damage to all enemies. Removes up to 1 damage shield effect from enemy players.† The Daedric text on the script reads \"Dispel\"."
+        }
+      ]
+    },
+    {
+      "name": "Flame Damage",
+      "type": "focus",
+      "grimoire_effects": [
+        {
+          "grimoire": "Elemental Explosion",
+          "effect": "Deals 8225 Flame Damage to enemies."
+        },
+        {
+          "grimoire": "Vault",
+          "effect": "Deals 3777 Flame Damage to enemies. Beneficial Signature and Affix scripts apply only to you."
+        },
+        {
+          "grimoire": "Torchbearer",
+          "effect": "Deals 3186 Flame Damage to enemies with each sweep. Beneficial Signature and Affix scripts only apply to you."
+        },
+        {
+          "grimoire": "Ulfsild's Contingency",
+          "effect": "Deals 4155 Flame Damage to enemies. Beneficial Signature and Affix scripts only apply to you."
+        },
+        {
+          "grimoire": "Banner Bearer",
+          "effect": "Increases damage done with damage over time effects by 6%. Reduce your Health, Magicka, and Stamina Recovery by 33%. The Daedric text on the script reads \"Fire\"."
+        }
+      ]
+    },
+    {
+      "name": "Frost Damage",
+      "type": "focus",
+      "grimoire_effects": [
+        {
+          "grimoire": "Elemental Explosion",
+          "effect": "Deals 8225 Frost damage to enemies."
+        },
+        {
+          "grimoire": "Ulfsild's Contingency",
+          "effect": "Deals 4155 Frost damage to enemies. Beneficial Signature and Affix scripts only apply to you. The Daedric text on the script reads \"Frost\"."
+        }
+      ]
+    },
+    {
+      "name": "Generate Ultimate",
+      "type": "focus",
+      "grimoire_effects": [
+        {
+          "grimoire": "Mender's Bond",
+          "effect": "Transfers 1 Ultimate from you to the ally every 1 second."
+        },
+        {
+          "grimoire": "Torchbearer",
+          "effect": "Generates 1 Ultimate to you and your allies with each sweep. Beneficial Signature and Affix scripts apply to you and your allies. The Daedric text on the script reads \"Ultimate\"."
+        }
+      ]
+    },
+    {
+      "name": "Healing",
+      "type": "focus",
+      "grimoire_effects": [
+        {
+          "grimoire": "Mender's Bond",
+          "effect": "Heals the ally and other allies in the link for 754 Health every 1 second."
+        },
+        {
+          "grimoire": "Smash",
+          "effect": "Heals you and your allies for 6047 Health. Beneficial Signature and Affix scripts only apply to you."
+        },
+        {
+          "grimoire": "Vault",
+          "effect": "Heals you and your allies for 3777 Health. Beneficial Signature and Affix scripts apply to you and your allies."
+        },
+        {
+          "grimoire": "Wield Soul",
+          "effect": "Heals you or an ally for 9570 Health. Beneficial Signature and Affix scripts apply to you or an ally."
+        },
+        {
+          "grimoire": "Soul Burst",
+          "effect": "Heals you and your allies for 5666 Health. Beneficial and Affix scripts apply to you and your allies."
+        },
+        {
+          "grimoire": "Torchbearer",
+          "effect": "Heals you and your allies for 4343 Health with each sweep. Beneficial Signature and Affix scripts apply to you and your allies."
+        },
+        {
+          "grimoire": "Ulfsild's Contingency",
+          "effect": "Heals your and your allies for 6233 Health. Beneficial Signature and Affix scripts apply to you and your allies. The Daedric text on the script is too blurry to read."
+        }
+      ]
+    },
+    {
+      "name": "Immobilize",
+      "type": "focus",
+      "grimoire_effects": [
+        {
+          "grimoire": "Mender's Bond",
+          "effect": "Removes and grants immunity to snares and other immobilizations for 1 second to the ally and other allies in the link."
+        },
+        {
+          "grimoire": "Shield Throw",
+          "effect": "Deals 2145 Physical Damage to an enemy and immobilizes them for 3 seconds."
+        },
+        {
+          "grimoire": "Vault",
+          "effect": "Deals 1888 Physical Damage to enemies and immobilizes them for 3 seconds. Beneficial Signature and Affix scripts apply only to you."
+        },
+        {
+          "grimoire": "Soul Burst",
+          "effect": "Immobilizes enemies for 3 seconds. Beneficial Signature and Affix scripts only apply to you."
+        },
+        {
+          "grimoire": "Ulfsild's Contingency",
+          "effect": "Deals 2077 Magic Damage to enemies and immobilizes them for 6 seconds. Beneficial Signature and Affix scripts only apply to you."
+        },
+        {
+          "grimoire": "Banner Bearer",
+          "effect": "You cleanse yourself of snares and immobilizations and are immune to them while the banner is active. Cost: 720 Health and 720 Stamina every two seconds The Daedric text on the script reads \"Immobilize\". (It is written twice, one of them rotated upside-down.)"
+        }
+      ]
+    },
+    {
+      "name": "Knockback",
+      "type": "focus",
+      "grimoire_effects": [
+        {
+          "grimoire": "Elemental Explosion",
+          "effect": "Knocks Enemies back 12 meters."
+        },
+        {
+          "grimoire": "Shield Throw",
+          "effect": "Deals 2145 Physical Damage to an enemy and knocks them back 8 meters."
+        },
+        {
+          "grimoire": "Smash",
+          "effect": "Deals 2055 Physical Damage to enemies and knocks them back 8 meters and stuns them for 1.8 seconds. Beneficial Signature and Affix scripts only apply to you."
+        },
+        {
+          "grimoire": "Torchbearer",
+          "effect": "Knocks enemies back 5 meters with each sweep."
+        },
+        {
+          "grimoire": "Ulfsild's Contingency",
+          "effect": "Knocks enemies back 8 meters. Beneficial Signature and Affix scripts only apply to you."
+        },
+        {
+          "grimoire": "Trample",
+          "effect": "Deals 3116 Physical Damage to all enemies and knocks them back 8 meters. The Daedric text on the script reads \"Push\"."
+        }
+      ]
+    },
+    {
+      "name": "Magic Damage",
+      "type": "focus",
+      "grimoire_effects": [
+        {
+          "grimoire": "Elemental Explosion",
+          "effect": "Deals 8225 Magic Damage to enemies."
+        },
+        {
+          "grimoire": "Mender's Bond",
+          "effect": "Grant's the ally magical thorns which deal 440 Magic Damage to attackers, scaling off the ally's stats."
+        },
+        {
+          "grimoire": "Shield Throw",
+          "effect": "Deals 4290 Magic Damage to an enemy."
+        },
+        {
+          "grimoire": "Smash",
+          "effect": "Deals 4133 Magic Damage to enemies. Beneficial Signature and Affix scripts only apply to you."
+        },
+        {
+          "grimoire": "Traveling Knife",
+          "effect": "Deals 2014 Magic Damage to an enemy and 3022 Magic Damage to enemies between you and them on return."
+        },
+        {
+          "grimoire": "Wield Soul",
+          "effect": "Deals 5607 Magic Damage to an enemy. Beneficial Signature and Affix scripts only apply to you."
+        },
+        {
+          "grimoire": "Soul Burst",
+          "effect": "Deals 3777 Magic Damage to enemies. Beneficial Signature and Affix scripts only apply to you."
+        },
+        {
+          "grimoire": "Ulfsild's Contingency",
+          "effect": "Deals 4155 Magic Damage to enemies. Beneficial Signature and Affix scripts only apply to you."
+        },
+        {
+          "grimoire": "Banner Bearer",
+          "effect": "Increases Magical damage done by 6%. Reduce your Health, Magicka, and Stamina Recovery by 33%."
+        },
+        {
+          "grimoire": "Trample",
+          "effect": "Deals 6233 Magic Damage to all enemies. The Daedric text on the script reads \"Magicka\"."
+        }
+      ]
+    },
+    {
+      "name": "Mitigation",
+      "type": "focus",
+      "grimoire_effects": [
+        {
+          "grimoire": "Mender's Bond",
+          "effect": "Transfers 10% of the damage the allied player or companion and other allied players or companions in the link take to you."
+        },
+        {
+          "grimoire": "Banner Bearer",
+          "effect": "Reduces damage taken by 6%. Reduce your Health, Magicka, and Stamina Recovery by 33%. The Daedric text on the script reads \"Transfer\"."
+        }
+      ]
+    },
+    {
+      "name": "Multi-Target",
+      "type": "focus",
+      "grimoire_effects": [
+        {
+          "grimoire": "Shield Throw",
+          "effect": "Deals 2145 Physical Damage to an enemy and bounces up to 2 times to random nearby enemies, dealing 2860 Physical Damage and 3575 Physical Damage."
+        },
+        {
+          "grimoire": "Traveling Knife",
+          "effect": "Deals 2014 Physical Damage to an enemy and 3022 to enemies around them."
+        },
+        {
+          "grimoire": "Banner Bearer",
+          "effect": "Increases damage done with area of effect attacks by 6%. Reduce your Health, Magicka, and Stamina Recovery by 33%. The Daedric text on the script reads \"Multi Hit\"."
+        }
+      ]
+    },
+    {
+      "name": "Physical Damage",
+      "type": "focus",
+      "grimoire_effects": [
+        {
+          "grimoire": "Shield Throw",
+          "effect": "Deals 4290 Physical Damage to an enemy."
+        },
+        {
+          "grimoire": "Smash",
+          "effect": "Deals 4133 Physical Damage to enemies. Beneficial Signature and Affix scripts only apply to you."
+        },
+        {
+          "grimoire": "Traveling Knife",
+          "effect": "Deals 2014 Physical Damage to an enemy and 3022 Physical Damage to enemies between you and them on return."
+        },
+        {
+          "grimoire": "Wield Soul",
+          "effect": "Deals 5713 Physical Damage to an enemy. Beneficial Signature and Affix scripts only apply to you."
+        },
+        {
+          "grimoire": "Soul Burst",
+          "effect": "Deals 3777 Physical Damage to enemies. Beneficial Signature and Affix scripts only apply to you."
+        },
+        {
+          "grimoire": "Torchbearer",
+          "effect": "Deals 3186 Physical Damage to enemies with each sweep. Beneficial Signature and Affix scripts only apply to you."
+        },
+        {
+          "grimoire": "Banner Bearer",
+          "effect": "Increases Martial damage done by 6%. Reduce your Health, Magicka, and Stamina Recovery by 33%."
+        },
+        {
+          "grimoire": "Trample",
+          "effect": "Deals 6233 Physical Damage to all enemies. The Daedric text on the script is difficult to read. The word on the left is clearly \"Damage\", but on the left it is too blurry to make out. It starts with an \"S\" and a \"P\" and \"F\" can be seen, but the others are illegible."
+        }
+      ]
+    },
+    {
+      "name": "Poison Damage",
+      "type": "focus",
+      "grimoire_effects": [
+        {
+          "grimoire": "Traveling Knife",
+          "effect": "Deals 2014 Physical Damage to an enemy and 3022 Poison Damage to enemies between you and them on return."
+        },
+        {
+          "grimoire": "Vault",
+          "effect": "Deals 3777 Poison Damage to enemies. Beneficial Signature and Affix scripts apply only to you. The Daedric text on the script reads \"Poison\"."
+        }
+      ]
+    },
+    {
+      "name": "Pull",
+      "type": "focus",
+      "grimoire_effects": [
+        {
+          "grimoire": "Shield Throw",
+          "effect": "Deals 2145 Physical Damage to an enemy, pulls them to you, and taunts them for 15 seconds if they are not already taunted."
+        },
+        {
+          "grimoire": "Traveling Knife",
+          "effect": "Deals 2014 Physical Damage to an enemy and pulls them and enemies between you and them to you on return."
+        },
+        {
+          "grimoire": "Wield Soul",
+          "effect": "Deals 2803 Magic Damage to an enemy, pulls them to you, and taunts them for 16 seconds if they are not already taunted. Beneficial Signature and Affix scripts only apply to you."
+        },
+        {
+          "grimoire": "Soul Burst",
+          "effect": "After 2 seconds, pulls enemies within 8 meters to you. Beneficial Signature and Affix scripts only apply to you. The Daedric text on the script reads \"Pull\"."
+        }
+      ]
+    },
+    {
+      "name": "Restore Resources",
+      "type": "focus",
+      "grimoire_effects": [
+        {
+          "grimoire": "Mender's Bond",
+          "effect": "Restores 215 Magicka and Stamina to the ally and other allies in the link every 1 second."
+        },
+        {
+          "grimoire": "Banner Bearer",
+          "effect": "Reduce the cost of non-Ultimate abilities by 8%. Reduce your Health, Magicka, and Stamina Recovery by 33%. The Daedric text on the script reads \"Restoration\"."
+        }
+      ]
+    },
+    {
+      "name": "Shock Damage",
+      "type": "focus",
+      "grimoire_effects": [
+        {
+          "grimoire": "Elemental Explosion",
+          "effect": "Deals 8225 Shock Damage to enemies."
+        },
+        {
+          "grimoire": "Wield Soul",
+          "effect": "Deals 5607 Shock Damage to an enemy. Beneficial Signature and Affix scripts only apply to you."
+        },
+        {
+          "grimoire": "Soul Burst",
+          "effect": "Deals 3777 Shock Damage to enemies. Beneficial Signature and Affix scripts only apply to you."
+        },
+        {
+          "grimoire": "Banner Bearer",
+          "effect": "Increases damage done with direct damage by 6%. Reduce your Health, Magicka, and Stamina Recovery by 33%."
+        },
+        {
+          "grimoire": "Ulfsild's Contingency",
+          "effect": "Deals 4155 Shock damage to enemies. Beneficial Signature and Affix scripts only apply to you. The Daedric text on the script reads \"Shock\"."
+        }
+      ]
+    },
+    {
+      "name": "Stun",
+      "type": "focus",
+      "grimoire_effects": [
+        {
+          "grimoire": "Elemental Explosion",
+          "effect": "Stuns enemies for 5 seconds."
+        },
+        {
+          "grimoire": "Smash",
+          "effect": "Deals 2055 Physical Damage to enemies and fears them for 3 seconds. Beneficial Signature and Affix scripts only apply to you."
+        },
+        {
+          "grimoire": "Traveling Knife",
+          "effect": "Deals 2014 Physical Damage to an enemy and stuns them and enemies between you and them for 3 seconds on return."
+        },
+        {
+          "grimoire": "Wield Soul",
+          "effect": "Deals 2803 Magic Damage to an enemy and stuns for 3 seconds. Beneficial Signature and Affix scripts only apply to you."
+        },
+        {
+          "grimoire": "Torchbearer",
+          "effect": "Reduces the Movement Speed of enemies by 40% for 4 seconds on the first sweep, immobilizes for 3 seconds on the second sweep, and stuns for 3 seconds on the third sweep. Beneficial Signature and Affix scripts only apply to you."
+        },
+        {
+          "grimoire": "Trample",
+          "effect": "Deals 3116 Physical Damage to all enemies and stuns them for 3 seconds. The Daedric text on the script reads \"Stun\"."
+        }
+      ]
+    },
+    {
+      "name": "Taunt",
+      "type": "focus",
+      "grimoire_effects": [
+        {
+          "grimoire": "Shield Throw",
+          "effect": "Deals 2145 Physical Damage to an enemy and taunts them for 15 seconds."
+        },
+        {
+          "grimoire": "Vault",
+          "effect": "Deals 1888 Physical Damage to enemies and taunts one of them to attack you for 15 seconds. Beneficial Signature and Affix scripts apply only to you. The Daedric text on the script reads \"Taunt\"."
+        }
+      ]
+    },
+    {
+      "name": "Trauma",
+      "type": "focus",
+      "grimoire_effects": [
+        {
+          "grimoire": "Elemental Explosion",
+          "effect": "Afflicts enemies with 4032 Healing Absorption for 3 seconds."
+        },
+        {
+          "grimoire": "Trample",
+          "effect": "Afflicts all enemies with 3116 Healing Absorption for 3 seconds. The Daedric text on the script reads \"Trauma\"."
+        }
+      ]
+    }
+  ],
+  "signature_scripts": [
+    {
+      "name": "Anchorite's Cruelty",
+      "type": "signature",
+      "grimoire_effects": [
+        {
+          "grimoire": "Wield Soul",
+          "effect": "Consumes a Soul Gem to deal 1.5% of the enemy's Max Health as Oblivion Damage every 1 second for 5 seconds, up to a maximum of 1500 damage. Deals up to 100% more damage to enemies under 50% Health and can occur once every 5 seconds."
+        },
+        {
+          "grimoire": "Soul Burst",
+          "effect": "Consumes a Soul Gem to deal 2.8% of the enemy's Max Health as Oblivion Damage every 2 seconds for 10 seconds, up to a maximum of 2800 damage. Deals up to 100% more damage to enemies under 50% Health, and can occur once every 10 seconds."
+        }
+      ]
+    },
+    {
+      "name": "Anchorite's Potency",
+      "type": "signature",
+      "grimoire_effects": [
+        {
+          "grimoire": "Wield Soul",
+          "effect": "Consumes a Soul Gem to generate 4 Ultimate, up to once every 5 seconds."
+        },
+        {
+          "grimoire": "Soul Burst",
+          "effect": "Consumes a Soul Gem to generate 3 Ultimate, up to once every 5 seconds. The Daedric text on the script reads \"Ultimate\"."
+        }
+      ]
+    },
+    {
+      "name": "Assassin's Misery",
+      "type": "signature",
+      "grimoire_effects": [
+        {
+          "grimoire": "Elemental Explosion",
+          "effect": "Afflicts enemies with Burning, Chill, and Concussion."
+        },
+        {
+          "grimoire": "Traveling Knife",
+          "effect": "Increases the chance to apply status effects on enemies by 100% for 10 seconds."
+        },
+        {
+          "grimoire": "Trample",
+          "effect": "Afflicts enemies with the Concussion, Sundered, and Hemorrhaging status effects. The Daedric text on the script reads \"Condition\"."
+        }
+      ]
+    },
+    {
+      "name": "Cavalier's Charge",
+      "type": "signature",
+      "grimoire_effects": [
+        {
+          "grimoire": "Banner Bearer",
+          "effect": "Increase your Weapon and Spell Damage by 6 for every 1% bonus Movement Speed, up to a max of 450."
+        },
+        {
+          "grimoire": "Trample",
+          "effect": "Increases the damage done by this ability as it travels outwards, increasing by 20% every 0.5 seconds. The Daedric text on the script reads \"Charge Damage\"."
+        }
+      ]
+    },
+    {
+      "name": "Class Mastery",
+      "type": "signature",
+      "grimoire_effects": []
+    },
+    {
+      "name": "Crusader's Defiance",
+      "type": "signature",
+      "grimoire_effects": [
+        {
+          "grimoire": "Mender's Bond",
+          "effect": "Grants immunity to disabling effects for 3 seconds to the ally."
+        },
+        {
+          "grimoire": "Smash",
+          "effect": "Removes and grants immunity to snares and immobilizations for 4 seconds."
+        },
+        {
+          "grimoire": "Vault",
+          "effect": "Removes up to 3 snares or immobilization effects."
+        },
+        {
+          "grimoire": "Soul Burst",
+          "effect": "Removes up to 1 negative effect."
+        },
+        {
+          "grimoire": "Torchbearer",
+          "effect": "Removes up to 1 negative effect with each sweep. This can occur once every 2 seconds per target."
+        },
+        {
+          "grimoire": "Banner Bearer",
+          "effect": "Reduce the effectiveness of negative snares by 30%. The Daedric text on the script reads \"Break Free\"."
+        }
+      ]
+    },
+    {
+      "name": "Druid's Resurgence",
+      "type": "signature",
+      "grimoire_effects": [
+        {
+          "grimoire": "Banner Bearer",
+          "effect": "Increases Health, Magicka, and Stamina Recovery of other group members by 139. The Daedric text on the script reads \"Restore\"."
+        }
+      ]
+    },
+    {
+      "name": "Fencer's Parry",
+      "type": "signature",
+      "grimoire_effects": []
+    },
+    {
+      "name": "Gladiator's Tenacity",
+      "type": "signature",
+      "grimoire_effects": []
+    },
+    {
+      "name": "Growing Impact",
+      "type": "signature",
+      "grimoire_effects": []
+    },
+    {
+      "name": "Hunter's Snare",
+      "type": "signature",
+      "grimoire_effects": [
+        {
+          "grimoire": "Elemental Explosion",
+          "effect": "Create a field of distortion under the first enemy hit for 6 seconds, reducing the Movement Speed of enemies inside by 40%."
+        },
+        {
+          "grimoire": "Mender's Bond",
+          "effect": "Reduces the Movement Speed of enemies in the link by 30% for 2 seconds."
+        },
+        {
+          "grimoire": "Traveling Knife",
+          "effect": "Reduces the Movement Speed of enemies by 30% for 4 seconds."
+        },
+        {
+          "grimoire": "Vault",
+          "effect": "Reduces the Movement Speed of enemies by 40% for 5 seconds."
+        },
+        {
+          "grimoire": "Soul Burst",
+          "effect": "Reduces the Movement Speed of enemies by 30% for 6 seconds."
+        },
+        {
+          "grimoire": "Torchbearer",
+          "effect": "Reduces the Movement Speed of enemies by 30% for 6 seconds."
+        },
+        {
+          "grimoire": "Ulfsild's Contingency",
+          "effect": "Reduces the Movement Speed of enemies hit by 30% for 8 seconds."
+        },
+        {
+          "grimoire": "Trample",
+          "effect": "Leave behind a field of caltrops for 10 seconds, dealing 106 Physical Damage every second and reducing enemy Movement Speed by 50%. The Daedric text on the script reads \"Snare\"."
+        }
+      ]
+    },
+    {
+      "name": "Immobilizing Strike",
+      "type": "signature",
+      "grimoire_effects": [
+        {
+          "grimoire": "Elemental Explosion",
+          "effect": "Immobilizes enemies for 3 seconds."
+        },
+        {
+          "grimoire": "Smash",
+          "effect": "Immobilizes enemies for 3 seconds."
+        },
+        {
+          "grimoire": "Trample",
+          "effect": "Immobilizes enemies for 3 seconds. The Daedric text on the script reads \"Immobilized\"."
+        }
+      ]
+    },
+    {
+      "name": "Knight's Valor",
+      "type": "signature",
+      "grimoire_effects": [
+        {
+          "grimoire": "Mender's Bond",
+          "effect": "Increases Block amount by 8% and reduces Block cost by 8% for the ally and other allies in the link."
+        },
+        {
+          "grimoire": "Shield Throw",
+          "effect": "Deals 315 Physical Damage and Bashes the enemy. The Daedric text on the script reads \"Block\"."
+        }
+      ]
+    },
+    {
+      "name": "Leeching Thirst",
+      "type": "signature",
+      "grimoire_effects": [
+        {
+          "grimoire": "Smash",
+          "effect": "Heals you for 33% of the damage done."
+        },
+        {
+          "grimoire": "Traveling Knife",
+          "effect": "Heals you for 20% of the damage done. The Daedric text on the script reads \"Life Steal\"."
+        }
+      ]
+    },
+    {
+      "name": "Lingering Torment",
+      "type": "signature",
+      "grimoire_effects": [
+        {
+          "grimoire": "Elemental Explosion",
+          "effect": "Deals 5950 Magic Damage over 20 seconds to enemies."
+        },
+        {
+          "grimoire": "Shield Throw",
+          "effect": "Deals 3570 Physical Damage over 10 seconds to the enemy. This effect can trigger your weapon enchantment."
+        },
+        {
+          "grimoire": "Smash",
+          "effect": "Deals 5950 Physical Damage over 20 seconds to enemies."
+        },
+        {
+          "grimoire": "Traveling Knife",
+          "effect": "Deals 5950 Physical Damage over 20 seconds to enemies."
+        },
+        {
+          "grimoire": "Vault",
+          "effect": "Deals 6290 Physical Damage over 20 seconds to enemies."
+        },
+        {
+          "grimoire": "Wield Soul",
+          "effect": "Deals 4665 Magic Damage over 10 seconds to the enemy."
+        },
+        {
+          "grimoire": "Soul Burst",
+          "effect": "Deals 6290 Magic Damage over 20 seconds to enemies."
+        },
+        {
+          "grimoire": "Torchbearer",
+          "effect": "Deals 2760 Physical Damage over 20 seconds to enemies."
+        },
+        {
+          "grimoire": "Ulfsild's Contingency",
+          "effect": "Deals 6545 Magic Damage over 22 seconds to enemies."
+        },
+        {
+          "grimoire": "Trample",
+          "effect": "Deals 4160 Physical Damage over 20 seconds to enemies. In all cases, if a damage type is selected as the Focus Script, the Damage Over Time effect will use that damage type instead of Magic or Physical. The Daedric text on the script reads \"Time Pain\"."
+        }
+      ]
+    },
+    {
+      "name": "Sage's Remedy",
+      "type": "signature",
+      "grimoire_effects": [
+        {
+          "grimoire": "Mender's Bond",
+          "effect": "Heals the ally and other allies when they leave the link for 12774 Health over 5 seconds."
+        },
+        {
+          "grimoire": "Shield Throw",
+          "effect": "Heals you for 2591 Health on return, scaling off your Max Health."
+        },
+        {
+          "grimoire": "Smash",
+          "effect": "Heals for 3500 Health over 10 seconds."
+        },
+        {
+          "grimoire": "Vault",
+          "effect": "Heals for 3775 Health over 10 seconds."
+        },
+        {
+          "grimoire": "Wield Soul",
+          "effect": "Heals for 3815 Health over 10 seconds."
+        },
+        {
+          "grimoire": "Soul Burst",
+          "effect": "Heals for 3775 Health over 10 seconds."
+        },
+        {
+          "grimoire": "Ulfsild's Contingency",
+          "effect": "Heals for 4530 Health over 12 seconds."
+        },
+        {
+          "grimoire": "Banner Bearer",
+          "effect": "Heals for 949 Health every 2 seconds. The Daedric text on the script reads \"Time Healing\"."
+        }
+      ]
+    },
+    {
+      "name": "Thief's Swiftness",
+      "type": "signature",
+      "grimoire_effects": [
+        {
+          "grimoire": "Shield Throw",
+          "effect": "Grants you the ability to pass through enemies for 5 seconds on return."
+        },
+        {
+          "grimoire": "Vault",
+          "effect": "Removes a stack of the Roll Dodge cost penalty and reduces fall damage taken by 15% for 20 seconds."
+        },
+        {
+          "grimoire": "Banner Bearer",
+          "effect": "Reduce the cost of Sprint by 22%."
+        },
+        {
+          "grimoire": "Trample",
+          "effect": "Leaves behind an area of speed for 10 seconds which increases the Movement Speed of you and your allies within by 15%. The Daedric text on the script reads \"Mobility\"."
+        }
+      ]
+    },
+    {
+      "name": "Warmage's Defense",
+      "type": "signature",
+      "grimoire_effects": [
+        {
+          "grimoire": "Elemental Explosion",
+          "effect": "Grants you a damage shield that absorbs 3204 damage per enemy hit for 6 seconds."
+        },
+        {
+          "grimoire": "Mender's Bond",
+          "effect": "Grants a damage shield when other allies leave the link that absorbs 1749 damage for 6 seconds."
+        },
+        {
+          "grimoire": "Traveling Knife",
+          "effect": "Grants you a damage shield that absorbs 3777 damage for 6 seconds."
+        },
+        {
+          "grimoire": "Banner Bearer",
+          "effect": "Grants a damage shield every 3 seconds for 3 seconds that absorbs up to 1293 damage. The Daedric text on the script reads \"Barrier\"."
+        }
+      ]
+    },
+    {
+      "name": "Warrior's Opportunity",
+      "type": "signature",
+      "grimoire_effects": [
+        {
+          "grimoire": "Traveling Knife",
+          "effect": "Enemies hit take 8% more Martial damage for 5 seconds."
+        },
+        {
+          "grimoire": "Torchbearer",
+          "effect": "Increases damage done to enemies with disabling effects by 10% for 6 seconds with each sweep."
+        },
+        {
+          "grimoire": "Ulfsild's Contingency",
+          "effect": "Increase damage done of your next direct attack used within 7 seconds by 2000."
+        },
+        {
+          "grimoire": "Trample",
+          "effect": "Each enemy hit increases the damage to other enemies by 5%, stacking up to 20 times. The Daedric text on the script reads \"Chance\"."
+        }
+      ]
+    },
+    {
+      "name": "Wayfarer's Mastery",
+      "type": "signature",
+      "grimoire_effects": [
+        {
+          "grimoire": "Shield Throw",
+          "effect": "Increases your Bash damage by 333 for 5 seconds on return."
+        },
+        {
+          "grimoire": "Smash",
+          "effect": "Grants you the bonus of the Follow Up passive ability."
+        },
+        {
+          "grimoire": "Traveling Knife",
+          "effect": "Enemies hit are susceptible to your Ruffian passive ability for 6 seconds.Ruffian"
+        },
+        {
+          "grimoire": "Vault",
+          "effect": "Grants the bonus of the Hawk Eye passive ability."
+        },
+        {
+          "grimoire": "Banner Bearer",
+          "effect": "You count as being in a PvP area for Battle Resurrection, reducing the time it takes to resurrect another player."
+        },
+        {
+          "grimoire": "Trample",
+          "effect": "Adds 30 seconds to the duration of your existing Continuous Attack passive ability effect. This can occur once every 1 minute.Trample The Daedric text on the script reads \"Battle Technique\"."
+        }
+      ]
+    }
+  ],
+  "affix_scripts": [
+    {
+      "name": "Berserk",
+      "type": "affix",
+      "grimoire_effects": [
+        {
+          "grimoire": "Smash",
+          "effect": "Grants you Minor Berserk for 20 seconds, increasing damage done by 5%."
+        },
+        {
+          "grimoire": "Traveling Knife",
+          "effect": "Grants you Minor Berserk for 20 seconds, increasing damage done by 5%."
+        },
+        {
+          "grimoire": "Banner Bearer",
+          "effect": "Grants Minor Berserk, increasing damage done by 5%. The only identifiable Daedric text on the script is simply the letter \"B\"."
+        }
+      ]
+    },
+    {
+      "name": "Breach",
+      "type": "affix",
+      "grimoire_effects": [
+        {
+          "grimoire": "Mender's Bond",
+          "effect": "Afflicts Minor Breach to enemies in the link for 10 seconds, reducing Physical Resistance and Spell Resistance by 2974."
+        },
+        {
+          "grimoire": "Smash",
+          "effect": "Afflicts enemies with Minor Breach for 20 seconds, reducing Physical Resistance and Spell Resistance by 2974."
+        },
+        {
+          "grimoire": "Wield Soul",
+          "effect": "Afflicts the enemy with Major Breach for 10 seconds, reducing Physical Resistance and Spell Resistance by 5948."
+        },
+        {
+          "grimoire": "Soul Burst",
+          "effect": "Afflicts enemies with Minor Breach for 20 seconds, reducing Physical Resistance and Spell Resistance by 2974."
+        },
+        {
+          "grimoire": "Torchbearer",
+          "effect": "Afflicts Minor Breach for 20 seconds with each sweep, reducing Physical Resistance and Spell Resistance by 2974."
+        },
+        {
+          "grimoire": "Ulfsild's Contingency",
+          "effect": "Afflicts Minor Breach for 22 seconds, reducing Physical Resistance and Spell Resistance by 2974."
+        }
+      ]
+    },
+    {
+      "name": "Brittle",
+      "type": "affix",
+      "grimoire_effects": [
+        {
+          "grimoire": "Elemental Explosion",
+          "effect": "Afflicts enemies with Minor Brittle for 20 seconds, increasing their Critical Damage taken by 10%."
+        },
+        {
+          "grimoire": "Mender's Bond",
+          "effect": "Afflicts Minor Brittle to enemies in the link for 10 seconds, increasing their Critical Damage taken by 10%. The Daedric text on the script reads \"Brittle\"."
+        }
+      ]
+    },
+    {
+      "name": "Brutality and Sorcery",
+      "type": "affix",
+      "grimoire_effects": [
+        {
+          "grimoire": "Elemental Explosion",
+          "effect": "If an enemy was hit, grants you Major Brutality and Major Sorcery for 20 seconds, increasing Weapon and Spell Damage by 20%."
+        },
+        {
+          "grimoire": "Wield Soul",
+          "effect": "Grants Major Brutality and Major Sorcery for 10 seconds, increasing Weapon and Spell Damage by 20%."
+        },
+        {
+          "grimoire": "Banner Bearer",
+          "effect": "Grants Major Brutality and Major Sorcery, increasing Weapon and Spell Damage by 20%. The Daedric text on the script reads \"Brutal Sorcery\"."
+        }
+      ]
+    },
+    {
+      "name": "Courage",
+      "type": "affix",
+      "grimoire_effects": [
+        {
+          "grimoire": "Mender's Bond",
+          "effect": "Grants Minor Courage to the ally and allies in the link for 10 seconds, increasing Weapon and Spell Damage by 215."
+        },
+        {
+          "grimoire": "Soul Burst",
+          "effect": "Grants Minor Courage for 20 seconds, increasing Weapon and Spell Damage by 215."
+        },
+        {
+          "grimoire": "Banner Bearer",
+          "effect": "Grants Minor Courage, increasing Weapon and Spell Damage by 215. The Daedric text on the script reads \"Cou\", but is cut off before the remainder of the word, presumably \"Courage\"."
+        }
+      ]
+    },
+    {
+      "name": "Cowardice",
+      "type": "affix",
+      "grimoire_effects": [
+        {
+          "grimoire": "Elemental Explosion",
+          "effect": "Afflicts enemies with Minor Cowardice for 20 seconds, reducing Weapon and Spell Damage by 215."
+        },
+        {
+          "grimoire": "Shield Throw",
+          "effect": "Afflicts the enemy with Major Cowardice for 10 seconds, reducing Weapon and Spell Damage by 430."
+        },
+        {
+          "grimoire": "Wield Soul",
+          "effect": "Afflicts the enemy with Major Cowardice for 10 seconds, reducing Weapon and Spell Damage by 430."
+        },
+        {
+          "grimoire": "Torchbearer",
+          "effect": "Afflicts enemies with Minor Cowardice for 20 seconds with each sweep, reducing Weapon and Spell Damage by 215."
+        },
+        {
+          "grimoire": "Trample",
+          "effect": "Afflicts enemies with Minor Cowardice for 20 seconds, reducing Weapon and Spell Damage by 215. The Daedric text on the script reads \"Fear\"."
+        }
+      ]
+    },
+    {
+      "name": "Defile",
+      "type": "affix",
+      "grimoire_effects": [
+        {
+          "grimoire": "Elemental Explosion",
+          "effect": "Afflicts enemies with Minor Defile, which reduces healing received and damage shield strength by 6% for 20 seconds."
+        },
+        {
+          "grimoire": "Wield Soul",
+          "effect": "Afflicts the enemy with Major Defile, which reduces healing received and damage shield strength by 12% for 10 seconds."
+        },
+        {
+          "grimoire": "Trample",
+          "effect": "Afflicts enemies with Minor Defile, which reduces healing received and damage shield strength by 6% for 20 seconds. The Daedric text on the script reads \"? Healing\". (The first word is illegible.)"
+        }
+      ]
+    },
+    {
+      "name": "Empower",
+      "type": "affix",
+      "grimoire_effects": [
+        {
+          "grimoire": "Mender's Bond",
+          "effect": "Grants Empower to the ally and allies in the link for 10 seconds, increasing the damage of Heavy Attacks against monsters by 70%."
+        },
+        {
+          "grimoire": "Wield Soul",
+          "effect": "Grants Empower for 10 seconds, increasing the damage of Heavy Attacks against monsters by 70%. The Daedric text on the script reads simply \"Big\"."
+        }
+      ]
+    },
+    {
+      "name": "Enervation",
+      "type": "affix",
+      "grimoire_effects": [
+        {
+          "grimoire": "Elemental Explosion",
+          "effect": "Afflicts enemies with Minor Enervation for 20 seconds, reducing Critical Damage by 10%."
+        },
+        {
+          "grimoire": "Shield Throw",
+          "effect": "Afflicts the enemy with Minor Enervation for 10 seconds, reducing Critical Damage by 10%."
+        },
+        {
+          "grimoire": "Ulfsild's Contingency",
+          "effect": "Afflicts Minor Enervation for 22 seconds, reducing Critical Damage by 10%."
+        }
+      ]
+    },
+    {
+      "name": "Evasion",
+      "type": "affix",
+      "grimoire_effects": [
+        {
+          "grimoire": "Shield Throw",
+          "effect": "Grants you Major Evasion for 10 seconds on return, reducing damage from area attacks by 20%."
+        },
+        {
+          "grimoire": "Vault",
+          "effect": "Grants you Major Evasion for 20 seconds, reducing damage from area attacks by 20%."
+        },
+        {
+          "grimoire": "Torchbearer",
+          "effect": "Grants Minor Evasion for 20 seconds with each sweep, reducing damage from area attacks by 10%. The Daedric text on the script reads \"Evasion\"."
+        }
+      ]
+    },
+    {
+      "name": "Expedition",
+      "type": "affix",
+      "grimoire_effects": [
+        {
+          "grimoire": "Smash",
+          "effect": "Grants Minor Expedition for 20 seconds, increasing Movement Speed by 15%."
+        },
+        {
+          "grimoire": "Traveling Knife",
+          "effect": "Grants you Minor Expedition for 20 seconds, increasing Movement Speed by 15%."
+        },
+        {
+          "grimoire": "Vault",
+          "effect": "Grants Minor Expedition for 20 seconds, increasing Movement Speed by 15%."
+        },
+        {
+          "grimoire": "Soul Burst",
+          "effect": "Grants Minor Expedition for 20 seconds, increasing Movement Speed by 15%."
+        },
+        {
+          "grimoire": "Trample",
+          "effect": "Grants you Minor Expedition for 20 seconds, increasing Movement Speed by 15%. The Daedric text on the script reads \"Expedition\"."
+        }
+      ]
+    },
+    {
+      "name": "Force",
+      "type": "affix",
+      "grimoire_effects": [
+        {
+          "grimoire": "Smash",
+          "effect": "Grants Minor Force for 20 seconds, increasing Critical Damage by 10%."
+        },
+        {
+          "grimoire": "Vault",
+          "effect": "Grants Minor Force for 20 seconds, increasing Critical Damage by 10%."
+        },
+        {
+          "grimoire": "Ulfsild's Contingency",
+          "effect": "Grants Minor Force for 22 seconds, increasing Critical Damage by 10%. The Daedric text on the script reads \"Force\"."
+        }
+      ]
+    },
+    {
+      "name": "Heroism",
+      "type": "affix",
+      "grimoire_effects": [
+        {
+          "grimoire": "Banner Bearer",
+          "effect": "Grants Minor Heroism, generating 1 Ultimate every 1.5 seconds."
+        },
+        {
+          "grimoire": "Mender's Bond",
+          "effect": "Grants Minor Heroism to the ally and allies in the link for 10 seconds, generating 1 Ultimate every 1.5 seconds."
+        },
+        {
+          "grimoire": "Torchbearer",
+          "effect": "Grants Minor Heroism for 20 seconds with each sweep, generating 1 Ultimate every 1.5 seconds."
+        },
+        {
+          "grimoire": "Trample",
+          "effect": "Grants you Major Heroism for 10 seconds, generating 3 Ultimate every 1.5 seconds. The Daedric text on the script reads \"Hero\"."
+        }
+      ]
+    },
+    {
+      "name": "Intellect and Endurance",
+      "type": "affix",
+      "grimoire_effects": [
+        {
+          "grimoire": "Mender's Bond",
+          "effect": "Grants Minor Intellect and Minor Endurance to the ally and allies in the link for 10 seconds, increasing Magicka and Stamina Recovery by 15%."
+        },
+        {
+          "grimoire": "Wield Soul",
+          "effect": "Grants Minor Intellect and Minor Endurance for 20 seconds, increasing Magicka and Stamina Recovery by 15%."
+        },
+        {
+          "grimoire": "Soul Burst",
+          "effect": "Grants Major Intellect and Major Endurance, increasing Magicka and Stamina Recovery by 30% for 10 seconds."
+        },
+        {
+          "grimoire": "Ulfsild's Contingency",
+          "effect": "Grants Minor Intellect and Minor Endurance for 22 seconds, increasing Magicka and Stamina Recovery by 15%."
+        },
+        {
+          "grimoire": "Banner Bearer",
+          "effect": "Grants Minor Intellect and Minor Endurance, increasing Magicka and Stamina Recovery by 15%. The Daedric text on the script appears to read \"Intellect\". (It is blurry and cut off on the edge. No sign of \"Endurance\" appears on the script.)"
+        }
+      ]
+    },
+    {
+      "name": "Interrupt",
+      "type": "affix",
+      "grimoire_effects": [
+        {
+          "grimoire": "Shield Throw",
+          "effect": "Interrupts enemies that are casting."
+        },
+        {
+          "grimoire": "Smash",
+          "effect": "Interrupts enemies that are casting."
+        },
+        {
+          "grimoire": "Soul Burst",
+          "effect": "Interrupts enemies that are casting."
+        }
+      ]
+    },
+    {
+      "name": "Lifesteal",
+      "type": "affix",
+      "grimoire_effects": [
+        {
+          "grimoire": "Elemental Explosion",
+          "effect": "Afflicts enemies with Minor Lifesteal for 20 seconds, healing attackers for 600 Health every 1 second."
+        },
+        {
+          "grimoire": "Traveling Knife",
+          "effect": "Afflicts enemies with Minor Lifesteal for 20 seconds, healing attackers for 600 Health every 1 second."
+        },
+        {
+          "grimoire": "Vault",
+          "effect": "Afflicts enemies with Minor Lifesteal for 20 seconds, healing attackers for 600 Health every 1 second."
+        }
+      ]
+    },
+    {
+      "name": "Magickasteal",
+      "type": "affix",
+      "grimoire_effects": [
+        {
+          "grimoire": "Elemental Explosion",
+          "effect": "Afflicts enemies with Minor Magickasteal for 20 seconds, restoring 168 Magicka to attackers every 1 second."
+        },
+        {
+          "grimoire": "Soul Burst",
+          "effect": "Afflicts enemies with Minor Magickasteal for 20 seconds, restoring 168 Magicka to attackers every 1 second."
+        },
+        {
+          "grimoire": "Ulfsild's Contingency",
+          "effect": "Afflicts enemies with Minor Magickasteal for 22 seconds, restoring 168 Magicka to attackers every 1 second."
+        }
+      ]
+    },
+    {
+      "name": "Maim",
+      "type": "affix",
+      "grimoire_effects": [
+        {
+          "grimoire": "Mender's Bond",
+          "effect": "Afflicts Minor Maim to enemies in the link for 10 seconds, reducing damage done by 5%."
+        },
+        {
+          "grimoire": "Shield Throw",
+          "effect": "Afflicts the enemy with Major Maim for 10 seconds, reducing damage done by 10%."
+        },
+        {
+          "grimoire": "Smash",
+          "effect": "Afflicts enemies with Minor Maim for 20 seconds, reducing damage done by 5%."
+        },
+        {
+          "grimoire": "Traveling Knife",
+          "effect": "Afflicts enemies with Minor Maim for 20 seconds, reducing damage done by 5%."
+        },
+        {
+          "grimoire": "Vault",
+          "effect": "Afflicts enemies with Minor Maim for 20 seconds, reducing damage done by 5%."
+        },
+        {
+          "grimoire": "Soul Burst",
+          "effect": "Afflicts enemies with Minor Maim for 20 seconds, reducing damage done by 5%."
+        }
+      ]
+    },
+    {
+      "name": "Mangle",
+      "type": "affix",
+      "grimoire_effects": [
+        {
+          "grimoire": "Smash",
+          "effect": "Afflicts enemies with Minor Mangle for 20 seconds, reducing Max Health by 10%."
+        },
+        {
+          "grimoire": "Torchbearer",
+          "effect": "Afflicts enemies with Minor Mangle for 20 seconds with each sweep, reducing Max Health by 10%."
+        },
+        {
+          "grimoire": "Trample",
+          "effect": "Afflicts enemies with Minor Mangle for 20 seconds, reducing Max Health by 10%. The Daedric text on the script reads \"Mangle\"."
+        }
+      ]
+    },
+    {
+      "name": "Off Balance",
+      "type": "affix",
+      "grimoire_effects": [
+        {
+          "grimoire": "Elemental Explosion",
+          "effect": "Sets enemies Off Balance for 7 seconds."
+        },
+        {
+          "grimoire": "Shield Throw",
+          "effect": "Sets the enemy Off Balance for 7 seconds."
+        },
+        {
+          "grimoire": "Traveling Knife",
+          "effect": "Sets enemies Off Balance for 7 seconds."
+        },
+        {
+          "grimoire": "Vault",
+          "effect": "Sets enemies Off Balance for 7 seconds."
+        },
+        {
+          "grimoire": "Trample",
+          "effect": "Sets enemies Off Balance for 7 seconds. The Daedric text on the script reads \"Off Balance\"."
+        }
+      ]
+    },
+    {
+      "name": "Protection",
+      "type": "affix",
+      "grimoire_effects": [
+        {
+          "grimoire": "Mender's Bond",
+          "effect": "Grants Minor Protection to the ally and allies in the link for 10 seconds, reducing damage taken by 5%."
+        },
+        {
+          "grimoire": "Ulfsild's Contingency",
+          "effect": "Grants Minor Protection for 22 seconds, reducing damage taken by 5%."
+        },
+        {
+          "grimoire": "Banner Bearer",
+          "effect": "Grants Minor Protection, reducing damage taken by 5%. The Daedric text on the script reads \"Protection\"."
+        }
+      ]
+    },
+    {
+      "name": "Resolve",
+      "type": "affix",
+      "grimoire_effects": [
+        {
+          "grimoire": "Shield Throw",
+          "effect": "Grants you Major Resolve for 10 seconds on return, increasing Physical Resistance and Spell Resistance by 5948."
+        },
+        {
+          "grimoire": "Wield Soul",
+          "effect": "Grants Major Resolve for 10 seconds, increasing Physical Resistance and Spell Resistance by 5948."
+        },
+        {
+          "grimoire": "Soul Burst",
+          "effect": "Grants Minor Resolve for 20 seconds, increasing Physical Resistance and Spell Resistance by 2974."
+        },
+        {
+          "grimoire": "Torchbearer",
+          "effect": "Grants Minor Resolve for 20 seconds with each sweep, increasing Physical Resistance and Spell Resistance by 2974."
+        },
+        {
+          "grimoire": "Ulfsild's Contingency",
+          "effect": "Grants Minor Resolve for 22 seconds, increasing Physical Resistance and Spell Resistance by 2974."
+        },
+        {
+          "grimoire": "Banner Bearer",
+          "effect": "Grants Minor Resolve, increasing Physical Resistance and Spell Resistance by 2974. The Daedric text on the script reads \"Resolve\"."
+        }
+      ]
+    },
+    {
+      "name": "Savagery and Prophecy",
+      "type": "affix",
+      "grimoire_effects": [
+        {
+          "grimoire": "Traveling Knife",
+          "effect": "Grants you Major Savagery and Major Prophecy for 20 seconds, increasing Weapon and Spell Critical rating by 2629."
+        },
+        {
+          "grimoire": "Vault",
+          "effect": "Grants you Major Savagery and Major Prophecy for 20 seconds, increasing Weapon and Spell Critical rating by 2629."
+        },
+        {
+          "grimoire": "Banner Bearer",
+          "effect": "Grants you Major Savagery and Major Prophecy, increasing Weapon and Spell Critical rating by 2629."
+        },
+        {
+          "grimoire": "Trample",
+          "effect": "Grants you Major Savagery and Major Prophecy for 20 seconds, increasing Weapon and Spell Critical rating by 2629. The Daedric text on the script reads \"Super\"."
+        }
+      ]
+    },
+    {
+      "name": "Uncertainty",
+      "type": "affix",
+      "grimoire_effects": [
+        {
+          "grimoire": "Traveling Knife",
+          "effect": "Afflicts enemies with Minor Uncertainty for 20 seconds, reducing their Weapon and Spell Critical rating by 1320."
+        },
+        {
+          "grimoire": "Torchbearer",
+          "effect": "Afflicts enemies with Minor Uncertainty for 20 seconds, reducing their Weapon and Spell Critical rating by 1320."
+        }
+      ]
+    },
+    {
+      "name": "Vitality",
+      "type": "affix",
+      "grimoire_effects": [
+        {
+          "grimoire": "Mender's Bond",
+          "effect": "Grants Minor Vitality to the ally and allies in the link for 10 seconds, increasing healing received by 6%."
+        },
+        {
+          "grimoire": "Shield Throw",
+          "effect": "Grants you Major Vitality for 10 seconds on return, increasing healing received and damage shield strength by 12%."
+        },
+        {
+          "grimoire": "Smash",
+          "effect": "Grants Minor Vitality for 20 seconds, increasing healing received by 6%."
+        },
+        {
+          "grimoire": "Wield Soul",
+          "effect": "Grants Major Vitality for 10 seconds, increasing healing received and damage shield strength by 12%."
+        },
+        {
+          "grimoire": "Torchbearer",
+          "effect": "Grants Minor Vitality for 20 seconds with each sweep, increasing healing received by 6%. The Daedric text on the script reads \"Life\"."
+        }
+      ]
+    },
+    {
+      "name": "Vulnerability",
+      "type": "affix",
+      "grimoire_effects": [
+        {
+          "grimoire": "Traveling Knife",
+          "effect": "Afflicts enemies with Minor Vulnerability for 20 seconds, increasing damage taken by 5%."
+        },
+        {
+          "grimoire": "Vault",
+          "effect": "Afflicts enemies with Minor Vulnerability for 20 seconds, increasing damage taken by 5%."
+        },
+        {
+          "grimoire": "Ulfsild's Contingency",
+          "effect": "Afflicts Minor Vulnerability for 22 seconds, increasing damage taken by 5%."
+        },
+        {
+          "grimoire": "Trample",
+          "effect": "Afflicts enemies with Minor Vulnerability for 20 seconds, increasing damage taken by 5%. The Daedric text on the script reads \"Vuln\". The remainder of the word is cut off on the edge."
+        }
+      ]
+    }
+  ]
+}

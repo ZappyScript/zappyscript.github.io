@@ -1,0 +1,60 @@
+== Status Effects ==
+Source: Online:Combat page on UESP
+
+Upon damaging with certain types of damage there is a chance to cause certain debilitating effects to an enemy which either deal damage over time or apply a debuff to an enemy. These effects are called status effects.
+
+=== Chances of Applying Status Effects ===
+| Attack Type                                    | Chance to apply status effect |
+|------------------------------------------------|-------------------------------|
+| Weapon Enchantment's damage                    | 20% base chance               |
+| Weapon Alchemical Poison's damage              | 20% base chance               |
+| Single-target direct attack ability            | 10% base chance               |
+| Area-of-effect abilities                       | 5% base chance                |
+| Single-target damage-over-time abilities       | 3% base chance                |
+| Area-of-effect damage-over-time abilities      | 1% base chance                |
+| All weapons' Light and Heavy attack            | 0% base chance                |
+| Werewolf Light/Partially Charged/Heavy attack  | 3%/5%/10% base chance         |
+
+Damage-over-time abilities have a chance to apply status effect on every tick of damage.
+
+The base chance of applying status effect can be multiplied by:
+- Charged weapon trait
+- Skill Passives like Elemental Force from the Destruction staff skill tree
+- Sets like Threads of War
+- Champion passives: Flawless Ritual and Battle Mastery
+
+=== Burning ===
+- Applied by: Flame Damage
+- Effect: Flame damage over time based on your Max Magicka and Spell Damage
+- Duration: 4 seconds, ticks every 2 seconds
+
+=== Chilled ===
+- Applied by: Frost Damage
+- Effect: Instant frost damage + Minor Maim debuff for 4 seconds (reducing damage by 5%)
+- Additional: If you have an ice staff as your active weapon, also applies Minor Brittle (increasing critical damage taken)
+
+=== Concussion ===
+- Applied by: Shock Damage
+- Effect: Instant shock damage (increased by 15% if Concussion was already recently applied) + Minor Vulnerability for 4 seconds (increasing damage taken by 5%)
+
+=== Poisoned ===
+- Applied by: Poison Damage
+- Effect: Poison damage over time, increased by up to 100% based on target's missing Health
+- Duration: 4 seconds, ticks every 2 seconds
+
+=== Diseased ===
+- Applied by: Disease Damage
+- Effect: Instant direct disease damage that splashes in a 6 meter radius to enemies (up to once every 4 seconds) + Minor Defile debuff for 4 seconds (decreasing healing received and damage shield strength by 6%)
+
+=== Hemorrhaging ===
+- Applied by: Bleed Damage
+- Effect: Bleed damage over time, stacking up to 3 times. Each stack increases the damage by 25%
+- Duration: 4 seconds, ticks every 2 seconds
+
+=== Sundered ===
+- Applied by: Physical Damage
+- Effect: Instant physical damage + Minor Breach debuff for 4 seconds (decreasing physical and spell resistance by 2974). Also increases your Weapon Damage and Spell Damage by 100 for 4 seconds.
+
+=== Overcharged ===
+- Applied by: Magic Damage
+- Effect: Instant magic damage + restores 65 Magicka to the caster + Minor Magickasteal for 4 seconds (restores 168 magicka per second to players dealing damage to them)

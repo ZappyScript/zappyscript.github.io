@@ -1,0 +1,72 @@
+{
+  "food": [
+    {
+      "name": "Dubious Camoran Throne",
+      "type": "drink",
+      "effects": {
+        "max_health": 3094,
+        "max_stamina": 2856,
+        "stamina_recovery": 315
+      },
+      "best_for": ["PvP stamina", "Budget PvE"]
+    },
+    {
+      "name": "Artaeum Takeaway Broth",
+      "type": "food",
+      "effects": {
+        "max_health": 3326,
+        "max_stamina": 3080,
+        "health_recovery": 406,
+        "stamina_recovery": 338
+      },
+      "best_for": ["PvE stamina DPS"]
+    },
+    {
+      "name": "Lava Foot Soup-and-Saltrice",
+      "type": "food",
+      "effects": {
+        "max_stamina": 4936,
+        "stamina_recovery": 493
+      },
+      "best_for": ["Parse/greedy stamina"]
+    },
+    {
+      "name": "Bewitched Sugar Skulls",
+      "type": "food",
+      "effects": {
+        "max_health": 4620,
+        "max_magicka": 4250,
+        "max_stamina": 4250,
+        "health_recovery": 462
+      },
+      "best_for": ["Tank", "Universal safe"]
+    }
+  ],
+  "potions": [
+    {
+      "name": "Essence of Weapon Power",
+      "effects": ["Restore Stamina", "Major Brutality", "Major Savagery"],
+      "best_for": ["PvE DPS"]
+    },
+    {
+      "name": "Essence of Spell Power",
+      "effects": ["Restore Magicka", "Major Sorcery", "Major Prophecy"],
+      "best_for": ["PvE Mag DPS"]
+    },
+    {
+      "name": "Tri-Stat Potion",
+      "effects": ["Restore Health", "Restore Magicka", "Restore Stamina"],
+      "best_for": ["Universal safe"]
+    },
+    {
+      "name": "Essence of Immovability",
+      "effects": ["Restore Health", "Unstoppable", "Restore Stamina"],
+      "best_for": ["PvP anti-CC"]
+    },
+    {
+      "name": "Essence of Detection",
+      "effects": ["Restore Magicka", "Detection", "Restore Health"],
+      "best_for": ["PvP vs stealth"]
+    }
+  ]
+}

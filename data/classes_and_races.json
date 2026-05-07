@@ -1,0 +1,222 @@
+{
+  "classes": [
+    {
+      "name": "Dragonknight",
+      "description": "Masters of ancient Akaviri martial arts. Excel at fire damage, self-sustain, and tanking.",
+      "skill_lines": ["Ardent Flame", "Draconic Power", "Earthen Heart"],
+      "roles": ["Tank", "DPS", "Healer"]
+    },
+    {
+      "name": "Sorcerer",
+      "description": "Wield lightning magic and summon Daedric creatures. Excel at ranged damage and shields.",
+      "skill_lines": ["Dark Magic", "Daedric Summoning", "Storm Calling"],
+      "roles": ["DPS", "Tank", "Healer"]
+    },
+    {
+      "name": "Nightblade",
+      "description": "Masters of stealth, assassination, and life-draining magic. Excel at burst damage and self-healing.",
+      "skill_lines": ["Assassination", "Shadow", "Siphoning"],
+      "roles": ["DPS", "Tank", "Healer"]
+    },
+    {
+      "name": "Templar",
+      "description": "Warriors of light and the burning sun. Excel at healing, support, and melee/ranged damage.",
+      "skill_lines": ["Aedric Spear", "Dawn's Wrath", "Restoring Light"],
+      "roles": ["Healer", "DPS", "Tank"]
+    },
+    {
+      "name": "Warden",
+      "description": "Nature-themed class with frost magic and animal companions. Versatile across all roles.",
+      "skill_lines": ["Animal Companions", "Green Balance", "Winter's Embrace"],
+      "roles": ["DPS", "Healer", "Tank"]
+    },
+    {
+      "name": "Necromancer",
+      "description": "Command the undead and harness death magic. Some abilities are criminal acts in towns.",
+      "skill_lines": ["Grave Lord", "Bone Tyrant", "Living Death"],
+      "roles": ["DPS", "Tank", "Healer"]
+    },
+    {
+      "name": "Arcanist",
+      "description": "Channel eldritch powers of Apocrypha through arcane runes and forbidden knowledge.",
+      "skill_lines": ["Herald of the Tome", "Soldier of Apocrypha", "Curative Runeforms"],
+      "roles": ["DPS", "Tank", "Healer"]
+    }
+  ],
+  "races": [
+    {
+      "name": "Argonian",
+      "alliance": "Ebonheart Pact",
+      "passives": {
+        "Amphibian": "Increases experience gain with Restoration Staff skill line.",
+        "Life Mender": "Increases healing done by 6%.",
+        "Argonian Resistance": "Increases Max Health by 1000 and Disease and Poison Resistance by 2310.",
+        "Resourceful": "Increases Max Magicka and Max Stamina by 1000. Drinking a potion restores 3125 Health, Magicka, and Stamina."
+      },
+      "strengths": ["Healing", "Potion sustain", "Versatile resources"],
+      "best_for": ["Healer", "Tank"]
+    },
+    {
+      "name": "Breton",
+      "alliance": "Daggerfall Covenant",
+      "passives": {
+        "Opportunist": "Increases experience gain with Light Armor skill line.",
+        "Gift of Magnus": "Increases Max Magicka by 2000.",
+        "Spell Attunement": "Increases Spell Resistance by 2310. Doubled if afflicted with Burning, Chilled, or Concussed.",
+        "Magicka Mastery": "Reduces Magicka cost of abilities by 7%."
+      },
+      "strengths": ["Magicka sustain", "Spell resistance", "Cost reduction"],
+      "best_for": ["Magicka DPS", "Healer"]
+    },
+    {
+      "name": "Dark Elf",
+      "alliance": "Ebonheart Pact",
+      "passives": {
+        "Ashlander": "Increases experience gain with Dual Wield skill line.",
+        "Dynamic": "Increases Max Magicka and Max Stamina by 1910.",
+        "Resist Flame": "Increases Flame Resistance by 4620.",
+        "Ruination": "Increases Weapon Damage and Spell Damage by 258."
+      },
+      "strengths": ["Weapon/Spell Damage", "Versatile (Mag+Stam)", "Flame resist"],
+      "best_for": ["DPS (any)"]
+    },
+    {
+      "name": "High Elf",
+      "alliance": "Aldmeri Dominion",
+      "passives": {
+        "Highborn": "Increases experience gain with Destruction Staff skill line.",
+        "Spell Recharge": "Activating an ability restores 625 Magicka or Stamina (whichever is lowest). Once every 6 seconds.",
+        "Syrabane's Boon": "Increases Max Magicka by 2000.",
+        "Elemental Talent": "Increases Weapon Damage and Spell Damage by 258."
+      },
+      "strengths": ["Weapon/Spell Damage", "Magicka pool", "Resource sustain"],
+      "best_for": ["Magicka DPS", "Healer"]
+    },
+    {
+      "name": "Imperial",
+      "alliance": "Any",
+      "passives": {
+        "Diplomat": "Increases experience gain with One Hand and Shield skill line.",
+        "Tough": "Increases Max Health by 2000.",
+        "Imperial Mettle": "Increases Max Stamina by 2000.",
+        "Red Diamond": "Reduces the cost of all abilities by 6%."
+      },
+      "strengths": ["Cost reduction", "Health pool", "Stamina pool"],
+      "best_for": ["Tank", "Stamina DPS"]
+    },
+    {
+      "name": "Khajiit",
+      "alliance": "Aldmeri Dominion",
+      "passives": {
+        "Cutpurse": "Increases experience gain with Medium Armor skill line.",
+        "Robustness": "Increases Health, Magicka, and Stamina Recovery by 90.",
+        "Lunar Blessings": "Increases Max Health, Magicka, and Stamina by 915.",
+        "Feline Ambush": "Increases Critical Damage and Critical Healing by 12%. Decreases detection radius in Stealth by 3 meters."
+      },
+      "strengths": ["Critical Damage/Healing", "Versatile stats", "Stealth"],
+      "best_for": ["DPS (any)", "Healer"]
+    },
+    {
+      "name": "Nord",
+      "alliance": "Ebonheart Pact",
+      "passives": {
+        "Reveler": "Increases experience gain with Two Handed skill line.",
+        "Resist Frost": "Increases Max Health by 1000 and Frost Resistance by 4620.",
+        "Stalwart": "Increases Max Stamina by 1500. Taking damage grants 5 Ultimate (once every 10 seconds).",
+        "Rugged": "Increases Physical and Spell Resistance by 2600."
+      },
+      "strengths": ["Resistance", "Ultimate generation", "Health/Stamina"],
+      "best_for": ["Tank", "PvP"]
+    },
+    {
+      "name": "Orc",
+      "alliance": "Daggerfall Covenant",
+      "passives": {
+        "Craftsman": "Increases experience gain with Heavy Armor skill line.",
+        "Brawny": "Increases Max Stamina by 1000.",
+        "Unflinching Rage": "Increases Max Health by 1000. Dealing damage heals for 2125 Health (once every 4 seconds).",
+        "Swift Warrior": "Increases Weapon and Spell Damage by 258. Reduces Sprint cost by 12% and increases Movement Speed bonus from Sprint by 10%."
+      },
+      "strengths": ["Weapon/Spell Damage", "Self-healing", "Sprint speed"],
+      "best_for": ["Stamina DPS", "PvP"]
+    },
+    {
+      "name": "Redguard",
+      "alliance": "Daggerfall Covenant",
+      "passives": {
+        "Wayfarer": "Increases experience gain with One Hand and Shield skill line.",
+        "Martial Training": "Reduces cost of weapon abilities by 8%. Reduces effectiveness of snares by 15%.",
+        "Conditioning": "Increases Max Stamina by 2000.",
+        "Adrenaline Rush": "Dealing damage restores 1005 Stamina (once every 5 seconds)."
+      },
+      "strengths": ["Stamina sustain", "Weapon cost reduction", "Snare resist"],
+      "best_for": ["Stamina DPS"]
+    },
+    {
+      "name": "Wood Elf",
+      "alliance": "Aldmeri Dominion",
+      "passives": {
+        "Acrobat": "Increases experience gain with Bow skill line.",
+        "Hunter's Eye": "Increases Stealth Detection radius by 3 meters. Increases Movement Speed by 5% and Physical Penetration and Spell Penetration by 950.",
+        "Y'ffre's Endurance": "Increases Stamina Recovery by 258.",
+        "Resist Affliction": "Increases Max Stamina by 2000 and Disease and Poison Resistance by 2310."
+      },
+      "strengths": ["Penetration", "Movement Speed", "Stamina Recovery"],
+      "best_for": ["Stamina DPS", "PvP"]
+    }
+  ],
+  "subclassing": {
+    "description": "Players can replace up to 2 of their 3 class skill lines with lines from other classes. Introduced in Gold Road (2025).",
+    "rules": {
+      "must_keep_original": 1,
+      "max_borrowed_lines": 2,
+      "max_per_foreign_class": 1,
+      "skill_point_cost_multiplier": 2,
+      "skill_points_per_borrowed_line": 40,
+      "skill_points_per_native_line": 20,
+      "level_requirement": 50,
+      "quest_required": "A Study in Discipline",
+      "passives_included": true,
+      "dlc_classes_require_ownership": ["Warden", "Necromancer", "Arcanist"],
+      "max_lines_leveling_simultaneously": 3,
+      "progression_is_account_wide": true
+    },
+    "constraints": [
+      "Must keep at least 1 skill line from your original class",
+      "Can replace up to 2 class lines with lines from other classes",
+      "Only 1 skill line per foreign class (can't take 2 from same class)",
+      "Borrowed skills/passives cost 2 skill points each instead of 1",
+      "Scribing Class Mastery script defaults to your original class",
+      "Class sets from Infinite Archive can only be equipped by original class"
+    ],
+    "total_combinations_note": "7 classes × 3 lines each = 21 class skill lines. With subclassing rules, over 3000 unique combinations possible.",
+    "examples": [
+      {
+        "base_class": "Nightblade",
+        "keep": "Assassination",
+        "borrow": ["Animal Companions (Warden)", "Grave Lord (Necromancer)"],
+        "note": "Keep NB burst from Assassination, add Warden pet + Necro damage"
+      },
+      {
+        "base_class": "Dragonknight",
+        "keep": "Earthen Heart",
+        "borrow": ["Siphoning (Nightblade)", "Restoring Light (Templar)"],
+        "note": "Tank build with self-heals from NB and group heals from Templar"
+      }
+    ]
+  },
+
+  "companion_skill_lines": {
+    "note": "These are NPC companion skill lines, NOT player subclasses. Excluded from player build optimization.",
+    "companions": [
+      { "name": "Bastian Hallix", "class": "Dragonknight", "lines": ["Ardent Warrior", "Draconic Armor", "Radiating Heart"] },
+      { "name": "Mirri Elendis", "class": "Nightblade", "lines": ["Deadly Assassin", "Living Shade", "Soul Thief"] },
+      { "name": "Ember", "class": "Sorcerer", "lines": ["Lightning Caller", "Mischievous Caster", "Scholar of Apocrypha"] },
+      { "name": "Isobel Veloise", "class": "Templar", "lines": ["Blazing Might", "Brilliant Shield", "Healing Grace"] },
+      { "name": "Sharp-as-Night", "class": "Warden", "lines": ["Beasts of the Hunt", "Verdant Growth", "Winter's Bite"] },
+      { "name": "Azandar al-Cybiades", "class": "Arcanist", "lines": ["Quill Knight", "Revitalizing Researcher", "Playful Schemer"] },
+      { "name": "Zerith-var", "class": "Necromancer", "lines": ["Warrior's Banishment", "Guardian's Commitment", "Remedy of Atonement"] },
+      { "name": "Tanlorin", "class": "Dragonknight", "lines": ["Ardent Warrior", "Draconic Armor", "Radiating Heart"] }
+    ]
+  }
+}

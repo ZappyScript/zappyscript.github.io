@@ -1,0 +1,659 @@
+======== Online:Anchorite's Cruelty ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-secondary-Soul_Collapse.png|right]]
+
+'''Anchorite's Cruelty''' is a Signature Script used in [[ON:Scribing|Scribing]].  It can be earned by completing [[ON:Fighters Guild|Fighters Guild]] daily quests, DLC daily world boss quests, or by completing town quests in [[ON:Cyrodiil|Cyrodiil]].  Or it may be purchased from [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|The Scholarium]] for {{ESO Price|60,000}} ({{ESO Price|12,000}}) or [[ON:Filer Ool|Filer Ool]] in the [[ON:Infinite Archive|Infinite Archive]] for {{ESO AF|20,000}} ({{ESO AF|4,000}}).  (The prices are lower if another character has already learned the script.)
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|rowspan=2|{{ESO Grimoire Icon|Wield Soul}}||rowspan=2|Wield Soul
+|Consumes a Soul Gem to deal 1.5% of the enemy's Max Health as [[ON:Oblivion Damage|Oblivion Damage]] every 1 second for 5 seconds, up to a maximum of 1500 damage.  Deals up to 100% more damage to enemies under 50% Health and can occur once every 5 seconds.
+|-
+!''{{FC|red|Incompatible with Warding Soul and Healing Soul}}''
+|-
+|rowspan=2|{{ESO Grimoire Icon|Soul Burst}}||rowspan=2|Soul Burst
+|Consumes a Soul Gem to deal 2.8% of the enemy's Max Health as [[ON:Oblivion Damage|Oblivion Damage]] every 2 seconds for 10 seconds, up to a maximum of 2800 damage.  Deals up to 100% more damage to enemies under 50% Health, and can occur once every 10 seconds.
+|-
+!''{{FC|red|Incompatible with Warding Burst and Healing Burst}}''
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Soul Collapse".
+
+{{Online_Scribing}}
+[[Category:Online-Signature Scripts]]
+
+======== Online:Anchorite's Potency ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-secondary-Give_Ultimate.png|right]]
+
+'''Anchorite's Potency''' is a Signature Script used in [[ON:Scribing|Scribing]].  It can be earned by completing [[ON:Fighters Guild|Fighters Guild]] daily quests, DLC daily world boss quests, or by completing town quests in [[ON:Cyrodiil|Cyrodiil]].  Or it may be purchased from [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|The Scholarium]] for {{ESO Price|60,000}} ({{ESO Price|12,000}}) or [[ON:Filer Ool|Filer Ool]] in the [[ON:Infinite Archive|Infinite Archive]] for {{ESO AF|20,000}} ({{ESO AF|4,000}}).  (The prices are lower if another character has already learned the script.)
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Wield Soul}}||Wield Soul
+|Consumes a [[ON:Soul Gem|Soul Gem]] to generate {{ESO Ultimate Link|4}}, up to once every 5 seconds.
+|-
+|{{ESO Grimoire Icon|Soul Burst}}||Soul Burst
+|Consumes a [[ON:Soul Gem|Soul Gem]] to generate {{ESO Ultimate Link|3}}, up to once every 5 seconds.
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Ultimate".
+
+{{Online_Scribing}}
+[[Category:Online-Signature Scripts]]
+
+======== Online:Assassin's Misery ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-secondary-Status_Effect.png|right]]
+
+'''Assassin's Misery''' is a Signature Script used in [[ON:Scribing|Scribing]].  It can be earned by completing [[ON:Fighters Guild|Fighters Guild]] daily quests, DLC daily world boss quests, or by completing town quests in [[ON:Cyrodiil|Cyrodiil]].  Or it may be purchased from [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|The Scholarium]] for {{ESO Price|60,000}} ({{ESO Price|12,000}}) or [[ON:Filer Ool|Filer Ool]] in the [[ON:Infinite Archive|Infinite Archive]] for {{ESO AF|20,000}} ({{ESO AF|4,000}}).  (The prices are lower if another character has already learned the script.)
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Elemental Explosion}}||Elemental Explosion
+|Afflicts enemies with [[ON:Burning|Burning]], [[ON:Chilled|Chill]], and [[ON:Concussion|Concussion]].
+|-
+|{{ESO Grimoire Icon|Traveling Knife}}||Traveling Knife
+|Increases the chance to apply status effects on enemies by 100% for 10 seconds.
+|-
+|{{ESO Grimoire Icon|Trample}}||Trample
+|Afflicts enemies with the [[ON:Concussion|Concussion]], [[ON:Sundered|Sundered]], and [[ON:Hemorrhaging|Hemorrhaging]] status effects.
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Condition".
+
+{{Online_Scribing}}
+[[Category:Online-Signature Scripts]]
+
+======== Online:Cavalier's Charge ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-secondary-Charge_Damage.png|right]]
+
+'''Cavalier's Charge''' is a Signature Script used in [[ON:Scribing|Scribing]].  It originally was unique to the [[ON:Trample|Trample]] Grimoire, but now has a second use with [[ON:Banner Bearer|Banner Bearer]].  It can be earned by completing [[ON:Fighters Guild|Fighters Guild]] daily quests, DLC daily world boss quests, or by completing town quests in [[ON:Cyrodiil|Cyrodiil]].  Or it may be purchased from [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|The Scholarium]] for {{ESO Price|60,000}} ({{ESO Price|12,000}}) or [[ON:Filer Ool|Filer Ool]] in the [[ON:Infinite Archive|Infinite Archive]] for {{ESO AF|20,000}} ({{ESO AF|4,000}}).  (The prices are lower if another character has already learned the script.)
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Banner Bearer}}||Banner Bearer
+|Increase your Weapon and Spell Damage by 6 for every 1% bonus Movement Speed, up to a max of 450.
+|-
+|{{ESO Grimoire Icon|Trample}}||Trample
+|Increases the damage done by this ability as it travels outwards, increasing by 20% every 0.5 seconds.
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Charge Damage".
+
+{{Online_Scribing}}
+[[Category:Online-Signature Scripts]]
+
+======== Online:Class Mastery ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-secondary-Classmod.png|right]]
+
+'''Class Mastery''' is a [[ON:Scribing#Signature Scripts|Signature Script]] used in [[ON:Scribing|Scribing]]. It is the only Signature Script that may be used in combination with every [[ON:Scribing#Focus Scripts|Focus Script]] on every [[ON:Scribing#Grimoires|Grimoire]]. Its effects depend on a character's [[ON:Classes|Class]] and remain identical across every [[ON:Scribing#Skills|scribed skill]]. It is awarded to the first character to earn the [[ON:A Signature with Class|A Signature with Class]] [[ON:Gold Road Achievements|achievement]] (which requires the player to have used 50 {{Item Link|Class Script Scraps|id=208068|quality=4|summary=1}}, earned by completing Trials, Dungeons via the Random Dungeon Finder, Infinite Archive, Arenas, PvP, and Master Writs); subsequent characters may purchase the script from [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|The Scholarium]] for {{ESO Price|5,000}}.
+
+==Effects==
+{{NewLine}}
+{|class=wikitable
+!Class!!Effects
+|-
+|[[ON:Arcanist|Arcanist]]||Creates a [[ON:Crux|Crux]].
+|-
+|[[ON:Dragonknight|Dragonknight]]||For each enemy within 8 meters, up to 6, gain 50 Weapon and Spell Damage and reduce your damage taken by 2% plus 1% per enemy for 5 seconds.
+|-
+|[[ON:Necromancer|Necromancer]]||Once every 3 seconds, increase your {{ESO Health Link}}, {{ESO Magicka Link}}, and {{ESO Stamina Link}} by 2% for 10 seconds for each corpse within 12 meters, up to 10 times.  If no corpses are nearby, create a corpse.
+|-
+|[[ON:Nightblade|Nightblade]]||Restore 400 {{ESO Magicka Link}} and {{ESO Stamina Link}} if your target was above 50% Health.  Increase your Critical Chance by 10% for 5 seconds if your target was at or below 50% Health.
+|-
+|[[ON:Sorcerer|Sorcerer]]||Enchant your closest pet for 5 seconds to heal a nearby ally for {{ESO Health Link|487}} each time it deals damage, up to once a second.  If you do not have a pet, you deal 1153 [[ON:Shock Damage|Shock Damage]] to enemies within 8 meters of your first target.
+|-
+|[[ON:Templar|Templar]]||For 5 seconds, you gain 1320 Armor and 150 Weapon and Spell Damage.  If [[ON:Sacred Ground|Sacred Ground]] is active on you, these values are increased by 50%.
+|-
+|[[ON:Warden|Warden]]||Create an 8 meter area for 2 seconds under your target once every 8 seconds that snares enemies by 70%, and charms them for 3 seconds when it expires.  If no enemies are charmed, you restore 1000 {{ESO Magicka Link}} and {{ESO Stamina Link}}.
+|}
+
+==Class Script Scraps==
+{{NewLine}}
+{|class=wikitable
+! colspan=7|{{Item Link|Class Script Scraps|id=208068|quality=4|summary=1}}
+|-
+!Source!!Number of Scraps Rewarded
+|-
+|Complete a [[ON:Trials|Trial]]||1 on Normal, 2 on Veteran
+|-
+|Open a Trial weekly reward coffer||1 on Normal, 2 on Veteran, 4 on Veteran Hard Mode
+|-
+|Appear on weekly Trial leaderboard||5 per character
+|-
+|Complete a random daily [[ON:Dungeons|Dungeon]]||1 on Normal, 2 on Veteran
+|-
+|Complete an [[ON:Arenas|Arena]]||1 on Normal, 3 on Veteran (one completion per day per account)
+|-
+|Appear on weekly Arena leaderboard||5 per character
+|-
+|Open a daily [[ON:Battlegrounds|Battleground]] reward coffer||1
+|-
+|Complete an [[ON:Infinite Archive|Infinite Archive]] arc|| Can drop from Muniment Chest after defeating [[Online:Tho%27at_Replicanum|Tho'at]] in any Arc.{{VN}}
+|-
+|Complete a [[Online:Crafting_Writs#Master_Writs|Master Writ]]||1 per day per account
+|-
+|Open a [[ON:Elder Scrolls|Recapture the Elder Scroll]] quest reward coffer||4 per day per account
+|-
+|Be crowned [[ON:Emperor|Emperor]] of Cyrodiil||25
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "True Calling".
+
+{{Online_Scribing}}
+[[Category:Online-Signature Scripts]]
+
+======== Online:Crusader's Defiance ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-secondary-Break_Snare.png|right]]
+
+'''Crusader's Defiance''' is a Signature Script used in [[ON:Scribing|Scribing]].  It can be earned by completing [[ON:Fighters Guild|Fighters Guild]] daily quests, DLC daily world boss quests, or by completing town quests in [[ON:Cyrodiil|Cyrodiil]].  Or it may be purchased from [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|The Scholarium]] for {{ESO Price|60,000}} ({{ESO Price|12,000}}) or [[ON:Filer Ool|Filer Ool]] in the [[ON:Infinite Archive|Infinite Archive]] for {{ESO AF|20,000}} ({{ESO AF|4,000}}).  (The prices are lower if another character has already learned the script.)
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Mender's Bond}}||Mender's Bond
+|Grants immunity to disabling effects for 3 seconds to the ally.
+|-
+|{{ESO Grimoire Icon|Smash}}||Smash
+|Removes and grants immunity to [[ON:snare|snare]]s and [[ON:Immobilize|immobilizations]] for 4 seconds.
+|-
+|{{ESO Grimoire Icon|Vault}}||Vault
+|Removes up to 3 [[ON:snare|snare]]s or [[ON:Immobilize|immobilization]] effects.
+|-
+|{{ESO Grimoire Icon|Soul Burst}}||Soul Burst
+|Removes up to 1 negative effect.
+|-
+|{{ESO Grimoire Icon|Torchbearer}}||Torchbearer
+|Removes up to 1 negative effect with each sweep. This can occur once every 2 seconds per target.
+|-
+|{{ESO Grimoire Icon|Banner Bearer}}||Banner Bearer
+|Reduce the effectiveness of negative snares by 30%.
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Break Free".
+
+{{Online_Scribing}}
+[[Category:Online-Signature Scripts]]
+
+======== Online:Druid's Resurgence ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-secondary-Resource_Restore.png|right]]
+
+'''Druid's Resurgence''' is a Signature Script used in [[ON:Scribing|Scribing]].  It can be found on a bookshelf at the top of the left-hand stairs in the [[ON:Wayrest|Wayrest]] Mages Guild.
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icons|Elemental Explosion}}||Elemental Explosion
+|Restores {{ESO Magicka Link|441}} to you per enemy hit.
+|-
+|{{ESO Grimoire Icons|Mender's Bond}}||Mender's Bond
+|Restores {{ESO Magicka Link|74}} and {{ESO Stamina Link|74}} every second for 6 seconds to the ally and other allies when they leave the link.
+|-
+|{{ESO Grimoire Icons|Shield Throw}}||Shield Throw
+|Increases your {{ESO Health Link}}, {{ESO Magicka Link}}, and {{ESO Stamina Link}} Recovery by 152 for 10 seconds on return.
+|-
+|{{ESO Grimoire Icons|Smash}}||Smash
+|Restores {{ESO Stamina Link|1104}} over 10 seconds.
+|-
+|{{ESO Grimoire Icons|Vault}}||Vault
+|Restores {{ESO Stamina Link|1050}} over 10 seconds.
+|-
+|{{ESO Grimoire Icons|Wield Soul}}||Wield Soul
+|Restores {{ESO Magicka Link|1000}} and {{ESO Stamina Link|1000}}.
+|-
+|{{ESO Grimoire Icons|Torchbearer}}||Torchbearer
+|Restores {{ESO Stamina Link|74}} with each sweep.
+|-
+|{{ESO Grimoire Icon|Banner Bearer}}||Banner Bearer
+|Increases {{ESO Health Link}}, {{ESO Magicka Link}}, and {{ESO Stamina Link}} Recovery of other group members by 139.
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Restore".
+
+{{Online_Scribing}}
+[[Category:Online-Signature Scripts]]
+
+======== Online:Fencer's Parry ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-secondary-Bladeturn.png|right]]
+
+'''Fencer's Parry''' is a Signature Script used in [[ON:Scribing|Scribing]].  It can be earned by completing [[ON:Fighters Guild|Fighters Guild]] daily quests, DLC daily world boss quests, or by completing town quests in [[ON:Cyrodiil|Cyrodiil]].  Or it may be purchased from [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|The Scholarium]] for {{ESO Price|60,000}} ({{ESO Price|12,000}}) or [[ON:Filer Ool|Filer Ool]] in the [[ON:Infinite Archive|Infinite Archive]] for {{ESO AF|20,000}} ({{ESO AF|4,000}}).  (The prices are lower if another character has already learned the script.)
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icons|Shield Throw}}||Shield Throw
+|Deflects the next direct damage attack made against you within 3 seconds on return. This can occur once every 3 seconds.
+|-
+|{{ESO Grimoire Icons|Smash}}||Smash
+|Deflects the next direct damage attack made against you within 3 seconds. This can occur once every 3 seconds
+|-
+|{{ESO Grimoire Icons|Traveling Knife}}||Traveling Knife
+|Deflects the next direct damage attack used against you within 3 seconds. This can occur once every 3 seconds.
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Blade Turn".
+
+{{Online_Scribing}}
+[[Category:Online-Signature Scripts]]
+
+======== Online:Gladiator's Tenacity ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-secondary-Damage_Reduction.png|right]]
+
+'''Gladiator's Tenacity''' is a Signature Script used in [[ON:Scribing|Scribing]].  It can be earned by completing [[ON:Fighters Guild|Fighters Guild]] daily quests, DLC daily world boss quests, or by completing town quests in [[ON:Cyrodiil|Cyrodiil]].  Or it may be purchased from [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|The Scholarium]] for {{ESO Price|60,000}} ({{ESO Price|12,000}}) or [[ON:Filer Ool|Filer Ool]] in the [[ON:Infinite Archive|Infinite Archive]] for {{ESO AF|20,000}} ({{ESO AF|4,000}}).  (The prices are lower if another character has already learned the script.)
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icons|Torchbearer}}||Torchbearer
+|Reduces damage taken by 30% for 2.2 seconds.
+|-
+|{{ESO Grimoire Icons|Ulfsild's Contingency}}||Ulfsild's Contingency
+|Reduces damage taken by 8% for 8 seconds.
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Mitigate Damage".
+
+{{Online_Scribing}}
+[[Category:Online-Signature Scripts]]
+
+======== Online:Growing Impact ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-secondary-Local AOE Damage Buff.png|right]]
+
+'''Growing Impact''' is a Signature Script used in [[ON:Scribing|Scribing]].  It is unique to [[ON:Ulfsild's Contingency|Ulfsild's Contingency]].  It can be earned by completing [[ON:Fighters Guild|Fighters Guild]] daily quests, DLC daily world boss quests, or by completing town quests in [[ON:Cyrodiil|Cyrodiil]].  Or it may be purchased from [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|The Scholarium]] for {{ESO Price|60,000}} ({{ESO Price|12,000}}) or [[ON:Filer Ool|Filer Ool]] in the [[ON:Infinite Archive|Infinite Archive]] for {{ESO AF|20,000}} ({{ESO AF|4,000}}).  (The prices are lower if another character has already learned the script.)
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|rowspan=2|{{ESO Grimoire Icons|Ulfsild's Contingency}}||rowspan=2|Ulfsild's Contingency
+|Creates a rune of power on the ground for 10 seconds which applies the Affix script in an area.
+|-
+!Allows all Affix Scripts to be used even with Warding Contingency or Healing Contingency
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Rally".
+
+{{Online_Scribing}}
+[[Category:Online-Signature Scripts]]
+
+======== Online:Hunter's Snare ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-secondary-Snare.png|right]]
+
+'''Hunter's Snare''' is a Signature Script used in [[ON:Scribing|Scribing]].  It can be found on a small table outside the [[ON:Mournhold|Mournhold]] Mages Guild, at the northeastern end of the covered walkway encircling the courtyard.
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Elemental Explosion}}||Elemental Explosion
+|Create a field of distortion under the first enemy hit for 6 seconds, reducing the [[ON:Movement Speed|Movement Speed]] of enemies inside by 40%.
+|-
+|{{ESO Grimoire Icon|Mender's Bond}}||Mender's Bond
+|Reduces the [[ON:Movement Speed|Movement Speed]] of enemies in the link by 30% for 2 seconds.
+|-
+|{{ESO Grimoire Icon|Traveling Knife}}||Traveling Knife
+|Reduces the [[ON:Movement Speed|Movement Speed]] of enemies by 30% for 4 seconds.
+|-
+|rowspan=2|{{ESO Grimoire Icon|Vault}}||rowspan=2|Vault
+|Reduces the [[ON:Movement Speed|Movement Speed]] of enemies by 40% for 5 seconds.
+|-
+!''{{FC|red|Incompatible with Healing Vault}}''
+|-
+|rowspan=2|{{ESO Grimoire Icon|Soul Burst}}||rowspan=2|Soul Burst
+|Reduces the [[ON:Movement Speed|Movement Speed]] of enemies by 30% for 6 seconds.
+|-
+!''{{FC|red|Incompatible with Warding Burst and Healing Burst}}''
+|-
+|rowspan=2|{{ESO Grimoire Icon|Torchbearer}}||rowspan=2|Torchbearer
+|Reduces the [[ON:Movement Speed|Movement Speed]] of enemies by 30% for 6 seconds.
+|-
+!''{{FC|red|Incompatible with Heroic Torch and Healing Torch}}''
+|-
+|rowspan=2|{{ESO Grimoire Icon|Ulfsild's Contingency}}||rowspan=2|Ulfsild's Contingency
+|Reduces the [[ON:Movement Speed|Movement Speed]] of enemies hit by 30% for 8 seconds.
+|-
+!''{{FC|red|Incompatible with Warding Contingency and Healing Contingency}}''
+|-
+|{{ESO Grimoire Icon|Trample}}||Trample
+|Leave behind a field of caltrops for 10 seconds, dealing 106 [[ON:Physical Damage|Physical Damage]] every second and reducing enemy [[ON:Movement Speed|Movement Speed]] by 50%.
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Snare".
+
+{{Online_Scribing}}
+[[Category:Online-Signature Scripts]]
+
+======== Online:Immobilizing Strike ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-secondary-Immobilize.png|right]]
+
+'''Immobilizing Strike''' is a Signature Script used in [[ON:Scribing|Scribing]].  It can be earned by completing [[ON:Fighters Guild|Fighters Guild]] daily quests, DLC daily world boss quests, or by completing town quests in [[ON:Cyrodiil|Cyrodiil]].  Or it may be purchased from [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|The Scholarium]] for {{ESO Price|60,000}} ({{ESO Price|12,000}}) or [[ON:Filer Ool|Filer Ool]] in the [[ON:Infinite Archive|Infinite Archive]] for {{ESO AF|20,000}} ({{ESO AF|4,000}}).  (The prices are lower if another character has already learned the script.)
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Elemental Explosion}}||Elemental Explosion
+|[[ON:Immobilize|Immobilize]]s enemies for 3 seconds.
+|-
+|rowspan=2|{{ESO Grimoire Icon|Smash}}||rowspan=2|Smash
+|[[ON:Immobilize|Immobilize]]s enemies for 3 seconds.
+|-
+!''{{FC|red|Incompatible with Warding Smash and Healing Smash}}''
+|-
+|{{ESO Grimoire Icon|Trample}}||Trample
+|[[ON:Immobilize|Immobilize]]s enemies for 3 seconds.
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Immobilized".
+
+{{Online_Scribing}}
+[[Category:Online-Signature Scripts]]
+
+======== Online:Knight's Valor ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-secondary-Shield_Mastery.png|right]]
+
+'''Knight's Valor''' is a Signature Script used in [[ON:Scribing|Scribing]].  It can be earned by completing [[ON:Fighters Guild|Fighters Guild]] daily quests, DLC daily world boss quests, or by completing town quests in [[ON:Cyrodiil|Cyrodiil]].  Or it may be purchased from [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|The Scholarium]] for {{ESO Price|60,000}} ({{ESO Price|12,000}}) or [[ON:Filer Ool|Filer Ool]] in the [[ON:Infinite Archive|Infinite Archive]] for {{ESO AF|20,000}} ({{ESO AF|4,000}}).  (The prices are lower if another character has already learned the script.)
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Mender's Bond}}||Mender's Bond
+|Increases [[ON:Block|Block]] amount by 8% and reduces Block cost by 8% for the ally and other allies in the link.
+|-
+|{{ESO Grimoire Icon|Shield Throw}}||Shield Throw
+|Deals 315 [[ON:Physical Damage|Physical Damage]] and [[ON:Bash|Bash]]es the enemy.
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Block".
+
+{{Online_Scribing}}
+[[Category:Online-Signature Scripts]]
+
+======== Online:Leeching Thirst ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-secondary-Live_Steal.png|right]]
+
+'''Leeching Thirst''' is a Signature Script used in [[ON:Scribing|Scribing]].  It can be earned by completing [[ON:Fighters Guild|Fighters Guild]] daily quests, DLC daily world boss quests, or by completing town quests in [[ON:Cyrodiil|Cyrodiil]].  Or it may be purchased from [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|The Scholarium]] for {{ESO Price|60,000}} ({{ESO Price|12,000}}) or [[ON:Filer Ool|Filer Ool]] in the [[ON:Infinite Archive|Infinite Archive]] for {{ESO AF|20,000}} ({{ESO AF|4,000}}).  (The prices are lower if another character has already learned the script.)
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|rowspan=2|{{ESO Grimoire Icon|Smash}}||rowspan=2|Smash
+|Heals you for 33% of the damage done.
+|-
+!''{{FC|red|Incompatible with Warding Smash and Healing Smash}}''
+|-
+|{{ESO Grimoire Icon|Traveling Knife}}||Traveling Knife
+|Heals you for 20% of the damage done.
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Life Steal".
+
+{{Online_Scribing}}
+[[Category:Online-Signature Scripts]]
+
+======== Online:Lingering Torment ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-secondary-Damage Over Time.png|right]]
+
+'''Lingering Torment''' is a Signature Script used in [[ON:Scribing|Scribing]].  It is earned for free during [[ON:The Second Era of Scribing|The Second Era of Scribing]] quest.
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Elemental Explosion}}||Elemental Explosion
+|Deals 5950 [[ON:Magic Damage|Magic Damage]] over 20 seconds to enemies.
+|-
+|{{ESO Grimoire Icon|Shield Throw}}||Shield Throw
+|Deals 3570 [[ON:Physical Damage|Physical Damage]] over 10 seconds to the enemy. This effect can trigger your weapon enchantment.
+|-
+|rowspan=2|{{ESO Grimoire Icon|Smash}}||rowspan=2|Smash
+|Deals 5950 [[ON:Physical Damage|Physical Damage]] over 20 seconds to enemies.
+|-
+!''{{FC|red|Incompatible with Warding Smash and Healing Smash}}''
+|-
+|{{ESO Grimoire Icon|Traveling Knife}}||Traveling Knife
+|Deals 5950 [[ON:Physical Damage|Physical Damage]] over 20 seconds to enemies.
+|-
+|rowspan=2|{{ESO Grimoire Icon|Vault}}||rowspan=2|Vault
+|Deals 6290 [[ON:Physical Damage|Physical Damage]] over 20 seconds to enemies.
+|-
+!''{{FC|red|Incompatible with Healing Vault}}''
+|-
+|rowspan=2|{{ESO Grimoire Icon|Wield Soul}}||rowspan=2|Wield Soul
+|Deals 4665 [[ON:Magic Damage|Magic Damage]] over 10 seconds to the enemy.
+|-
+!''{{FC|red|Incompatible with Warding Soul and Healing Soul}}''
+|-
+|rowspan=2|{{ESO Grimoire Icon|Soul Burst}}||rowspan=2|Soul Burst
+|Deals 6290 [[ON:Magic Damage|Magic Damage]] over 20 seconds to enemies.
+|-
+!''{{FC|red|Incompatible with Warding Burst and Healing Burst}}''
+|-
+|rowspan=2|{{ESO Grimoire Icon|Torchbearer}}||rowspan=2|Torchbearer
+|Deals 2760 [[ON:Physical Damage|Physical Damage]] over 20 seconds to enemies.
+|-
+!''{{FC|red|Incompatible with Heroic Torch and Healing Torch}}''
+|-
+|rowspan=2|{{ESO Grimoire Icon|Ulfsild's Contingency}}||rowspan=2|Ulfsild's Contingency
+|Deals 6545 [[ON:Magic Damage|Magic Damage]] over 22 seconds to enemies.
+|-
+!''{{FC|red|Incompatible with Warding Contingency and Healing Contingency}}''
+|-
+|{{ESO Grimoire Icon|Trample}}||Trample
+|Deals 4160 [[ON:Physical Damage|Physical Damage]] over 20 seconds to enemies.
+|}
+
+==Notes==
+*In all cases, if a damage type is selected as the Focus Script, the Damage Over Time effect will use that damage type instead of Magic or Physical.
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Time Pain".
+
+{{Online_Scribing}}
+[[Category:Online-Signature Scripts]]
+
+======== Online:Sage's Remedy ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-secondary-Heal Over Time.png|right]]
+
+'''Sage's Remedy''' is a Signature Script used in [[ON:Scribing|Scribing]].  It is earned for free by completing [[ON:The Wing of the Indrik|The Wing of the Indrik]] quest.
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Mender's Bond}}||Mender's Bond
+|Heals the ally and other allies when they leave the link for {{ESO Health Link|12774}} over 5 seconds.
+|-
+|{{ESO Grimoire Icon|Shield Throw}}||Shield Throw
+|Heals you for {{ESO Health Link|2591}} on return, scaling off your Max Health.
+|-
+|{{ESO Grimoire Icon|Smash}}||Smash
+|Heals for {{ESO Health Link|3500}} over 10 seconds.
+|-
+|{{ESO Grimoire Icon|Vault}}||Vault
+|Heals for {{ESO Health Link|3775}} over 10 seconds.
+|-
+|{{ESO Grimoire Icon|Wield Soul}}||Wield Soul
+|Heals for {{ESO Health Link|3815}} over 10 seconds.
+|-
+|{{ESO Grimoire Icon|Soul Burst}}||Soul Burst
+|Heals for {{ESO Health Link|3775}} over 10 seconds.
+|-
+|{{ESO Grimoire Icon|Ulfsild's Contingency}}||Ulfsild's Contingency
+|Heals for {{ESO Health Link|4530}} over 12 seconds.
+|-
+|{{ESO Grimoire Icon|Banner Bearer}}||Banner Bearer
+|Heals for {{ESO Health Link|949}} every 2 seconds.
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Time Healing".
+
+{{Online_Scribing}}
+[[Category:Online-Signature Scripts]]
+
+======== Online:Thief's Swiftness ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-secondary-Mobility.png|right]]
+
+'''Thief's Swiftness''' is a Signature Script used in [[ON:Scribing|Scribing]].  It can be earned by completing [[ON:Fighters Guild|Fighters Guild]] daily quests, DLC daily world boss quests, or by completing town quests in [[ON:Cyrodiil|Cyrodiil]].  Or it may be purchased from [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|The Scholarium]] for {{ESO Price|60,000}} ({{ESO Price|12,000}}) or [[ON:Filer Ool|Filer Ool]] in the [[ON:Infinite Archive|Infinite Archive]] for {{ESO AF|20,000}} ({{ESO AF|4,000}}).  (The prices are lower if another character has already learned the script.)
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Shield Throw}}||Shield Throw
+|Grants you the ability to pass through enemies for 5 seconds on return.
+|-
+|{{ESO Grimoire Icon|Vault}}||Vault
+|Removes a stack of the [[ON:Roll Dodge|Roll Dodge]] cost penalty and reduces [[ON:Fall Damage|fall damage]] taken by 15% for 20 seconds.
+|-
+|{{ESO Grimoire Icon|Banner Bearer}}||Banner Bearer
+|Reduce the cost of Sprint by 22%.
+|-
+|{{ESO Grimoire Icon|Trample}}||Trample
+|Leaves behind an area of speed for 10 seconds which increases the [[ON:Movement Speed|Movement Speed]] of you and your allies within by 15%.
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Mobility".
+
+{{Online_Scribing}}
+[[Category:Online-Signature Scripts]]
+
+======== Online:Warmage's Defense ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-secondary-Damage_Shield.png|right]]
+
+'''Warmage's Defense''' is a Signature Script used in [[ON:Scribing|Scribing]].  It can be earned by completing [[ON:Fighters Guild|Fighters Guild]] daily quests, DLC daily world boss quests, or by completing town quests in [[ON:Cyrodiil|Cyrodiil]].  Or it may be purchased from [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|The Scholarium]] for {{ESO Price|60,000}} ({{ESO Price|12,000}}) or [[ON:Filer Ool|Filer Ool]] in the [[ON:Infinite Archive|Infinite Archive]] for {{ESO AF|20,000}} ({{ESO AF|4,000}}).  (The prices are lower if another character has already learned the script.)
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Elemental Explosion}}||Elemental Explosion
+|Grants you a [[ON:Damage Shield|damage shield]] that absorbs 3204 damage per enemy hit for 6 seconds.
+|-
+|{{ESO Grimoire Icon|Mender's Bond}}||Mender's Vault
+|Grants a [[ON:Damage Shield|damage shield]] when other allies leave the link that absorbs 1749 damage for 6 seconds.
+|-
+|{{ESO Grimoire Icon|Traveling Knife}}||Traveling Knife
+|Grants you a [[ON:Damage Shield|damage shield]] that absorbs 3777 damage for 6 seconds.
+|-
+|{{ESO Grimoire Icon|Banner Bearer}}||Banner Bearer
+|Grants a [[ON:Damage Shield|damage shield]] every 3 seconds for 3 seconds that absorbs up to 1293 damage.
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Barrier".
+
+{{Online_Scribing}}
+[[Category:Online-Signature Scripts]]
+
+======== Online:Warrior's Opportunity ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-secondary-Opportunism.png|right]]
+
+'''Warrior's Opportunity''' is a Signature Script used in [[ON:Scribing|Scribing]].  It can be found at the [[ON:Elden Root|Elden Root]] Mages Guild, just beside the right onramp to the balcony.
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Traveling Knife}}||Traveling Knife
+|Enemies hit take 8% more Martial damage for 5 seconds.
+|-
+|{{ESO Grimoire Icon|Torchbearer}}||Torchbearer
+|Increases damage done to enemies with disabling effects by 10% for 6 seconds with each sweep.
+|-
+|{{ESO Grimoire Icon|Ulfsild's Contingency}}||Ulfsild's Contingency
+|Increase damage done of your next direct attack used within 7 seconds by 2000.
+|-
+|{{ESO Grimoire Icon|Trample}}||Trample
+|Each enemy hit increases the damage to other enemies by 5%, stacking up to 20 times.
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Chance".
+
+{{Online_Scribing}}
+[[Category:Online-Signature Scripts]]
+
+======== Online:Wayfarer's Mastery ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-secondary-Battle_Technique.png|right]]
+
+'''Wayfarer's Mastery''' is a Signature Script used in [[ON:Scribing|Scribing]].  It can be earned by completing [[ON:Fighters Guild|Fighters Guild]] daily quests, DLC daily world boss quests, or by completing town quests in [[ON:Cyrodiil|Cyrodiil]].  Or it may be purchased from [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|The Scholarium]] for {{ESO Price|60,000}} ({{ESO Price|12,000}}) or [[ON:Filer Ool|Filer Ool]] in the [[ON:Infinite Archive|Infinite Archive]] for {{ESO AF|20,000}} ({{ESO AF|4,000}}).  (The prices are lower if another character has already learned the script.)
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Shield Throw}}||Shield Throw
+|Increases your [[ON:Bash|Bash]] damage by 333 for 5 seconds on return.
+|-
+|{{ESO Grimoire Icon|Smash}}||Smash
+|Grants you the bonus of the [[ON:Follow Up|Follow Up]] passive ability.
+|-
+|{{ESO Grimoire Icon|Traveling Knife}}||Traveling Knife
+|Enemies hit are susceptible to your [[ON:Ruffian|Ruffian]] passive ability for 6 seconds.{{intnote|Ruffian}}
+|-
+|{{ESO Grimoire Icon|Vault}}||Vault
+|Grants the bonus of the [[ON:Hawk Eye|Hawk Eye]] passive ability.
+|-
+|{{ESO Grimoire Icon|Banner Bearer}}||Banner Bearer
+|You count as being in a PvP area for [[ON:Battle Resurrection|Battle Resurrection]], reducing the time it takes to resurrect another player.
+|-
+|{{ESO Grimoire Icon|Trample}}||Trample
+|Adds 30 seconds to the duration of your existing [[ON:Continuous Attack|Continuous Attack]] passive ability effect. This can occur once every 1 minute.{{intnote|Trample|‡}}
+|}
+
+==Notes==
+{{note|Ruffian||This makes the targets vulnerable to ''all'' players using [[ON:Dual Wield|Dual Wield]] (provided they also have the Ruffian passive), not just you.}}
+{{note|Trample|‡|This has no benefit outside of [[ON:Cyrodiil|Cyrodiil]], and thus should only be used in PvP.}}
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Battle Technique".
+
+
+{{Online_Scribing}}
+[[Category:Online-Signature Scripts]]
+

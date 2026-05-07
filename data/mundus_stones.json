@@ -1,0 +1,104 @@
+{
+  "mundus_stones": [
+    {
+      "name": "The Apprentice",
+      "effect": "Increases Spell Damage",
+      "stat": "Spell Damage",
+      "base_value": 238,
+      "value_type": "flat"
+    },
+    {
+      "name": "The Atronach",
+      "effect": "Increases Magicka Recovery",
+      "stat": "Magicka Recovery",
+      "base_value": 310,
+      "value_type": "flat"
+    },
+    {
+      "name": "The Lady",
+      "effect": "Increases Physical and Spell Resistance",
+      "stat": "Physical and Spell Resistance",
+      "base_value": 2744,
+      "value_type": "flat"
+    },
+    {
+      "name": "The Lord",
+      "effect": "Increases Maximum Health",
+      "stat": "Max Health",
+      "base_value": 2225,
+      "value_type": "flat"
+    },
+    {
+      "name": "The Lover",
+      "effect": "Increases Physical and Spell Penetration",
+      "stat": "Physical and Spell Penetration",
+      "base_value": 2744,
+      "value_type": "flat"
+    },
+    {
+      "name": "The Mage",
+      "effect": "Increases Maximum Magicka",
+      "stat": "Max Magicka",
+      "base_value": 2023,
+      "value_type": "flat"
+    },
+    {
+      "name": "The Ritual",
+      "effect": "Increases Healing Done",
+      "stat": "Healing Done",
+      "base_value": 8,
+      "value_type": "percent"
+    },
+    {
+      "name": "The Serpent",
+      "effect": "Increases Stamina Recovery",
+      "stat": "Stamina Recovery",
+      "base_value": 310,
+      "value_type": "flat"
+    },
+    {
+      "name": "The Shadow",
+      "effect": "Increases Critical Damage and Critical Healing",
+      "stat": "Critical Damage and Healing",
+      "base_value": 11,
+      "value_type": "percent"
+    },
+    {
+      "name": "The Steed",
+      "effect": "Increases Health Recovery and Movement Speed",
+      "stats": [
+        { "stat": "Health Recovery", "base_value": 238, "value_type": "flat" },
+        { "stat": "Movement Speed", "base_value": 10, "value_type": "percent" }
+      ]
+    },
+    {
+      "name": "The Thief",
+      "effect": "Increases Weapon and Spell Critical",
+      "stat": "Weapon and Spell Critical",
+      "base_value": 1212,
+      "value_type": "flat"
+    },
+    {
+      "name": "The Tower",
+      "effect": "Increases Maximum Stamina",
+      "stat": "Max Stamina",
+      "base_value": 2023,
+      "value_type": "flat"
+    },
+    {
+      "name": "The Warrior",
+      "effect": "Increases Weapon Damage",
+      "stat": "Weapon Damage",
+      "base_value": 238,
+      "value_type": "flat"
+    }
+  ],
+  "divines_bonus_per_piece": {
+    "normal": 5.1,
+    "fine": 6.1,
+    "superior": 7.1,
+    "epic": 8.1,
+    "legendary": 9.1
+  },
+  "notes": "With 7 Legendary Divines armor pieces: 7 x 9.1% = 63.7% increase to base Mundus value. The Twice-Born Star set allows two Mundus blessings simultaneously."
+}

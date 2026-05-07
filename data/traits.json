@@ -1,0 +1,176 @@
+{
+  "level": "CP160",
+  "quality_note": "All values shown are Legendary quality unless noted",
+  "weapon": [
+    {
+      "name": "Powered",
+      "effect": "Increases Healing Done",
+      "values": { "one_hand": 4.5, "two_hand": 9.0 },
+      "value_type": "percent"
+    },
+    {
+      "name": "Charged",
+      "effect": "Increases chance to apply Status Effects",
+      "values": { "one_hand": 117.5, "two_hand": 235.0 },
+      "value_type": "percent"
+    },
+    {
+      "name": "Precise",
+      "effect": "Increases Weapon and Spell Critical",
+      "values": { "one_hand": 3.6, "two_hand": 7.2 },
+      "value_type": "percent"
+    },
+    {
+      "name": "Infused",
+      "effect": "Increases Weapon Enchantment effect by 30% and reduces enchantment cooldown by 50%",
+      "values": { "one_hand": 30.0, "two_hand": 30.0 },
+      "value_type": "percent"
+    },
+    {
+      "name": "Defending",
+      "effect": "Increases Physical and Spell Resistance",
+      "values": { "one_hand": 1638, "two_hand": 3276 },
+      "value_type": "flat"
+    },
+    {
+      "name": "Training",
+      "effect": "Increases experience gained from kills",
+      "values": { "one_hand": 4.5, "two_hand": 9.0 },
+      "value_type": "percent"
+    },
+    {
+      "name": "Sharpened",
+      "effect": "Increases Physical and Spell Penetration",
+      "values": { "one_hand": 1638, "two_hand": 3276 },
+      "value_type": "percent_of_cap",
+      "note": "Flat value against Resistance cap"
+    },
+    {
+      "name": "Decisive",
+      "effect": "When you deal damage, you have a chance to gain 1 additional Ultimate",
+      "values": { "one_hand": 27.5, "two_hand": 55.0 },
+      "value_type": "percent"
+    },
+    {
+      "name": "Nirnhoned",
+      "effect": "Increases Weapon and Spell Damage by 15%",
+      "values": { "one_hand": 15.0, "two_hand": 15.0 },
+      "value_type": "percent"
+    }
+  ],
+  "armor": [
+    {
+      "name": "Sturdy",
+      "effect": "Reduces cost of Block",
+      "value": 4.0,
+      "value_type": "percent"
+    },
+    {
+      "name": "Impenetrable",
+      "effect": "Increases Critical Resistance. Reduces durability damage taken by 50%",
+      "value": 132,
+      "value_type": "flat"
+    },
+    {
+      "name": "Reinforced",
+      "effect": "Increases this item's Armor value",
+      "value": 16.0,
+      "value_type": "percent"
+    },
+    {
+      "name": "Well-Fitted",
+      "effect": "Reduces cost of Sprint and Roll Dodge",
+      "value": 6.0,
+      "value_type": "percent"
+    },
+    {
+      "name": "Training",
+      "effect": "Increases experience gained from kills",
+      "value": 11.0,
+      "value_type": "percent"
+    },
+    {
+      "name": "Infused",
+      "effect": "Increases Armor Enchantment effect",
+      "value": 25.0,
+      "value_type": "percent"
+    },
+    {
+      "name": "Invigorating",
+      "effect": "Increases Health, Magicka, and Stamina Recovery",
+      "value": 16,
+      "value_type": "flat"
+    },
+    {
+      "name": "Divines",
+      "effect": "Increases Mundus Stone effects",
+      "value": 9.1,
+      "value_type": "percent"
+    },
+    {
+      "name": "Nirnhoned",
+      "effect": "Increases Physical and Spell Resistance",
+      "value": 253,
+      "value_type": "flat"
+    }
+  ],
+  "jewelry": [
+    {
+      "name": "Healthy",
+      "effect": "Increases Max Health",
+      "value": 965,
+      "value_type": "flat"
+    },
+    {
+      "name": "Arcane",
+      "effect": "Increases Max Magicka",
+      "value": 877,
+      "value_type": "flat"
+    },
+    {
+      "name": "Robust",
+      "effect": "Increases Max Stamina",
+      "value": 877,
+      "value_type": "flat"
+    },
+    {
+      "name": "Bloodthirsty",
+      "effect": "Increases Weapon and Spell Damage against enemies under 90% Health, scaling up to max value",
+      "value": 350,
+      "value_type": "flat",
+      "note": "Scales linearly from 0 at 90% HP to full value at 0% HP"
+    },
+    {
+      "name": "Harmony",
+      "effect": "Increases the resources restored from using a Synergy",
+      "value": 880,
+      "value_type": "flat",
+      "note": "Restores Health, Magicka, and Stamina"
+    },
+    {
+      "name": "Infused",
+      "effect": "Increases Jewelry Enchantment effect",
+      "value": 60.0,
+      "value_type": "percent"
+    },
+    {
+      "name": "Triune",
+      "effect": "Increases Max Health, Max Magicka, and Max Stamina",
+      "value_health": 482,
+      "value_magicka_stamina": 439,
+      "value_type": "flat"
+    },
+    {
+      "name": "Protective",
+      "effect": "Increases Physical and Spell Resistance",
+      "value": 1190,
+      "value_type": "flat"
+    },
+    {
+      "name": "Swift",
+      "effect": "Increases Movement Speed",
+      "value": 7.0,
+      "value_type": "percent"
+    }
+  ]
+}

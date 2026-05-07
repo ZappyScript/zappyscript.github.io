@@ -1,0 +1,637 @@
+{{Trail|Activities}}{{Mod Header|Crown Store}}{{Incomplete}}
+'''Scribing''' is a system released with the ''[[ON:Gold Road|Gold Road]]'' [[Online:Chapters|Chapter]] that is associated with the [[ON:Mages Guild|Mages Guild]]. The system allows players to collect, build and customize special [[ON:Skills|skills]] to diversify their gameplay.
+
+==How to Begin==
+To gain access to Scribing, find it in the [[Online:Crown Store/Upgrades|Upgrade]] section of the [[ON:Crown Store|Crown Store]] and claim it for free. Ownership of ''[[ON:Gold Road|Gold Road]]'' is no longer a requirement, and anyone who owned ''Gold Road'' beforehand will already have access to Scribing. The Scribing questline can be begun in one of three ways: (1) in the Collections/Collectibles/Upgrade menu, right-click the Scribing icon to begin; (2) speak to [[ON:Adept Irnard Rirnil|Adept Irnard Rirnil]], who stands outside Mages Guild buildings in [[ON:Elden Root|Elden Root]], [[ON:Mournhold|Mournhold]], [[ON:Shornhelm|Shornhelm]], [[ON:Skingrad|Skingrad]], and [[ON:Wayrest|Wayrest]]; or (3) read the pamphlet entitled ''[[ON:On Behalf of the Mages Guild of all Tamriel|On Behalf of the Mages Guild of all Tamriel]]'' posted on the wall west of the [[Online:Skingrad City Wayshrine|Skingrad City Wayshrine]]. The first quest is called [[ON:The Second Era of Scribing|The Second Era of Scribing]] and requires access to the [[ON:Champion|Champion Points]] system. Once one character has completed all of the [[ON:Scribing#Scribing Quests|scribing quests]], subsequent characters need only complete the [[ON:The Second Era of Scribing|first quest]] to have access to most of the benefits obtained from the whole questline (drops of {{Item Link|Luminous Ink|id=204881|summary=1}} and [[ON:Scribing#Scripts|scripts]], as well as the ability [[ON:Scribing#Script Vendors|to purchase scripts]] from [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|the Scholarium]] for gold and from [[ON:Filer Ool|Filer Ool]] in the [[ON:Infinite Archive|Infinite Archive]] for [[ON:Archival Fortunes|Archival Fortunes]]).
+
+==Scribing Quests==
+There are six scribing quests in total. While a player's first character will need to complete all six quests to use the scribing system fully, subsequent characters need only complete the first quest.
+
+{|class=wikitable
+!Quest!![[ON:Gold Road Achievements|Achievement]]!!Notes
+|-
+|'''[[ON:The Second Era of Scribing|The Second Era of Scribing]]'''||[[ON:A Patrol to Last a Lifetime|A Patrol to Last a Lifetime]]
+|
+*Earns the [[ON:Wield Soul|Wield Soul]] [[ON:Scribing#Grimoires|Grimoire]]
+*Awards the ''[[ON:How to Scribe|How to Scribe]]'' book, a [[ON:Furnishings by Behavior/Readable|readable]] [[ON:Collectible Furnishings|collectible furnishing]]
+*{{Item Link|Soul Trap, Orchid Purple|collectid=12528|quality=0|summary=1}} [[ON:Skill Styles|Skill Style]]
+*[[ON:Scholarium Door, Study|Scholarium Door, Study]] [[ON:Furnishings|Furnishing]]<sup>†</sup> ({{ESO Price|15,000}})
+|-
+|'''[[ON:The Wing of the Indrik|The Wing of the Indrik]]'''||[[ON:The Responsibility of Power|The Responsibility of Power]]
+|
+*{{Item Link|Sigil of the Luminary Indrik|collectid=12702|quality=0|summary=1}} upgrade
+*Unlocks the Scholarium's Training Room
+*Unlocks [[ON:Chronicler Firandil|Chronicler Firandil]], who sells [[ON:Scribing#Grimoires|Grimoires]] and [[ON:Scribing#Scripts|Scripts]]
+*All characters can loot {{Item Link|Luminous Ink|id=204881|summary=1}} from enemies.
+*[[ON:Scholarium Door, Indrik|Scholarium Door, Indrik]] [[ON:Furnishings|Furnishing]]<sup>†</sup> ({{ESO Price|20,000}})
+|-
+|'''[[ON:The Wing of the Netch|The Wing of the Netch]]'''||[[ON:Stay Buoyant, Be Joyous|Stay Buoyant, Be Joyous]]
+|
+*{{Item Link|Sigil of the Luminary Netch|collectid=12703|quality=0|summary=1}} upgrade
+*Earn [[ON:Scribing#Affix Scripts|Affix scripts]] as drops from looting the coffers rewarded for
+**[[ON:Repeatable Quests#Imperial City Quests|Imperial City daily district quests]]
+**[[ON:Repeatable Quests#Undaunted Daily Quests|Undaunted daily delve quests]] offered by [[ON:Bolgrul|Bolgrul]]
+**[[ON:Repeatable Quests|Daily quests]] to halt an [[ON:World Events|incursion]] (such as [[ON:Abyssal Geysers|Abyssal Geysers]], [[ON:Harrowstorms|Harrowstorms]], [[ON:Volcanic Vents|Volcanic Vents]], or [[ON:Mirrormoor Incursions|Mirrormoor Incursions]]) in the [[ON:DLC|DLC zones]]
+*Purchase Affix scripts from the two [[ON:Scribing#Script Vendors|Script Vendors]] ([[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|the Scholarium]] and [[ON:Filer Ool|Filer Ool]] in the [[ON:Infinite Archive|Infinite Archive]])
+*All characters can receive {{Item Link|Luminous Ink|id=204881|summary=1}} when [[ON:Nodes|harvesting nodes]] in any zone (excluding those from [[ON:Survey Reports|surveys]]).
+*[[ON:Scholarium Door, Netch|Scholarium Door, Netch]] [[ON:Furnishings|Furnishing]]<sup>†</sup> ({{ESO Price|20,000}})
+|-
+|'''[[ON:The Wing of the Gryphon|The Wing of the Gryphon]]'''||[[ON:Feathered Knight, Furred Thief|Feathered Knight, Furred Thief]]
+|
+*{{Item Link|Sigil of the Luminary Gryphon|collectid=12704|quality=0|summary=1}} upgrade
+*Earn [[ON:Scribing#Focus Scripts|Focus scripts]] as drops from looting the coffers rewarded for
+**[[ON:Rewards for the Worthy|Rewards for the Worthy]] containers from earning [[ON:Alliance Points|Alliance Points]]
+**[[ON:Repeatable Quests#Mages Guild Daily Quests|Mages Guild daily quests]] offered by [[ON:Alvur Baren|Alvur Baren]]
+**[[ON:Repeatable Quests|Daily quests]] to explore a [[ON:Delves|delve]] in the [[ON:DLC|DLC zones]]
+*Purchase Focus scripts from the two [[ON:Scribing#Script Vendors|Script Vendors]] ([[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|the Scholarium]] and from [[ON:Filer Ool|Filer Ool]] in the [[ON:Infinite Archive|Infinite Archive]])
+*[[ON:Scholarium Door, Gryphon|Scholarium Door, Gryphon]] [[ON:Furnishings|Furnishing]]<sup>†</sup> ({{ESO Price|20,000}})
+|-
+|'''[[ON:The Wing of the Dragon|The Wing of the Dragon]]'''||[[ON:This One's a Puzzler|This One's a Puzzler]]
+|
+*{{Item Link|Sigil of the Luminary Dragon|collectid=12705|quality=0|summary=1}} upgrade
+*Earn [[ON:Scribing#Signature Scripts|Signature scripts]] as drops from looting the coffers rewarded for
+**[[ON:Repeatable Quests#Cyrodiil Settlement Quests|Cyrodiil town]] and [[ON:Repeatable Quests#PvP Quests|mission board]] quests
+**[[ON:Repeatable Quests#Fighters Guild Daily Quests|Fighters Guild daily quests]] offered by [[ON:Cardea Gallus|Cardea Gallus]]
+**[[ON:Repeatable Quests|Daily quests]] to kill a [[ON:Group Boss|World Boss]] in the [[ON:DLC|DLC zones]]
+*Purchase Signature scripts from the two [[ON:Scribing#Script Vendors|Script Vendors]] ([[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|the Scholarium]] and from [[ON:Filer Ool|Filer Ool]] in the [[ON:Infinite Archive|Infinite Archive]])
+*Collect the [[ON:Scribing#Free Scripts from Mages Guild Locations|nine free scripts available from certain Mages Guilds]] in the base-game zones.
+*[[ON:Scholarium Door, Dragon|Scholarium Door, Dragon]] [[ON:Furnishings|Furnishing]]<sup>†</sup> ({{ESO Price|20,000}})
+|-
+|'''[[ON:The Wing of the Crow|The Wing of the Crow]]'''||[[ON:Beyond the Locked Door|Beyond the Locked Door]]
+|
+*Earns the [[ON:Soul Burst|Soul Burst]] [[ON:Scribing#Grimoires|Grimoire]]. Subsequent characters can then purchase it from [[ON:Chronicler Firandil|Chronicler Firandil]], or earn their own for free by also doing all the quests.
+*{{Item Link|Barrier, Turquoise Blue|collectid=12520|quality=0|summary=1}} [[ON:Skill Styles|Skill Style]]
+*{{Item Link|True-Sight Viewing|collectid=12531|quality=0|summary=1}} [[ON:Emotes|Emote]]
+*One [[ON:Skills#Earning Skill Points|skill point]]
+*[[ON:Scholarium Ward|Scholarium Ward]] [[ON:Furnishings|Furnishing]]<sup>†</sup> ({{ESO Price|65,000}})
+|}
+<sup>†</sup>From [[ON:Caal|Caal]], a [[ON:Scamp|scamp]] [[Online:Achievement Furnishers|achievement furnisher]] who can be found in [[ON:The Scholarium|the Scholarium]]
+
+==Skills==
+Scribed skills appear in your regular skill-trees and can be slotted on your skill bars in the same way as other [[ON:Skills|active skills]]. Casting a scribed skill costs either {{ESO Magicka Link}} or {{ESO Stamina Link}}, depending on the particular combination of [[ON:Scribing#Grimoires|grimoire]] and [[ON:Scribing#Scripts|scripts]] used to create it. At present, there are no scribed [[ON:Ultimate#Ultimate Abilities|ultimate abilities]] available.
+
+Unlike regular skills, scribed skills do not require the investment of [[ON:Skills#Earning Skill Points|skill points]], nor do they need to be leveled through the gaining of experience in their use. A scribed skill cannot be morphed, though the scribing system does allow it to be changed as often as you wish (each change of script costs one {{Item Link|Luminous Ink|id=204881|summary=1}}).
+
+Only one scribed skill for each [[ON:Scribing#Grimoires|grimoire]] learned by a character is available for use in [[ON:Combat|combat]] at any given time; other skills that have been previously scribed by that character using the same grimoire are stored in an [[ON:Scribing#Archive|archive]] within the interface accessed at the Scribing Altar in [[ON:The Scholarium|the Scholarium]]. As with any other active skill, though, it is possible to slot the same scribed skill on both the front and back bar.
+
+Any [[ON:Skills|passive skills]] belonging to the same skill-line as the grimoire used in a scribed skill are activated when it is slotted. The scribed weapon-skills require you to have the appropriate weapon(s) equipped.
+
+The particular name of a scribed skill is determined by which [[ON:Scribing#Focus Scripts|Focus script]] is chosen to be scribed onto its grimoire (though the icon for all skills derived from the same grimoire is identical). The visual appearance also changes depending on Focus script, and in some cases, the other two scripts may also alter the appearance. Prior to Update 44, [[ON:Restoration Staff|Restoration Staff]] scribed skills (which use the [[ON:Mender's Bond|Mender's Bond grimoire]]) were always called Mender's Bond.
+
+==Luminous Ink==
+[[File:ON-item-Luminous Ink.png|right]]
+{{Item Link|Luminous Ink|id=204881|summary=1}} is the crafting material used when scribing skills. If you have an [[ON:ESO Plus|ESO Plus]] subscription, Luminous Ink is stored in the miscellaneous section of your [[ON:Craft Bags|Crafting Bag]] (which means that it doesn't take up space in your inventory and can be accessed by all characters). Crafting a new skill requires three luminous ink (one for each of the three [[ON:Scribing#Scripts|scripts]] that will be scribed onto a [[ON:Scribing#Grimoires|grimoire]]). Modifying an existing scribed skill requires one ink per script changed.
+
+Each of the quests in the Scribing questline rewards you with some ink. Beyond that, ink can be obtained from crafting [[ON:nodes|nodes]] (after completing [[ON:The Wing of the Netch|The Wing of the Netch]]) and from normal enemy drops (after completing [[ON:The Wing of the Gryphon|The Wing of the Gryphon]]). Note that you only need to do these quests on one character for Luminous Ink to drop for all other characters. It is unclear whether it is worth doing those quests on subsequent characters for the guaranteed ink they provide or whether more ink would be obtained by harvesting nodes in the time the quests take to complete. The nodes harvested from [[ON:Survey Reports|surveys]] do not drop Luminous Ink. As of Chapter launch, ink is not dropping from all Bosses (it has dropped from those in [[ON:Public Dungeons|public dungeons]]), though that will be addressed in a patch update shortly. The drop rate appears to be at about 0.5% chance per node/enemy.{{huh|unconfirmed}}
+
+It is also possible to receive drops of Luminous Ink by looting containers (such as backpacks, urns, and Dwemer pots). As of [[ON:Update 43|Update 43]], Luminous Ink rarely drops from [[ON:Treasure Chests|treasure chests]] and [[ON:Heavy Sack|heavy sacks]], for those with the Dragon Luminary's Blessing and Gryphon Luminary's Blessing, respectively.
+
+==Archive==
+Once you have created a skill, it will appear in the Archive, which you can see at the Scribing altar in the Scholarium. This allows you to easily switch back to previous versions, though doing so will still consume 1-3 Luminous Ink depending on how many scripts differ between your current version of the skill and its archived version.
+
+The Archive is not shared between different characters on your account, most likely since it is dependent upon scripts, which are also not shared.
+
+If you're thinking about filling your archive with every possible combination, there are between 280 and 504 different allowed combinations for each Grimoire, for a total of 4,461 potential skills. (There would be more, but some Script combinations are disallowed.)
+
+==Grimoires==
+Grimoires are books which can be used to add new skills to several skill lines. There are currently 12 of them in total. Each need only be purchased from [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|the Scholarium]] once per character. Once purchased, you need to learn it (by selecting "use" in your inventory) to add it to your available Grimoires in the Scribing interface (accessed via the Scribing Altar in the Scholarium). Most Grimoires require an achievement in order to unlock them. The Grimoires are as follows:
+
+{| class="wikitable"
+!colspan=2|Grimoire!!Price!!Skill Line!!Requirement
+|-
+|{{ESO Grimoire Icon|Elemental Explosion}}||'''[[ON:Elemental Explosion|Elemental Explosion]]'''
+|First: {{ESO Price|50,000}}<br>Later:{{ESO Price|10,000}}||[[ON:Destruction Staff|Destruction Staff]]||[[ON:Destruction Staff Master|Destruction Staff Master]]
+|-
+|{{ESO Grimoire Icon|Mender's Bond}}||'''[[ON:Mender's Bond|Mender's Bond]]'''
+|First: {{ESO Price|50,000}}<br>Later:{{ESO Price|10,000}}||[[ON:Restoration Staff|Restoration Staff]]||[[ON:Restoration Staff Master|Restoration Staff Master]]
+|-
+|{{ESO Grimoire Icon|Shield Throw}}||'''[[ON:Shield Throw|Shield Throw]]'''
+|First: {{ESO Price|50,000}}<br>Later:{{ESO Price|10,000}}||[[ON:One Hand and Shield|One Hand and Shield]]||[[ON:One Hand and Shield Master|One Hand and Shield Master]]
+|-
+|{{ESO Grimoire Icon|Smash}}||'''[[ON:Smash|Smash]]'''
+|First: {{ESO Price|50,000}}<br>Later:{{ESO Price|10,000}}||[[ON:Two Handed|Two Handed]]||[[ON:Two-Handed Master|Two-Handed Master]]
+|-
+|{{ESO Grimoire Icon|Traveling Knife}}||'''[[ON:Traveling Knife|Traveling Knife]]'''
+|First: {{ESO Price|50,000}}<br>Later:{{ESO Price|10,000}}||[[ON:Dual Wield|Dual Wield]]||[[ON:Dual Wield Master|Dual Wield Master]]
+|-
+|{{ESO Grimoire Icon|Vault}}||'''[[ON:Vault|Vault]]'''
+|First: {{ESO Price|50,000}}<br>Later:{{ESO Price|10,000}}||[[ON:Bow|Bow]]||[[ON:Bow Master|Bow Master]]
+|-
+|{{ESO Grimoire Icon|Wield Soul}}||'''[[ON:Wield Soul|Wield Soul]]'''
+|free||[[ON:Soul Magic|Soul Magic]]||Earned by completing [[ON:The Second Era of Scribing|The Second Era of Scribing]], the first quest in the Scribing quest line.
+|-
+|{{ESO Grimoire Icon|Soul Burst}}||'''[[ON:Soul Burst|Soul Burst]]'''
+|First: free<br>Later:{{ESO Price|10,000}}{{intnote|Soul Burst}}||[[ON:Soul Magic|Soul Magic]]||Earned by completing [[ON:The Wing of the Crow|The Wing of the Crow]], the final quest in the Scribing quest line.
+|-
+|{{ESO Grimoire Icon|Torchbearer}}||'''[[ON:Torchbearer|Torchbearer]]'''
+|First: {{ESO Price|50,000}}<br>Later:{{ESO Price|10,000}}||[[ON:Fighters Guild|Fighters Guild]]||[[ON:Fighters Guild Skill Master|Fighters Guild Skill Master]]
+|-
+|{{ESO Grimoire Icon|Ulfsild's Contingency}}||'''[[ON:Ulfsild's Contingency|Ulfsild's Contingency]]'''
+|First: {{ESO Price|50,000}}<br>Later:{{ESO Price|10,000}}||[[ON:Mages Guild|Mages Guild]]||[[ON:Mages Guild Skill Master|Mages Guild Skill Master]]
+|-
+|{{ESO Grimoire Icon|Banner Bearer}}||'''[[ON:Banner Bearer|Banner Bearer]]'''
+|First: {{ESO Price|50,000}}<br>Later:{{ESO Price|10,000}}||[[ON:Support|Support]]||[[ON:Alliance War Skill Apprentice|Alliance War Skill Apprentice]]
+|-
+|{{ESO Grimoire Icon|Trample}}||'''[[ON:Trample|Trample]]'''
+|First: {{ESO Price|50,000}}<br>Later:{{ESO Price|10,000}}||[[ON:Assault|Assault]]||[[ON:Alliance War Skill Master|Alliance War Skill Master]]
+|}
+{{Note|Soul Burst|†|You can get this for free on every character, but only by doing all of the quests. Otherwise, you can purchase it once one character has earned their free copy.}}
+
+==Scripts==
+[[File:Tip - Scripts (West Weald).png|thumb|''"Scripts hold secrets. Not every script will behave the same when scribed to a valid grimoire. Mix and match to find what's right for your build!"'']]
+To scribe a skill, a character needs to have learned three scripts: a Focus Script, a Signature Script, and an Affix Script. You cannot craft a skill without knowing one of each of compatible types. Scripts are learned by a character when used from within the player's inventory. The scribing system allows more than 4,000 possible combinations of grimoires with focus, signature, and affix scripts.
+
+Scripts are scribed onto grimoires at the Scribing Altar in [[ON:The Scholarium|the Scholarium]]. Once the player has selected a grimoire from those that the character has learnt, the focus scripts, signature scripts, and affix scripts that are compatible with that grimoire are listed. There is a checkbox at the top of the menu entitled "Usable"—when this is ticked, only scripts known by the character will appear; when unticked, all compatible scripts are shown (allowing the player to see the specific effects of combinations of scripts that the character has not yet learnt).
+
+===Sources of Scripts===
+It is possible for '''all players''' to receive '''unbound, tradable scripts''' when looting enemies, ''regardless of access'' to the ''[[ON:Gold Road|Gold Road]]'' [[ON:Chapters|Chapter]] or completion of any of the scribing quests—though the chance of doing so is very low.
+
+Some '''bound, untradable scripts''' are obtained as [[ON:Scribing#Scribing Quest Rewards|rewards for the scribing quests]], some are made [[ON:Scribing#Free Scripts from Mages Guild Locations|available for free at certain Mages Guilds]] in the base-game zones (once the {{Item Link|Sigil of the Luminary Dragon|collectid=12705|quality=0|summary=1}} has been obtained), and the rest are obtained as [[ON:Scribing#Nine Daily Quest Rewards|rewards from particular daily quests]] and [[ON:Scribing#Other Reward Coffers|game activities]] or through [[ON:Scribing#Script Vendors|purchase]] from [[ON:Script Vendors Rotating Stock/2024|two specialized script vendors]]. Thanks to the '''[[ON:Script Vendors Rotating Stock/2024|rotating stock of scripts]]''' that the vendors offer, it is possible to purchase all of the scripts that come from reward coffers without completing the activities that earn them, with the exception of the [[ON:Class Mastery|Class Mastery]] [[ON:Scribing#Signature Scripts|Signature Script]] (which requires the player to collect and use fifty {{Item Link|Class Script Scraps|id=208068|quality=4|summary=1}} before it may be purchased from [[ON:Chronicler Firandil|Chronicler Firandil]]).
+
+Though not tradable with other players, these scripts can be banked (or placed in [[ON:Services Furnishings/Storage|housing storage]]) and learnt by other characters on the same account.
+
+====Curation Process====
+The scripts that drop from reward coffers are '''curated''' until all scripts ''of the type rewarded (either focus, signature, or affix) by its particular source'' have been learnt (curation also takes into account any scripts that are ''unlearnt'' but which are currently in the character's inventory) — after which, a script drops at '''random'''. 
+
+For those coffers that are delivered to the player in their mailbox, the way in which curation works depends on the source of the script: for the Affix scripts that come from '''Premium Undaunted Exploration Supplies''' (received as a reward for the first random daily dungeon completed by each character), curation relates to the character that '''earned''' the coffer, not that which opens it (this is because the script comes as an attachment to the mail in which those Supplies are delivered); for the Focus scripts that come from the '''[[ON:Rewards for the Worthy|Rewards for the Worthy]]''', curation relates to the character that '''opens''' the container, not necessarily that which earned it (since it delivered ''within'' the container, rather than as an independent attachment). As with the curation for all other reward containers, the curation process takes into account both the scripts that the current character has learnt ''and'' the scripts that the character currently has in their inventory ''unlearnt''.
+
+====Scribing Quest Rewards====
+Two quests within the scribing questline give scripts as rewards:
+
+*'''[[ON:The Second Era of Scribing|The Second Era of Scribing]]''' gives the [[ON:Magic Damage (script)|Magic Damage]] Focus script, the [[ON:Lingering Torment|Lingering Torment]] Signature script, and the [[ON:Breach (script)|Breach]] Affix script. For a character to be able to scribe, they must have completed this introductory quest, so as a result, they will know these scripts by default.
+*'''[[ON:The Wing of the Indrik|The Wing of the Indrik]]''' gives the [[ON:Healing (script)|Healing]] Focus script, the [[ON:Sage's Remedy|Sage's Remedy]] Signature script, and the [[ON:Off Balance (script)|Off Balance]] and [[ON:Resolve (script)|Resolve]] Affix scripts. These scripts may also be purchased for {{ESO Price|10}} each by subsequent characters once the required Sigils have been obtained by the first character to complete the Scribing quests (the {{Item Link|Sigil of the Luminary Gryphon|collectid=12704|quality=0|summary=1}} is required for the purchase of the [[ON:Healing (script)|Healing]] Focus script; the {{Item Link|Sigil of the Luminary Dragon|collectid=12705|quality=0|summary=1}} is required for the purchase of the [[ON:Sage's Remedy|Sage's Remedy]] Signature script; and the {{Item Link|Sigil of the Luminary Netch|collectid=12703|quality=0|summary=1}} is required for the purchase of the [[ON:Off Balance (script)|Off Balance]] and [[ON:Resolve (script)|Resolve]] Affix scripts).
+
+====Free Scripts from Mages Guild Locations====
+Once the {{Item Link|Sigil of the Luminary Dragon|collectid=12705|quality=0|summary=1}} has been obtained by the player, a handbill entitled [[ON:The Largesse of the Archmagister|''The Largesse of the Archmagister'']] appears on a table opposite [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|the Scholarium]]. It explains that [[ON:Vanus Galerion|Archmagister Vanus Galerion]] has made '''nine scripts available for free''' at Mages Guilds across Tamriel (though annotations by Firandil complain that ''he'' did all the work involved in creating them).
+
+Only a character that has not yet learnt these scripts is able to see them. If a character takes a script and banks it without using it, the script immediately respawns. These scripts can be banked for use by other characters (so it is possible for one character to collect the same script for all other characters, provided they do not learn the script until all copies required have been collected and banked). Any character can use these scripts (even if they have not yet completed the introductory Scribing quest, [[ON:The Second Era of Scribing|The Second Era of Scribing]]).
+
+There are '''three Focus''' scripts, '''three Signature''' scripts, and '''three Affix''' scripts available for free at the following locations:
+
+{| class="wikitable sortable"
+!colspan=2|Mages Guild Location !! class="unsortable" | !! Name !! Type
+|-
+|'''[[ON:Auridon|Auridon]]'''||[[ON:Vulkhel Guard|Vulkhel Guard]]||{{ESO Script Icon|Physical Damage}}||'''[[ON:Physical Damage (script)|Physical Damage]]'''||{{Hide|1}} [[ON:Scribing#Focus Scripts|'''Focus''' script]]
+|-
+|'''[[ON:Bangkorai|Bangkorai]]'''||[[ON:Evermore|Evermore]]||{{ESO Script Icon|Vulnerability}}||'''[[ON:Vulnerability (script)|Vulnerability]]'''||{{Hide|3}} [[ON:Scribing#Affix Scripts|'''Affix''' script]]
+|-
+|'''[[ON:Deshaan|Deshaan]]'''||[[ON:Mournhold|Mournhold]]||{{ESO Script Icon|Hunter's Snare}}||'''[[ON:Hunter's Snare|Hunter's Snare]]'''||{{Hide|2}} [[ON:Scribing#Signature Scripts|'''Signature''' script]]
+|-
+|'''[[ON:Glenumbra|Glenumbra]]'''||[[ON:Daggerfall|Daggerfall]]||{{ESO Script Icon|Stun}}||'''[[ON:Stun (script)|Stun]]'''||{{Hide|1}} [[ON:Scribing#Focus Scripts|'''Focus''' script]]
+|-
+|'''[[ON:Grahtwood|Grahtwood]]'''||[[ON:Elden Root|Elden Root]]||{{ESO Script Icon|Warrior's Opportunity}}||'''[[ON:Warrior's Opportunity|Warrior's Opportunity]]'''||{{Hide|2}} [[ON:Scribing#Signature Scripts|'''Signature''' script]]
+|-
+|'''[[ON:Reaper's March|Reaper's March]]'''||[[ON:Rawl'kha|Rawl'kha]]||{{ESO Script Icon|Vitality}}||'''[[ON:Vitality (script)|Vitality]]'''||{{Hide|3}} [[ON:Scribing#Affix Scripts|'''Affix''' script]]
+|-
+|'''[[ON:The Rift|The Rift]]'''||[[ON:Riften|Riften]]||{{ESO Script Icon|Maim}}||'''[[ON:Maim (script)|Maim]]'''||{{Hide|3}} [[ON:Scribing#Affix Scripts|'''Affix''' script]]
+|-
+|'''[[ON:Stonefalls|Stonefalls]]'''||[[ON:Davon's Watch|Davon's Watch]]||{{ESO Script Icon|Damage Shield}}||'''[[ON:Damage Shield (script)|Damage Shield]]'''||{{Hide|1}} [[ON:Scribing#Focus Scripts|'''Focus''' script]]
+|-
+|'''[[ON:Stormhaven|Stormhaven]]'''||[[ON:Wayrest|Wayrest]]||{{ESO Script Icon|Druid's Resurgence}}||'''[[ON:Druid's Resurgence|Druid's Resurgence]]'''||{{Hide|2}} [[ON:Scribing#Signature Scripts|'''Signature''' script]]
+|}
+
+====Nine Daily Quest Rewards====
+Once one character has completed all of the scribing quests, three handbills appear opposite [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|the Scholarium]]—''[[ON:Sigil of the Gryphon Analysis|Sigil of the Gryphon Analysis]]'', ''[[ON:Sigil of the Dragon Analysis|Sigil of the Dragon Analysis]]'', and ''[[ON:Sigil of the Netch Analysis|Sigil of the Netch Analysis]]''—that detail nine sources for scripts. Three sources provide [[ON:Scribing#Focus Scripts|Focus scripts]], three give [[ON:Scribing#Signature Scripts|Signature scripts]], and three drop [[ON:Scribing#Affix Scripts|Affix scripts]]. For any subsequent character to see these handbills, they must have completed the first scribing quest, [[ON:The Second Era of Scribing|The Second Era of Scribing]].
+
+Once the prerequisite Sigils have been obtained on a player's account (the {{Item Link|Sigil of the Luminary Gryphon|collectid=12704|quality=0|summary=1}}, the {{Item Link|Sigil of the Luminary Dragon|collectid=12705|quality=0|summary=1}}, and the {{Item Link|Sigil of the Luminary Netch|collectid=12703|quality=0|summary=1}}), the '''first''' reward coffer looted each day from '''each''' of the sources enabled by those Sigils, per account, contains a '''guaranteed drop of a script curated for that character'''; subsequent coffers have a '''25% chance''' to drop curated bound scripts.
+
+{|class="wikitable"
+!Source!!Focus Scripts!!Signature Scripts!!Affix Scripts
+|-
+|PVP rewards||[[ON:Rewards for the Worthy|Rewards for the Worthy]] coffers||Cyrodiil [[ON:Repeatable Quests#Cyrodiil Settlement Quests|town]] and [[ON:Repeatable Quests#PvP Quests|mission board]] quests||[[ON:Repeatable Quests#Imperial City Quests|Imperial City daily district quests]]
+|-
+|Guild dailies||[[ON:Repeatable Quests#Mages Guild Daily Quests|Mages Guild]]||[[ON:Repeatable Quests#Fighters Guild Daily Quests|Fighters Guild]]||[[ON:Repeatable Quests#Undaunted Daily Quests|Undaunted]]
+|-
+|[[ON:DLC|DLC zone]] [[ON:Repeatable Quests|daily quests]]||[[ON:Delves|Delve daily quest]]||[[ON:Group Bosses|World boss daily quest]]||[[ON:World Events|Incursion daily quest]]
+|}
+
+The guaranteed drops of scripts come from looting the coffers rewarded by these nine daily quests, rather than from handing-in the quests themselves. This means that it is possible to earn more than nine coffers in one day and to store them—'''unopened'''—in a character's inventory (or, in the case of the Rewards for the Worthy, in the player's mailbox); guaranteed drops may be obtained from all of these coffers by only opening one from each of the nine sources on that day and then opening one from each source on subsequent days (the coffers rewarded by the three [[ON:DLC|DLC-zone]] [[ON:Repeatable Quests|daily quests]] usually have identical names, so it can be difficult to tell which is from which source).
+
+====Other Reward Coffers====
+{{Incomplete|need to add the script type from each activity, guaranteed/chance drops, character/account from all the activities listed}}
+The reward coffers from a range of other game activities also drop scripts—including [[ON:Group Dungeons|dungeons]], [[ON:Trials|trials]], [[ON:Arenas|arenas]], the [[ON:Infinite Archive|Infinite Archive]], and [[ON:PvP|PvP]]. When one of these activities offers a '''guaranteed drop''' (''see below''), this is '''in addition''' to those that the [[ON:Scribing#Nine Daily Quests|nine daily quests]] guarantee. 
+
+As with the reward coffers from those nine dailies, the drops from these coffers are '''curated''' until all scripts ''of the type rewarded'' (either focus, signature, or affix) have been learnt (or are present, ''unlearnt'', in the character's inventory) — after which, a script drops at '''random'''. Since the scripts are delivered to the player as an attachment to the mail with the rewards (rather than within a container), curation of these scripts relates to the character that earned the reward, not that which takes it from the mail into their inventory.
+
+*The coffer (Premium Undaunted Exploration Supplies) rewarded ''to each character'' for the ''first'' random daily [[ON:Group Dungeons|dungeon]]—if it is completed on '''normal''' difficulty—contains a guaranteed drop of a bound, curated '''Affix script''' and '''one''' {{Item Link|Class Script Scrap|id=208068|quality=4|summary=1}}.
+
+*The coffer (Premium Undaunted Exploration Supplies) rewarded ''to each character'' for the ''first'' random daily [[ON:Group Dungeons|dungeon]]—if it is completed on '''[[ON:Group Dungeons#Veteran Difficulty|veteran]] or [[ON:Group Dungeons#Veteran Hard Mode|veteran hard-mode]]''' difficulty—contains a guaranteed drop of a bound, curated '''Affix script''' and '''two''' {{Item Link|Class Script Scraps|id=208068|quality=4|summary=1}}.
+
+====Script Vendors====
+Once the prerequisite Sigils have been obtained on a player's account, bound scripts may be purchased from [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|the Scholarium]] for gold, from [[ON:Filer Ool|Filer Ool]] in the [[ON:Infinite Archive|Infinite Archive]] for [[ON:Archival Fortunes|Archival Fortunes]] and from the [[ON:Tel Var Merchants|Tel Var Merchants]] in the [[ON:Imperial Sewers|Imperial Sewers]]. The {{Item Link|Sigil of the Luminary Gryphon|collectid=12704|quality=0|summary=1}} is required for the purchase of Focus scripts; the {{Item Link|Sigil of the Luminary Dragon|collectid=12705|quality=0|summary=1}} is required for the purchase of Signature scripts; and the {{Item Link|Sigil of the Luminary Netch|collectid=12703|quality=0|summary=1}} is required for the purchase of Affix scripts.
+
+All of these merchants carry a '''[[ON:Script Vendors Rotating Stock/2024|rotating stock of scripts]]''' that changes '''every Tuesday'''. Each vendor offers a different selection of scripts from the other each week. Only a character that has not yet learnt a particular script is able to purchase it from either of these vendors. The cost of a script is greater for its first copy. The chart below details the prices. Note that this does not apply to those received as [[ON:Scribing#Scribing Quest Rewards|rewards for the scribing quests]] nor to those [[ON:Scribing#Free Scripts from Mages Guild Locations|available for free in or near Mages Guilds]].
+
+{|class="wikitable"
+!rowspan=2|Script Type!!colspan=2|Gold Price!!colspan=2|Archival Fortunes Price!!colspan=2|Tel Var Stones Price
+|-
+!First!!Later!!First!!Later!!First!!Later
+|-{{AL|R}}
+|Focus Scripts||{{ESO Price|40,000}}||{{ESO Price|8,000}}||{{ESO AF|15,000}}||{{ESO AF|3,000}}||{{ESO Tel Var|75,000}}||{{ESO Tel Var|15,000}}
+|-{{AL|R}}
+|Signature Scripts||{{ESO Price|60,000}}||{{ESO Price|12,000}}||{{ESO AF|20,000}}||{{ESO AF|4,000}}||{{ESO Tel Var|100,000}}||{{ESO Tel Var|20,000}}
+|-{{AL|R}}
+|Affix Scripts||{{ESO Price|20,000}}||{{ESO Price|4,000}}||{{ESO AF|10,000}}||{{ESO AF|2,000}}||{{ESO Tel Var|50,000}}||{{ESO Tel Var|10,000}}
+|}
+
+One Signature script—[[ON:Class Mastery|Class Mastery]]—may be purchased from [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|the Scholarium]] once the [[ON:A Signature with Class|A Signature with Class]] [[ON:Gold Road Achievements|achievement]] has been earned (which requires the player to obtain and use 50 {{Item Link|Class Script Scraps|id=208068|quality=4|summary=1}}).
+
+===Focus Scripts===
+The choice of a Focus script determines the name of the [[ON:Skills|skill]] scribed, its primary function, and whether it costs {{ESO Magicka Link}} or {{ESO Stamina Link}} to cast. Certain Focus scripts disallow their combination with particular Signature and/or Affix scripts, generally a matter of the skill being offensive or defensive. Once the {{Item Link|Sigil of the Luminary Gryphon|collectid=12704|quality=0|summary=1}} has been obtained, Focus scripts drop from [[ON:Rewards for the Worthy|Rewards for the Worthy]] containers and the coffers rewarded for the [[ON:Repeatable Quests#Mages Guild Daily Quests|Mages Guild daily quests]] offered by [[ON:Alvur Baren|Alvur Baren]] and the [[ON:Repeatable Quests|daily quests]] to explore a [[ON:Delves|delve]] (or other single-player focused content) in the [[ON:DLC|DLC zones]].
+
+All Focus scripts looted from the reward coffers from these three sources are bound. They are curated for the character that opens the coffer; after all Focus scripts have been learnt by a character, a random bound Focus script will be received. Looting the first coffer from each source—per account, each day (regardless of when the coffer was rewarded)—gives a guaranteed drop of a Focus script. Any coffers from these three sources looted subsequently by any character on the same day have a 25% chance to drop a Focus script.
+
+The DLC-zone daily delve quests are those given by:
+
+{|
+|
+* [[ON:Deetum-Jas|Deetum-Jas]] in [[ON:Leyawiin|Leyawiin]], '''[[ON:Blackwood|Blackwood]]'''
+* [[ON:Novice Holli|Novice Holli]], [[ON:Razgurug|Razgurug]] and [[ON:Bursar of Tributes|Bursar of Tributes]] in [[ON:Brass Fortress|Brass Fortress]], '''[[ON:Clockwork City|Clockwork City]]'''
+* [[ON:Luna Beriel|Luna Beriel]] in [[ON:Fargrave|Fargrave]], '''[[ON:The Deadlands|The Deadlands]]'''
+* [[ON:Juline Courcelles|Juline Courcelles]] in [[ON:Vastyr|Vastyr]], '''[[ON:Galen|Galen]]'''
+* Bounty Board in [[ON:Anvil|Anvil]], '''[[ON:Gold Coast|Gold Coast]]'''
+* [[ON:Thieves Guild#Reacquisitions Quests|Reacquisitions Board]] in the [[ON:Thieves Den|Thieves Den]] in [[ON:Abah's Landing|Abah's Landing]], '''[[ON:Hew's Bane|Hew's Bane]]'''
+|
+* [[ON:Wayllod|Wayllod]] in [[ON:Gonfalon Bay|Gonfalon Bay]], '''[[ON:High Isle|High Isle]]'''
+* [[ON:Varo Hosidias|Varo Hosidias]] in [[ON:Lilmoth|Lilmoth]], '''[[ON:Murkmire|Murkmire]]'''
+* [[ON:Nisuzi|Nisuzi]] in [[ON:Rimmen|Rimmen]], '''[[ON:Northern Elsweyr|Northern Elsweyr]]'''
+* [[ON:Bralthahawn|Bralthahawn]] in [[ON:Markarth|Markarth]], '''[[ON:The Reach|The Reach]]'''
+* [[ON:Guybert Flaubert|Guybert Flaubert]] in [[ON:Senchal|Senchal]], '''[[ON:Southern Elsweyr|Southern Elsweyr]]'''
+* [[ON:Justiciar Tanorian|Justiciar Tanorian]] in [[ON:Alinor|Alinor]], '''[[ON:Summerset|Summerset]]'''
+|
+* [[ON:Ordinator Tilena|Ordinator Tilena]] in [[ON:Necrom|Necrom]], '''[[ON:Telvanni Peninsula|Telvanni Peninsula]]'''
+* [[ON:Traylan Omoril|Traylan Omoril]] in [[ON:Vivec City|Vivec City]], '''[[ON:Vvardenfell|Vvardenfell]]'''
+* [[ON:Commandant Salerius|Commandant Salerius]] in [[ON:Skingrad|Skingrad]], '''[[ON:West Weald|West Weald]]'''
+* [[ON:Tinzen|Tinzen]] in [[ON:Solitude|Solitude]], '''[[ON:Western Skyrim|Western Skyrim]]'''
+* [[ON:Guruzug|Guruzug]] in [[ON:Morkul Stronghold|Morkul Stronghold]], '''[[ON:Wrothgar|Wrothgar]]'''
+<br>
+|}
+{|class="wikitable"
+!colspan=2|Script||Price||Grimoires||Requirements
+|-
+|{{ESO Script Icon|Bleed Damage}}||'''[[ON:Bleed Damage (script)|Bleed Damage]]'''||First: {{ESO Price|40,000}}<br>Later: {{ESO Price|8,000}}
+|{{ESO Grimoire Icons|Smash|Traveling Knife|Vault|Wield Soul|Soul Burst|Torchbearer|Ulfsild's Contingency}}
+|{{Item Link|Sigil of the Luminary Gryphon|collectid=12704|quality=0|summary=1}}
+|-
+|{{ESO Script Icon|Damage Shield}}||'''[[ON:Damage Shield (script)|Damage Shield]]'''||free
+|{{ESO Grimoire Icons|Mender's Bond|Smash|Wield Soul|Soul Burst|Ulfsild's Contingency}}
+|Found at the [[ON:Davon's Watch|Davon's Watch]] Mages Guild
+|-
+|{{ESO Script Icon|Disease Damage}}||'''[[ON:Disease Damage (script)|Disease Damage]]'''||First: {{ESO Price|40,000}}<br>Later: {{ESO Price|8,000}}
+|{{ESO Grimoire Icons|Vault|Wield Soul|Soul Burst|Trample}}
+|{{Item Link|Sigil of the Luminary Gryphon|collectid=12704|quality=0|summary=1}}
+|-
+|{{ESO Script Icon|Dispel}}||'''[[ON:Dispel|Dispel]]'''||First: {{ESO Price|40,000}}<br>Later: {{ESO Price|8,000}}
+|{{ESO Grimoire Icons|Elemental Explosion|Trample}}
+|{{Item Link|Sigil of the Luminary Gryphon|collectid=12704|quality=0|summary=1}}
+|-
+|{{ESO Script Icon|Flame Damage}}||'''[[ON:Flame Damage (script)|Flame Damage]]'''||First: {{ESO Price|40,000}}<br>Later: {{ESO Price|8,000}}
+|{{ESO Grimoire Icons|Elemental Explosion|Vault|Wield Soul|Soul Burst|Torchbearer|Ulfsild's Contingency|Banner Bearer}}
+|{{Item Link|Sigil of the Luminary Gryphon|collectid=12704|quality=0|summary=1}}
+|-
+|{{ESO Script Icon|Frost Damage}}||'''[[ON:Frost Damage (script)|Frost Damage]]'''||First: {{ESO Price|40,000}}<br>Later: {{ESO Price|8,000}}
+|{{ESO Grimoire Icons|Elemental Explosion|Shield Throw|Traveling Knife|Wield Soul|Soul Burst|Torchbearer|Ulfsild's Contingency|Trample}}
+|{{Item Link|Sigil of the Luminary Gryphon|collectid=12704|quality=0|summary=1}}
+|-
+|{{ESO Script Icon|Generate Ultimate}}||'''[[ON:Generate Ultimate|Generate Ultimate]]'''||First: {{ESO Price|40,000}}<br>Later: {{ESO Price|8,000}}
+|{{ESO Grimoire Icons|Mender's Bond|Torchbearer}}
+|{{Item Link|Sigil of the Luminary Gryphon|collectid=12704|quality=0|summary=1}}
+|-
+|{{ESO Script Icon|Healing}}||'''[[ON:Healing (script)|Healing]]'''||First: free<br>Later: {{ESO Price|10}}
+|{{ESO Grimoire Icons|Mender's Bond|Smash|Vault|Wield Soul|Soul Burst|Torchbearer|Ulfsild's Contingency}}
+|Reward for [[ON:The Wing of the Indrik|The Wing of the Indrik]] quest.
+|-
+|{{ESO Script Icon|Immobilize}}||'''[[ON:Immobilize (script)|Immobilize]]'''||First: {{ESO Price|40,000}}<br>Later: {{ESO Price|8,000}}
+|{{ESO Grimoire Icons|Mender's Bond|Shield Throw|Vault|Soul Burst|Ulfsild's Contingency|Banner Bearer}}
+|{{Item Link|Sigil of the Luminary Gryphon|collectid=12704|quality=0|summary=1}}
+|-
+|{{ESO Script Icon|Knockback}}||'''[[ON:Knockback (script)|Knockback]]'''||First: {{ESO Price|40,000}}<br>Later: {{ESO Price|8,000}}
+|{{ESO Grimoire Icons|Elemental Explosion|Shield Throw|Smash|Torchbearer|Ulfsild's Contingency|Trample}}
+|{{Item Link|Sigil of the Luminary Gryphon|collectid=12704|quality=0|summary=1}}
+|-
+|{{ESO Script Icon|Magic Damage}}||'''[[ON:Magic Damage (script)|Magic Damage]]'''||free
+|{{ESO Grimoire Icons|Elemental Explosion|Mender's Bond|Shield Throw|Smash|Traveling Knife|Wield Soul|Soul Burst|Ulfsild's Contingency|Banner Bearer|Trample}}
+|Earned for free during [[ON:The Second Era of Scribing|The Second Era of Scribing]] quest.
+|-
+|{{ESO Script Icon|Mitigation}}||'''[[ON:Mitigation|Mitigation]]'''||First: {{ESO Price|40,000}}<br>Later: {{ESO Price|8,000}}
+|{{ESO Grimoire Icons|Mender's Bond|Banner Bearer}}
+|{{Item Link|Sigil of the Luminary Gryphon|collectid=12704|quality=0|summary=1}}
+|-
+|{{ESO Script Icon|Multi-Target}}||'''[[ON:Multi-Target|Multi-Target]]'''||First: {{ESO Price|40,000}}<br>Later: {{ESO Price|8,000}}
+|{{ESO Grimoire Icons|Shield Throw|Traveling Knife|Banner Bearer}}
+|{{Item Link|Sigil of the Luminary Gryphon|collectid=12704|quality=0|summary=1}}
+|-
+|{{ESO Script Icon|Physical Damage}}||'''[[ON:Physical Damage (script)|Physical Damage]]'''||free
+|{{ESO Grimoire Icons|Elemental Explosion|Shield Throw|Smash|Traveling Knife|Wield Soul|Soul Burst|Torchbearer|Banner Bearer|Trample}}
+|Found at the [[ON:Vulkhel Guard|Vulkhel Guard]] Mages Guild
+|-
+|{{ESO Script Icon|Poison Damage}}||'''[[ON:Poison Damage (script)|Poison Damage]]'''||First: {{ESO Price|40,000}}<br>Later: {{ESO Price|8,000}}
+|{{ESO Grimoire Icons|Smash|Traveling Knife|Vault}}
+|{{Item Link|Sigil of the Luminary Gryphon|collectid=12704|quality=0|summary=1}}
+|-
+|{{ESO Script Icon|Pull}}||'''[[ON:Pull (script)|Pull]]'''||First: {{ESO Price|40,000}}<br>Later: {{ESO Price|8,000}}
+|{{ESO Grimoire Icons|Shield Throw|Traveling Knife|Wield Soul|Soul Burst}}
+|{{Item Link|Sigil of the Luminary Gryphon|collectid=12704|quality=0|summary=1}}
+|-
+|{{ESO Script Icon|Restore Resources}}||'''[[ON:Restore Resources|Restore Resources]]'''||First: {{ESO Price|40,000}}<br>Later: {{ESO Price|8,000}}
+|{{ESO Grimoire Icons|Mender's Bond|Banner Bearer}}
+|{{Item Link|Sigil of the Luminary Gryphon|collectid=12704|quality=0|summary=1}}
+|-
+|{{ESO Script Icon|Shock Damage}}||'''[[ON:Shock Damage (script)|Shock Damage]]'''||First: {{ESO Price|40,000}}<br>Later: {{ESO Price|8,000}}
+|{{ESO Grimoire Icons|Elemental Explosion|Wield Soul|Soul Burst|Ulfsild's Contingency|Banner Bearer}}
+|{{Item Link|Sigil of the Luminary Gryphon|collectid=12704|quality=0|summary=1}}
+|-
+|{{ESO Script Icon|Stun}}||'''[[ON:Stun (script)|Stun]]'''||free
+|{{ESO Grimoire Icons|Elemental Explosion|Smash|Traveling Knife|Wield Soul|Torchbearer|Trample}}
+|Found at the [[ON:Daggerfall|Daggerfall]] Mages Guild
+|-
+|{{ESO Script Icon|Taunt}}||'''[[ON:Taunt (script)|Taunt]]'''||First: {{ESO Price|40,000}}<br>Later: {{ESO Price|8,000}}
+|{{ESO Grimoire Icons|Shield Throw|Smash|Vault}}
+|{{Item Link|Sigil of the Luminary Gryphon|collectid=12704|quality=0|summary=1}}
+|-
+|{{ESO Script Icon|Trauma}}||'''[[ON:Trauma|Trauma]]'''||First: {{ESO Price|40,000}}<br>Later: {{ESO Price|8,000}}
+|{{ESO Grimoire Icons|Elemental Explosion|Trample}}
+|{{Item Link|Sigil of the Luminary Gryphon|collectid=12704|quality=0|summary=1}}
+|}
+
+===Signature Scripts===
+The choice of a Signature script adds unique effects to the scribed skill. These effects may enhance the effect of the Focus script, or add a secondary effect, or trigger an interaction with an existing mechanic. Once the {{Item Link|Sigil of the Luminary Dragon|collectid=12705|quality=0|summary=1}} has been obtained, Signature scripts drop from the coffers rewarded for the daily [[ON:Repeatable Quests#Cyrodiil Settlement Quests|Cyrodiil town]] and [[ON:Repeatable Quests#PvP Quests|mission board]] quests, the [[ON:Repeatable Quests#Fighters Guild Daily Quests|Fighters Guild daily quests]] offered by [[ON:Cardea Gallus|Cardea Gallus]], and the [[ON:Repeatable Quests|daily quests]] to kill a [[ON:Group Boss|World Boss]] in the [[ON:DLC|DLC zones]].
+
+All Signature scripts looted from the reward coffers from these three sources are bound. They are curated for the character that opens the coffer; after all Signature scripts have been learnt by a character, a random bound Signature script will be received. Looting the first coffer from each source—per account, each day (regardless of when the coffer was rewarded)—gives a guaranteed drop of a Signature script. Any coffers from these three sources looted subsequently by any character on the same day have a 25% chance to drop a Signature script.
+
+The DLC-zone World Boss daily quests are those given by:
+<!--Not all of these are confirmed. If you get a script from one of these unconfirmed people, please remove the tag-->
+{|
+|
+*[[ON:Britta Silanus|Britta Silanus]] in [[ON:Leyawiin|Leyawiin]], '''[[ON:Blackwood|Blackwood]]'''{{huh|unconfirmed}}
+*[[ON:Clockwork Facilitator|Clockwork Facilitator]] in [[ON:Brass Fortress|Brass Fortress]], '''[[ON:Clockwork City|Clockwork City]]'''
+*[[ON:Vaveli Indavel|Vaveli Indavel]] in [[ON:Fargrave|Fargrave]], '''[[ON:The Deadlands|The Deadlands]]'''
+*[[ON:Druid Gastoc|Druid Gastoc]] in [[ON:Vastyr|Vastyr]], '''[[ON:Galen|Galen]]'''
+*Bounty Board in [[ON:Kvatch|Kvatch]], '''[[ON:Gold Coast|Gold Coast]]'''
+*[[ON:Thieves Guild#Reacquisitions Quests|Reacquisitions Board]] in the [[ON:Thieves Den|Thieves Den]] in [[ON:Abah's Landing|Abah's Landing]], '''[[ON:Hew's Bane|Hew's Bane]]'''
+|
+*[[ON:Parisse Plouff|Parisse Plouff]] in [[ON:Gonfalon Bay|Gonfalon Bay]], '''[[ON:High Isle|High Isle]]'''
+*[[ON:Bolu|Bolu]] in [[ON:Lilmoth|Lilmoth]], '''[[ON:Murkmire|Murkmire]]'''
+*[[ON:Ri'hirr|Ri'hirr]] in [[ON:Rimmen|Rimmen]], '''[[ON:Northern Elsweyr|Northern Elsweyr]]'''
+*[[ON:Gwenyfe|Gwenyfe]] in [[ON:Markarth|Markarth]], '''[[ON:The Reach|The Reach]]'''
+*[[ON:Bruccius Baenius|Bruccius Baenius]] in [[ON:Senchal|Senchal]], '''[[ON:Southern Elsweyr|Southern Elsweyr]]'''
+*[[ON:Justiciar Farowel|Justiciar Farowel]] in [[ON:Alinor|Alinor]], '''[[ON:Summerset|Summerset]]'''{{huh|unconfirmed}}
+|
+*[[ON:Ordinator Nelyn|Ordinator Nelyn]] in [[ON:Necrom|Necrom]], '''[[ON:Telvanni Peninsula|Telvanni Peninsula]]'''
+*[[ON:Beleru Omoril|Beleru Omoril]] in [[ON:Vivec City|Vivec City]], '''[[ON:Vvardenfell|Vvardenfell]]'''
+*[[ON:Lieutenant Agrance|Lieutenant Agrance]] in [[ON:Skingrad|Skingrad]], '''[[ON:West Weald|West Weald]]'''
+*[[ON:Hidaver|Hidaver]] in [[ON:Solitude|Solitude]], '''[[ON:Western Skyrim|Western Skyrim]]'''
+*[[ON:Arzorag|Arzorag]] in [[ON:Skalar's Hostel|Skalar's Hostel]], '''[[ON:Wrothgar|Wrothgar]]'''
+<br>
+|}
+
+{|class="wikitable"
+!colspan=2|Script||Price||Grimoires||Requirements
+|-
+|{{ESO Script Icon|Anchorite's Cruelty}}||'''[[ON:Anchorite's Cruelty|Anchorite's Cruelty]]'''</br>''consume [[ON:Soul Gems|soul gem]] to deal [[ON:Oblivion Damage|oblivion damage]]''||First: {{ESO Price|60,000}}<br>Later: {{ESO Price|12,000}}
+|{{ESO Grimoire Icons|Wield Soul|Soul Burst}}
+|{{Item Link|Sigil of the Luminary Dragon|collectid=12705|quality=0|summary=1}}
+|-
+|{{ESO Script Icon|Anchorite's Potency}}||'''[[ON:Anchorite's Potency|Anchorite's Potency]]'''</br>''consume [[ON:Soul Gems|soul gem]] to grant [[ON:Ultimate|ultimate]]''||First: {{ESO Price|60,000}}<br>Later: {{ESO Price|12,000}}
+|{{ESO Grimoire Icons|Wield Soul|Soul Burst}}
+|{{Item Link|Sigil of the Luminary Dragon|collectid=12705|quality=0|summary=1}}
+|-
+|{{ESO Script Icon|Assassin's Misery}}||'''[[ON:Assassin's Misery|Assassin's Misery]]'''</br>''improved use of [[ON:Combat#Status Effects|status effects]]''||First: {{ESO Price|60,000}}<br>Later: {{ESO Price|12,000}}
+|{{ESO Grimoire Icons|Elemental Explosion|Traveling Knife|Trample}}
+|{{Item Link|Sigil of the Luminary Dragon|collectid=12705|quality=0|summary=1}}
+|-
+|{{ESO Script Icon|Cavalier's Charge}}||'''[[ON:Cavalier's Charge|Cavalier's Charge]]'''</br>''increase to damage as ability persists''||First: {{ESO Price|60,000}}<br>Later: {{ESO Price|12,000}}
+|{{ESO Grimoire Icons|Banner Bearer|Trample}}
+|{{Item Link|Sigil of the Luminary Dragon|collectid=12705|quality=0|summary=1}}
+|-
+|{{ESO Script Icon|Class Mastery}}||'''[[ON:Class Mastery|Class Mastery]]'''<br>''[[ON:Classes|class]] signature enhancement''||First: [[ON:A Signature with Class|achievement reward]]<br>Later: {{ESO Price|5,000}}
+|{{ESO Grimoire Icons|Elemental Explosion|Mender's Bond|Shield Throw|Smash|Traveling Knife|Vault|Wield Soul|Soul Burst|Torchbearer|Ulfsild's Contingency|Banner Bearer|Trample}}
+|[[ON:A Signature with Class|A Signature with Class]]
+|-
+|{{ESO Script Icon|Crusader's Defiance}}||'''[[ON:Crusader's Defiance|Crusader's Defiance]]'''</br>''removal of debilitating effects''||First: {{ESO Price|60,000}}<br>Later: {{ESO Price|12,000}}
+|{{ESO Grimoire Icons|Mender's Bond|Smash|Vault|Soul Burst|Torchbearer|Banner Bearer}}
+|{{Item Link|Sigil of the Luminary Dragon|collectid=12705|quality=0|summary=1}}
+|-
+|{{ESO Script Icon|Druid's Resurgence}}||'''[[ON:Druid's Resurgence|Druid's Resurgence]]'''</br>''resource restoration''||free
+|{{ESO Grimoire Icons|Elemental Explosion|Mender's Bond|Shield Throw|Smash|Vault|Wield Soul|Torchbearer|Banner Bearer}}
+|Found at the [[ON:Wayrest|Wayrest]] Mages Guild
+|-
+|{{ESO Script Icon|Fencer's Parry}}||'''[[ON:Fencer's Parry|Fencer's Parry]]'''</br>''deflection of next direct damage attack''||First: {{ESO Price|60,000}}<br>Later: {{ESO Price|12,000}}
+|{{ESO Grimoire Icons|Shield Throw|Smash|Traveling Knife}}
+|{{Item Link|Sigil of the Luminary Dragon|collectid=12705|quality=0|summary=1}}
+|-
+|{{ESO Script Icon|Gladiator's Tenacity}}||'''[[ON:Gladiator's Tenacity|Gladiator's Tenacity]]'''</br>''damage reduction''||First: {{ESO Price|60,000}}<br>Later: {{ESO Price|12,000}}
+|{{ESO Grimoire Icons|Torchbearer|Ulfsild's Contingency}}
+|{{Item Link|Sigil of the Luminary Dragon|collectid=12705|quality=0|summary=1}}
+|-
+|{{ESO Script Icon|Growing Impact}}||'''[[ON:Growing Impact|Growing Impact]]'''</br>''enhanced [[ON:Buffs|buff and debuff]] application''||First: {{ESO Price|60,000}}<br>Later: {{ESO Price|12,000}}
+|{{ESO Grimoire Icons|Ulfsild's Contingency}}
+|{{Item Link|Sigil of the Luminary Dragon|collectid=12705|quality=0|summary=1}}
+|-
+|{{ESO Script Icon|Hunter's Snare}}||'''[[ON:Hunter's Snare|Hunter's Snare]]'''</br>''slowing''||free
+|{{ESO Grimoire Icons|Elemental Explosion|Mender's Bond|Traveling Knife|Vault|Soul Burst|Torchbearer|Ulfsild's Contingency|Trample}}
+|Found outside at the [[ON:Mournhold|Mournhold]] Mages Guild
+|-
+|{{ESO Script Icon|Immobilizing Strike}}||'''[[ON:Immobilizing Strike|Immobilizing Strike]]'''</br>''immobilization''||First: {{ESO Price|60,000}}<br>Later: {{ESO Price|12,000}}
+|{{ESO Grimoire Icons|Elemental Explosion|Smash|Trample}}
+|{{Item Link|Sigil of the Luminary Dragon|collectid=12705|quality=0|summary=1}}
+|-
+|{{ESO Script Icon|Knight's Valor}}||'''[[ON:Knight's Valor|Knight's Valor]]'''</br>''improved use of [[ON:Combat#Interrupting|bash]] or [[ON:Combat#Blocking|blocking]]''||First: {{ESO Price|60,000}}<br>Later: {{ESO Price|12,000}}
+|{{ESO Grimoire Icons|Mender's Bond|Shield Throw}}
+|{{Item Link|Sigil of the Luminary Dragon|collectid=12705|quality=0|summary=1}}
+|-
+|{{ESO Script Icon|Leeching Thirst}}||'''[[ON:Leeching Thirst|Leeching Thirst]]'''</br>''heal for percentage of damage done''||First: {{ESO Price|60,000}}<br>Later: {{ESO Price|12,000}}
+|{{ESO Grimoire Icons|Smash|Traveling Knife}}
+|{{Item Link|Sigil of the Luminary Dragon|collectid=12705|quality=0|summary=1}}
+|-
+|{{ESO Script Icon|Lingering Torment}}||'''[[ON:Lingering Torment|Lingering Torment]]'''</br>''damage over time''||free
+|{{ESO Grimoire Icons|Elemental Explosion|Shield Throw|Smash|Traveling Knife|Vault|Wield Soul|Soul Burst|Torchbearer|Ulfsild's Contingency|Trample}}
+|Earned for free during [[ON:The Second Era of Scribing|The Second Era of Scribing]] quest.
+|-
+|{{ESO Script Icon|Sage's Remedy}}||'''[[ON:Sage's Remedy|Sage's Remedy]]'''</br>''healing over time''||First: free<br>Later: {{ESO Price|10}}
+|{{ESO Grimoire Icons|Mender's Bond|Shield Throw|Smash|Vault|Wield Soul|Soul Burst|Ulfsild's Contingency|Banner Bearer}}
+|Reward for [[ON:The Wing of the Indrik|The Wing of the Indrik]] quest.
+|-
+|{{ESO Script Icon|Thief's Swiftness}}||'''[[ON:Thief's Swiftness|Thief's Swiftness]]'''</br>''improvement to your mobility''||First: {{ESO Price|60,000}}<br>Later: {{ESO Price|12,000}}
+|{{ESO Grimoire Icons|Shield Throw|Vault|Banner Bearer|Trample}}
+|{{Item Link|Sigil of the Luminary Dragon|collectid=12705|quality=0|summary=1}}
+|-
+|{{ESO Script Icon|Warmage's Defense}}||'''[[ON:Warmage's Defense|Warmage's Defense]]'''</br>''[[ON:Damage Shield|damage shield]]''||First: {{ESO Price|60,000}}<br>Later: {{ESO Price|12,000}}
+|{{ESO Grimoire Icons|Elemental Explosion|Mender's Bond|Traveling Knife|Banner Bearer}}
+|{{Item Link|Sigil of the Luminary Dragon|collectid=12705|quality=0|summary=1}}
+|-
+|{{ESO Script Icon|Warrior's Opportunity}}||'''[[ON:Warrior's Opportunity|Warrior's Opportunity]]'''</br>''improve your next direct damage attack''||free
+|{{ESO Grimoire Icons|Traveling Knife|Torchbearer|Ulfsild's Contingency|Trample}}
+|Found at the [[ON:Elden Root|Elden Root]] Mages Guild (beside the right ramp to the balcony)
+|-
+|{{ESO Script Icon|Wayfarer's Mastery}}||'''[[ON:Wayfarer's Mastery|Wayfarer's Mastery]]'''</br>''improved functionality of skill line passives''||First: {{ESO Price|60,000}}<br>Later: {{ESO Price|12,000}}
+|{{ESO Grimoire Icons|Shield Throw|Smash|Traveling Knife|Vault|Banner Bearer|Trample}}
+|{{Item Link|Sigil of the Luminary Dragon|collectid=12705|quality=0|summary=1}}
+|}
+
+===Affix Scripts===
+The choice of an Affix script adds either a [[ON:Buffs|buff or debuff]] to the effect of a scribed skill. Once the {{Item Link|Sigil of the Luminary Netch|collectid=12703|quality=0|summary=1}} has been obtained, Affix scripts drop from the coffers awarded for [[ON:Repeatable Quests#Imperial City Quests|Imperial City daily district quests]], the [[ON:Repeatable Quests#Undaunted Daily Quests|Undaunted daily delve quests]] offered by [[ON:Bolgrul|Bolgrul]], and the [[ON:Repeatable Quests|daily quests]] to complete an [[ON:World Events|incursion]] (such as [[ON:Abyssal Geysers|Abyssal Geysers]], [[ON:Harrowstorms|Harrowstorms]], [[ON:Volcanic Vents|Volcanic Vents]], or [[ON:Mirrormoor Incursions|Mirrormoor Incursions]]) in the [[ON:DLC|DLC zones]].
+
+All Affix scripts looted from the reward coffers from these three sources are bound. They are curated for the character that opens the coffer; after all Affix scripts have been learnt by a character, a random bound Affix script will be received. Looting the first coffer from each source—per account, each day (regardless of when the coffer was awarded)—gives a guaranteed drop of a Affix script. Any coffers from these three sources looted subsequently by any character on the same day have a 25% chance to drop a Affix script.
+
+The coffer awarded ''to each character'' for the first random daily [[ON:Group Dungeons|dungeon]]—Premium Undaunted Exploration Supplies—contains a guaranteed drop of an bound, curated Affix script (as well as {{Item Link|Class Script Scrap|id=208068|quality=4|summary=1}} that contribute to the [[ON:A Signature with Class|A Signature with Class]] [[ON:Gold Road Achievements|achievement]]).
+
+The DLC-zone Incursion daily quests are those given by:
+<!--Not all of these are confirmed. If you get a script from one of these unconfirmed people, please remove the tag-->
+{|
+|
+*[[ON:Druid Aishabeh|Druid Aishabeh]] in [[ON:Vastyr|Vastyr]], '''[[ON:Galen|Galen]]''' to complete a [[ON:Volcanic Vents|Volcanic Vent]]
+*[[ON:Druid Peeska|Druid Peeska]] in [[ON:Gonfalon Bay|Gonfalon Bay]], '''[[ON:High Isle|High Isle]]''' to complete a [[ON:Volcanic Vents|Volcanic Vent]]
+*[[ON:Battlereeve Tanerline|Battlereeve Tanerline]] in [[ON:Rimmen|Rimmen]], '''[[ON:Northern Elsweyr|Northern Elsweyr]]''' to kill a [[ON:Dragon|Dragon]] at a [[ON:Dragonscours|Dragonscour]]
+*[[ON:Nelldena|Nelldena]] in [[ON:Markarth|Markarth]], '''[[ON:The Reach|The Reach]]''' to complete a [[ON:Harrowstorms|Harrowstorm]]
+*[[ON:Battlereeve Tanerline|Battlereeve Tanerline]] in [[ON:Alinor|Alinor]], '''[[ON:Summerset|Summerset]]''' to complete an [[ON:Abyssal Geysers|Abyssal Geyser]]
+|
+*[[ON:Chizbari the Chipper|Chizbari the Chipper]] in [[ON:Dragonguard Sanctum|Dragonguard Sanctum]], '''[[ON:Southern Elsweyr|Southern Elsweyr]]''' to kill a [[ON:Dragon|Dragon]] at a [[ON:Dragonscours|Dragonscour]]
+*[[ON:Ordinator Tandasea|Ordinator Tandasea]] in [[ON:Necrom|Necrom]], '''[[ON:Telvanni Peninsula|Telvanni Peninsula]]''' to complete [[ON:Bastion Nymic|Bastion Nymic]]{{huh|unconfirmed}}
+*[[ON:Legionary Jaida|Legionary Jaida]] in [[ON:Skingrad|Skingrad]], '''[[ON:West Weald|West Weald]]''' to complete a [[ON:Mirrormoor Incursions|Mirrormoor Incursion]]
+*[[ON:Swordthane Jylta|Swordthane Jylta]] in [[ON:Solitude|Solitude]], '''[[ON:Western Skyrim|Western Skyrim]]''' to complete a [[ON:Harrowstorms|Harrowstorm]]
+<br>
+|}
+{|class="wikitable"
+!colspan=2|Script||Price||Grimoires||Requirements
+|-
+|{{ESO Script Icon|Berserk}}||'''[[ON:Berserk|Berserk]]'''||First: {{ESO Price|20,000}}<br>Later: {{ESO Price|4,000}}
+|{{ESO Grimoire Icons|Smash|Traveling Knife|Banner Bearer}}
+|{{Item Link|Sigil of the Luminary Netch|collectid=12703|quality=0|summary=1}}
+|-
+|{{ESO Script Icon|Breach}}||'''[[ON:Breach (script)|Breach]]'''||free
+|{{ESO Grimoire Icons|Mender's Bond|Smash|Wield Soul|Soul Burst|Torchbearer|Ulfsild's Contingency}}
+|Earned for free during [[ON:The Second Era of Scribing|The Second Era of Scribing]] quest.
+|-
+|{{ESO Script Icon|Brittle}}||'''[[ON:Brittle|Brittle]]'''||First: {{ESO Price|20,000}}<br>Later: {{ESO Price|4,000}}
+|{{ESO Grimoire Icons|Elemental Explosion|Mender's Bond}}
+|{{Item Link|Sigil of the Luminary Netch|collectid=12703|quality=0|summary=1}}
+|-
+|{{ESO Script Icon|Brutality and Sorcery}}||'''[[ON:Brutality and Sorcery|Brutality and Sorcery]]'''||First: {{ESO Price|20,000}}<br>Later: {{ESO Price|4,000}}
+|{{ESO Grimoire Icons|Elemental Explosion|Wield Soul|Banner Bearer}}
+|{{Item Link|Sigil of the Luminary Netch|collectid=12703|quality=0|summary=1}}
+|-
+|{{ESO Script Icon|Courage}}||'''[[ON:Courage|Courage]]'''||First: {{ESO Price|20,000}}<br>Later: {{ESO Price|4,000}}
+|{{ESO Grimoire Icons|Mender's Bond|Soul Burst|Banner Bearer}}
+|{{Item Link|Sigil of the Luminary Netch|collectid=12703|quality=0|summary=1}}
+|-
+|{{ESO Script Icon|Cowardice}}||'''[[ON:Cowardice (script)|Cowardice]]'''||First: {{ESO Price|20,000}}<br>Later: {{ESO Price|4,000}}
+|{{ESO Grimoire Icons|Elemental Explosion|Shield Throw|Wield Soul|Torchbearer|Trample}}
+|{{Item Link|Sigil of the Luminary Netch|collectid=12703|quality=0|summary=1}}
+|-
+|{{ESO Script Icon|Defile}}||'''[[ON:Defile (script)|Defile]]'''||First: {{ESO Price|20,000}}<br>Later: {{ESO Price|4,000}}
+|{{ESO Grimoire Icons|Elemental Explosion|Wield Soul|Trample}}
+|{{Item Link|Sigil of the Luminary Netch|collectid=12703|quality=0|summary=1}}
+|-
+|{{ESO Script Icon|Empower}}||'''[[ON:Empower (script)|Empower]]'''||First: {{ESO Price|20,000}}<br>Later: {{ESO Price|4,000}}
+|{{ESO Grimoire Icons|Mender's Bond|Wield Soul}}
+|{{Item Link|Sigil of the Luminary Netch|collectid=12703|quality=0|summary=1}}
+|-
+|{{ESO Script Icon|Enervation}}||'''[[ON:Enervation (script)|Enervation]]'''||First: {{ESO Price|20,000}}<br>Later: {{ESO Price|4,000}}
+|{{ESO Grimoire Icons|Elemental Explosion|Shield Throw|Ulfsild's Contingency}}
+|{{Item Link|Sigil of the Luminary Netch|collectid=12703|quality=0|summary=1}}
+|-
+|{{ESO Script Icon|Evasion}}||'''[[ON:Evasion (script)|Evasion]]'''||First: {{ESO Price|20,000}}<br>Later: {{ESO Price|4,000}}
+|{{ESO Grimoire Icons|Shield Throw|Vault|Torchbearer}}
+|{{Item Link|Sigil of the Luminary Netch|collectid=12703|quality=0|summary=1}}
+|-
+|{{ESO Script Icon|Expedition}}||'''[[ON:Expedition|Expedition]]'''||First: {{ESO Price|20,000}}<br>Later: {{ESO Price|4,000}}
+|{{ESO Grimoire Icons|Smash|Traveling Knife|Vault|Soul Burst|Trample}}
+|{{Item Link|Sigil of the Luminary Netch|collectid=12703|quality=0|summary=1}}
+|-
+|{{ESO Script Icon|Force}}||'''[[ON:Force|Force]]'''||First: {{ESO Price|20,000}}<br>Later: {{ESO Price|4,000}}
+|{{ESO Grimoire Icons|Smash|Vault|Ulfsild's Contingency}}
+|{{Item Link|Sigil of the Luminary Netch|collectid=12703|quality=0|summary=1}}
+|-
+|{{ESO Script Icon|Heroism}}||'''[[ON:Heroism (script)|Heroism]]'''||First: {{ESO Price|20,000}}<br>Later: {{ESO Price|4,000}}
+|{{ESO Grimoire Icons|Mender's Bond|Torchbearer|Banner Bearer|Trample}}
+|{{Item Link|Sigil of the Luminary Netch|collectid=12703|quality=0|summary=1}}
+|-
+|{{ESO Script Icon|Intellect and Endurance}}||'''[[ON:Intellect and Endurance|Intellect and Endurance]]'''||First: {{ESO Price|20,000}}<br>Later: {{ESO Price|4,000}}
+|{{ESO Grimoire Icons|Mender's Bond|Wield Soul|Soul Burst|Ulfsild's Contingency|Banner Bearer}}
+|{{Item Link|Sigil of the Luminary Netch|collectid=12703|quality=0|summary=1}}
+|-
+|{{ESO Script Icon|Interrupt}}||'''[[ON:Interrupt (script)|Interrupt]]'''||First: {{ESO Price|20,000}}<br>Later: {{ESO Price|4,000}}
+|{{ESO Grimoire Icons|Shield Throw|Smash|Soul Burst}}
+|{{Item Link|Sigil of the Luminary Netch|collectid=12703|quality=0|summary=1}}
+|-
+|{{ESO Script Icon|Lifesteal}}||'''[[ON:Lifesteal|Lifesteal]]'''||First: {{ESO Price|20,000}}<br>Later: {{ESO Price|4,000}}
+|{{ESO Grimoire Icons|Elemental Explosion|Traveling Knife|Vault}}
+|{{Item Link|Sigil of the Luminary Netch|collectid=12703|quality=0|summary=1}}
+|-
+|{{ESO Script Icon|Magickasteal}}||'''[[ON:Magickasteal|Magickasteal]]'''||First: {{ESO Price|20,000}}<br>Later: {{ESO Price|4,000}}
+|{{ESO Grimoire Icons|Elemental Explosion|Soul Burst|Ulfsild's Contingency}}
+|{{Item Link|Sigil of the Luminary Netch|collectid=12703|quality=0|summary=1}}
+|-
+|{{ESO Script Icon|Maim}}||'''[[ON:Maim (script)|Maim]]'''||free
+|{{ESO Grimoire Icons|Mender's Bond|Shield Throw|Smash|Traveling Knife|Vault|Soul Burst}}
+|Found at the [[ON:Riften|Riften]] Mages Guild
+|-
+|{{ESO Script Icon|Mangle}}||'''[[ON:Mangle|Mangle]]'''||First: {{ESO Price|20,000}}<br>Later: {{ESO Price|4,000}}
+|{{ESO Grimoire Icons|Smash|Torchbearer|Trample}}
+|{{Item Link|Sigil of the Luminary Netch|collectid=12703|quality=0|summary=1}}
+|-
+|{{ESO Script Icon|Off Balance}}||'''[[ON:Off Balance (script)|Off Balance]]'''||First: free<br>Later: {{ESO Price|10}}
+|{{ESO Grimoire Icons|Elemental Explosion|Shield Throw|Traveling Knife|Vault|Trample}}
+|Reward for [[ON:The Wing of the Indrik|The Wing of the Indrik]] quest.
+|-
+|{{ESO Script Icon|Protection}}||'''[[ON:Protection (script)|Protection]]'''||First: {{ESO Price|20,000}}<br>Later: {{ESO Price|4,000}}
+|{{ESO Grimoire Icons|Mender's Bond|Ulfsild's Contingency|Banner Bearer}}
+|{{Item Link|Sigil of the Luminary Netch|collectid=12703|quality=0|summary=1}}
+|-
+|{{ESO Script Icon|Resolve}}||'''[[ON:Resolve (script)|Resolve]]'''||First: free<br>Later: {{ESO Price|10}}
+|{{ESO Grimoire Icons|Shield Throw|Wield Soul|Soul Burst|Torchbearer|Ulfsild's Contingency|Banner Bearer}}
+|Reward for [[ON:The Wing of the Indrik|The Wing of the Indrik]] quest.
+|-
+|{{ESO Script Icon|Savagery and Prophecy}}||'''[[ON:Savagery and Prophecy|Savagery and Prophecy]]'''||First: {{ESO Price|20,000}}<br>Later: {{ESO Price|4,000}}
+|{{ESO Grimoire Icons|Traveling Knife|Vault|Banner Bearer|Trample}}
+|{{Item Link|Sigil of the Luminary Netch|collectid=12703|quality=0|summary=1}}
+|-
+|{{ESO Script Icon|Uncertainty}}||'''[[ON:Uncertainty (script)|Uncertainty]]'''||First: {{ESO Price|20,000}}<br>Later: {{ESO Price|4,000}}
+|{{ESO Grimoire Icons|Torchbearer|Traveling Knife}}
+|{{Item Link|Sigil of the Luminary Netch|collectid=12703|quality=0|summary=1}}
+|-
+|{{ESO Script Icon|Vitality}}||'''[[ON:Vitality (script)|Vitality]]'''||free
+|{{ESO Grimoire Icons|Mender's Bond|Shield Throw|Smash|Wield Soul|Torchbearer}}
+|Found outside the [[ON:Rawl'kha|Rawl'kha]] Mages Guild
+|-
+|{{ESO Script Icon|Vulnerability}}||'''[[ON:Vulnerability (script)|Vulnerability]]'''||free
+|{{ESO Grimoire Icons|Traveling Knife|Vault|Ulfsild's Contingency|Trample}}
+|Found at the [[ON:Evermore|Evermore]] Mages Guild
+|}
+
+==System Mail==
+If you have scribed abilities that are affected by gameplay changes, the ability will be reset and the Luminous Ink will be returned to you via mail from [[ON:Adept Irnard Rirnil|Adept Irnard Rirnil]]:
+
+{| class="wikitable" width="40%"
+! Luminous Ink
+|-
+|''Greetings,''
+
+''We believe one or more of your scribed skills may have been impacted by advancements in metamagical theory. Attached please find a refund from the Mages Guild for your trouble. Three Luminous Ink per impacted skill.''
+
+''Visit a scribing altar at your earliest convenience to scribe these skills anew.''
+
+''Respectfully,''
+
+''Adept Irnard Rirnil''
+|}
+
+==Notes==
+* On launch, ownership of the ''[[ON:Gold Road|Gold Road]]'' Chapter was required to have access to Scribing; however, on July 10th 2025, it was made part of the base game, available for free from the Crown Store. At present, the crown store requires level 50 +1 CP to claim. Per u47 patch notes, this is to be corrected to level 30 as originally intended.
+* Scribing is retooled from the scrapped [[ON:Spellcrafting|Spellcrafting]] feature, which was first announced in 2014. Following creative changes, it remained "on the backburner" for many years until the concept was picked up again for Scribing.
+<references />
+
+==See Also==
+* [https://www.elderscrollsonline.com/en-us/guides/scribing Scribing Guide: The Basics]
+* [https://www.elderscrollsonline.com/en-us/news/post/65361 ESO 2024 Global Reveal—Introducing Scribing]
+* [https://www.elderscrollsonline.com/en-us/news/post/66057 Scribing's Developers Share Their Favorite Hand-Crafted Abilities]
+
+==Gallery==
+<gallery>
+File:ON-prerelease-Scribing.jpg|Scribing
+File:ON-prerelease-Knights of the Lamp.jpg|Luminary of Magic and the Knights of the Lamp
+File:ON-render-Scribing Luminaries.jpg|The Dragon - A Luminary of Magic
+</gallery>
+{{Stub|Activity}}
+{{Online Scribing}}

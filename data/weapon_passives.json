@@ -1,0 +1,138 @@
+{
+  "weapon_types": {
+    "Dual Wield": {
+      "subtypes": {
+        "Daggers": { "passive": "Twin Blade and Blunt", "effect": "+6% Critical Damage per dagger", "stat": "crit_damage", "value_per": 0.06 },
+        "Swords": { "passive": "Twin Blade and Blunt", "effect": "+129 Weapon/Spell Damage per sword", "stat": "weapon_damage", "value_per": 129 },
+        "Axes": { "passive": "Twin Blade and Blunt", "effect": "+6% Critical Damage per axe", "stat": "crit_damage", "value_per": 0.06 },
+        "Maces": { "passive": "Twin Blade and Blunt", "effect": "+1487 Offensive Penetration per mace", "stat": "penetration", "value_per": 1487 }
+      },
+      "line_passives": [
+        { "name": "Slaughter", "effect": "+20% damage with DW abilities vs enemies <25% HP", "tag": "execute" },
+        { "name": "Dual Wield Expert", "effect": "+6% Weapon/Spell Damage from off-hand", "tag": "damage" },
+        { "name": "Controlled Fury", "effect": "-15% Stamina cost of DW abilities", "tag": "sustain" },
+        { "name": "Ruffian", "effect": "+15% damage vs stunned/immobilized/silenced enemies", "tag": "cc_synergy" }
+      ],
+      "base_weapon_damage": 1682,
+      "best_for": {
+        "dps": ["daggers (crit builds)", "maces (pen-starved builds)", "swords (consistent)"],
+        "pvp-gank": ["daggers (burst crit with Shadowy Disguise)"],
+        "pvp-brawl": ["maces (penetration vs tanky targets)"]
+      }
+    },
+    "Two-Handed": {
+      "subtypes": {
+        "Greatsword": { "passive": "Heavy Weapons", "effect": "+258 Weapon/Spell Damage", "stat": "weapon_damage", "value_per": 258 },
+        "Battle Axe": { "passive": "Heavy Weapons", "effect": "+12% Critical Damage", "stat": "crit_damage", "value_per": 0.12 },
+        "Maul": { "passive": "Heavy Weapons", "effect": "+2974 Offensive Penetration", "stat": "penetration", "value_per": 2974 }
+      },
+      "line_passives": [
+        { "name": "Forceful", "effect": "Light/Heavy Attacks cleave to 3 nearby enemies", "tag": "aoe" },
+        { "name": "Balanced Blade", "effect": "-15% Stamina cost of 2H abilities", "tag": "sustain" },
+        { "name": "Follow Up", "effect": "+10% 2H damage for 4s after Heavy Attack", "tag": "damage" },
+        { "name": "Battle Rush", "effect": "+30% Max Stamina for 10s after killing a target", "tag": "sustain_pvp" }
+      ],
+      "key_abilities": {
+        "Rally": { "morph_of": "Momentum", "effect": "Major Brutality (+20% Wep Dmg) + burst heal on recast", "tag": "buff_heal" },
+        "Forward Momentum": { "morph_of": "Momentum", "effect": "Major Brutality + snare/immobilize immunity", "tag": "buff_cc_immunity" },
+        "Stampede": { "morph_of": "Critical Charge", "effect": "Gap closer + ground AoE DoT", "tag": "gap_close_dot" },
+        "Dizzying Swing": { "morph_of": "Uppercut", "effect": "Big hit + sets Off Balance + stuns Off Balance targets", "tag": "burst_cc" },
+        "Wrecking Blow": { "morph_of": "Uppercut", "effect": "Big hit + Empower + Major Berserk", "tag": "burst_buff" },
+        "Carve": { "morph_of": "Cleave", "effect": "Bleed DoT in frontal cone", "tag": "aoe_dot" },
+        "Executioner": { "morph_of": "Reverse Slash", "effect": "AoE execute", "tag": "execute" },
+        "Onslaught": { "morph_of": "Berserker Strike", "effect": "Ult: pen + guaranteed crit", "tag": "burst_ult" }
+      },
+      "base_weapon_damage": 1571,
+      "counts_as_2_set_pieces": true,
+      "best_for": {
+        "dps": ["greatsword (raw damage)", "battle axe (crit builds)", "maul (pen-starved)"],
+        "pvp-gank": ["greatsword (Rally buff bar)", "maul (pen stacking)"],
+        "pvp-brawl": ["greatsword (Dizzying Swing burst + Rally heal)"],
+        "pve-back-bar": ["greatsword (Stampede DoT + Carve DoT, replaces bow in melee builds)"]
+      }
+    },
+    "Bow": {
+      "subtypes": {},
+      "line_passives": [
+        { "name": "Vinedusk Training", "effect": "+5% damage <15m OR +1314 crit >15m", "tag": "range_adaptive" },
+        { "name": "Accuracy", "effect": "+1314 Critical Chance", "tag": "crit" },
+        { "name": "Ranger", "effect": "-15% Stamina cost of Bow abilities", "tag": "sustain" },
+        { "name": "Hawk Eye", "effect": "+5% Bow ability damage per LA stack (up to 25%)", "tag": "damage_ramp" },
+        { "name": "Hasty Retreat", "effect": "Major Expedition (+30% Movement Speed) for 4s after dodge roll", "tag": "mobility" }
+      ],
+      "key_abilities": {
+        "Endless Hail": { "morph_of": "Volley", "effect": "AoE DoT — strongest sustained AoE DoT in game", "tag": "aoe_dot" },
+        "Poison Injection": { "morph_of": "Venom Arrow", "effect": "Execute DoT — scales below 50% HP", "tag": "execute_dot" },
+        "Lethal Arrow": { "morph_of": "Snipe", "effect": "Long range burst + Major Defile", "tag": "ranged_burst" },
+        "Draining Shot": { "morph_of": "Scatter Shot", "effect": "Heal on hit + snare", "tag": "utility" }
+      },
+      "base_weapon_damage": 1335,
+      "counts_as_2_set_pieces": true,
+      "best_for": {
+        "dps": ["back bar for Endless Hail + Poison Injection", "especially with Maelstrom Bow"],
+        "pvp-gank": ["back bar for ranged pressure + Hasty Retreat mobility after dodge"],
+        "pvp-brawl": ["back bar for DoTs + mobility"]
+      }
+    },
+    "Destruction Staff": {
+      "subtypes": {
+        "Inferno Staff": { "passive": "Ancient Knowledge", "effect": "+12% DoT and Status Effect damage", "stat": "dot_damage", "value_per": 0.12 },
+        "Lightning Staff": { "passive": "Ancient Knowledge", "effect": "+12% Direct Damage and Channeled damage", "stat": "direct_damage", "value_per": 0.12 },
+        "Ice Staff": { "passive": "Ancient Knowledge", "effect": "Reduces Block cost, blocks with Magicka, taunt on Heavy Attack", "stat": "tank_utility", "value_per": 0 }
+      },
+      "line_passives": [
+        { "name": "Tri Focus", "effect": "Inferno HA=DoT, Lightning HA=AoE, Ice HA=shield+taunt", "tag": "heavy_attack_special" },
+        { "name": "Penetrating Magic", "effect": "Destro abilities ignore 2974 Spell Resistance", "tag": "penetration" },
+        { "name": "Elemental Force", "effect": "+100% chance to apply status effects", "tag": "status_effects" },
+        { "name": "Ancient Knowledge", "effect": "Element-specific 12% damage bonus (see subtypes)", "tag": "damage" },
+        { "name": "Destruction Expert", "effect": "Restore 3600 Magicka on kill with Destro ability", "tag": "sustain" }
+      ],
+      "base_weapon_damage": 1335,
+      "counts_as_2_set_pieces": true,
+      "best_for": {
+        "dps": ["inferno back bar (Wall of Elements DoT)", "lightning front (channeled damage)"],
+        "pvp-brawl": ["lightning front (Sorc Streak)", "ice back (defensive + Chilled procs)"],
+        "tank": ["ice staff back (block with magicka, taunt on HA)"]
+      }
+    },
+    "One Hand and Shield": {
+      "subtypes": {},
+      "line_passives": [
+        { "name": "Fortress", "effect": "-15% S&B ability cost, -36% Block cost", "tag": "sustain_tank" },
+        { "name": "Sword and Board", "effect": "+5% Weapon/Spell Damage, +20% block mitigation", "tag": "damage_defense" },
+        { "name": "Deadly Bash", "effect": "+500 Bash damage, -50% Bash cost", "tag": "bash" },
+        { "name": "Deflect Bolts", "effect": "+14% block vs projectiles/ranged", "tag": "defense" },
+        { "name": "Battlefield Mobility", "effect": "Reduces Movement Speed penalty while blocking", "tag": "tank_mobility" }
+      ],
+      "base_weapon_damage": 1331,
+      "best_for": {
+        "tank": ["primary tank weapon — block cost, mitigation, bash"],
+        "pvp-brawl": ["back bar for defense + block economy"],
+        "pvp-burst": ["back bar for DK/Templar — swap to defense after burst"]
+      }
+    },
+    "Restoration Staff": {
+      "subtypes": {},
+      "line_passives": [
+        { "name": "Essence Drain", "effect": "Major Mending (+16% healing) after Heavy Attack", "tag": "healing" },
+        { "name": "Restoration Expert", "effect": "+15% healing on allies <30% HP", "tag": "emergency_healing" },
+        { "name": "Cycle of Life", "effect": "+30% Magicka from Heavy Attacks", "tag": "sustain" },
+        { "name": "Absorb", "effect": "+600 Magicka per blocked attack", "tag": "sustain_tank" },
+        { "name": "Restoration Master", "effect": "+5% Resto Staff healing", "tag": "healing" }
+      ],
+      "base_weapon_damage": 1335,
+      "counts_as_2_set_pieces": true,
+      "best_for": {
+        "healer": ["primary healing weapon — all healer builds"],
+        "pvp-support": ["healing + sustain in group PvP"]
+      }
+    }
+  },
+  "scoring_notes": {
+    "daggers_vs_swords": "Daggers (+6% crit damage each = +12% total) usually beat Swords (+129 wep dmg each = +258 total) for DPS because crit damage scales multiplicatively. Exception: if near crit damage cap (125%), swords may be better.",
+    "maces_for_pvp": "Maces (+1487 pen each = +2974 total) are excellent in PvP where targets have high resistance and pen is hard to come by. Common on brawler builds.",
+    "maul_vs_greatsword": "Maul (+2974 pen) vs Greatsword (+258 wep dmg) — similar to maces vs daggers. Maul better when pen-starved, Greatsword better when pen is covered.",
+    "bow_vs_2h_back_bar": "Without Maelstrom Bow, 2H back bar (Stampede + Carve) is competitive with Bow (Endless Hail + Poison Injection) for PvE melee. Bow is safer (ranged), 2H is higher melee DPS.",
+    "ice_staff_tank": "Ice Staff is essential for most tanks — Heavy Attack taunts, blocks with Magicka, and Chilled procs apply Minor Brittle and Minor Maim."
+  }
+}

@@ -1,0 +1,628 @@
+======== Online:Bleed Damage (script) ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-primary-Bleeding.png|right]]
+
+'''Bleed Damage''' is a Focus Script used in [[ON:Scribing|Scribing]].  It can be earned by completing [[ON:Mages Guild|Mages Guild]] daily quests, DLC daily delve quests, or [[ON:Rewards for the Worthy|Rewards for the Worthy]] chests from earning [[ON:Alliance Points|Alliance Points]].  Or it may be purchased from [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|The Scholarium]] for {{ESO Price|40,000}} ({{ESO Price|8,000}}) or [[ON:Filer Ool|Filer Ool]] in the [[ON:Infinite Archive|Infinite Archive]] for {{ESO AF|15,000}} ({{ESO AF|3,000}}).  (The prices are lower if another character has already learned the script.)
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Smash}}||Smash<br>(Bloody Smash)
+|Deals 5529 [[ON:Bleed Damage|Bleed Damage]] to enemies.  Beneficial Signature and Affix scripts only apply to you.
+|-
+|{{ESO Grimoire Icon|Soul Burst}}||Soul Burst<br>(Bloody Burst)
+|Deals 4808 [[ON:Bleed Damage|Bleed Damage]] to enemies.  Beneficial Signature and Affix scripts only apply to you.
+|-
+|{{ESO Grimoire Icon|Traveling Knife}}||Traveling Knife<br>(Bloody Knife)
+|Deals 2563 [[ON:Physical Damage|Physical Damage]] to an enemy and 3846 [[ON:Bleed Damage|Bleed Damage]] to enemies between you and them on return.
+|-
+|{{ESO Grimoire Icon|Torchbearer}}||Torchbearer<br>(Bloody Torch)
+|Deals 3686 [[ON:Bleed Damage|Bleed Damage]] to enemies with each sweep.  Beneficial Signature and Affix scripts only apply to you.
+|-
+|{{ESO Grimoire Icon|Ulfsild's Contingency}}||Ulfsild's Contingency<br>(Bloody Contingency)
+|Deals 5288 [[ON:Bleed Damage|Bleed Damage]] to enemies.  Beneficial Signature and Affix scripts only apply to you.
+|-
+|{{ESO Grimoire Icon|Vault}}||Vault<br>(Bloody Vault)
+|Deals 4808 [[ON:Bleed Damage|Bleed Damage]] to enemies.  Beneficial Signature and Affix scripts only apply to you.
+|-
+|{{ESO Grimoire Icon|Wield Soul}}||Wield Soul<br>(Bloody Soul)
+|Deals 5770 [[ON:Bleed Damage|Bleed Damage]] to enemies.  Beneficial Signature and Affix scripts only apply to you.
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Bleed Damage".
+
+{{Online_Scribing}}
+[[Category:Online-Focus Scripts]]
+
+======== Online:Damage Shield (script) ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-primary-Damage_Shield.png|right]]
+
+'''Damage Shield''' is a Focus Script used in [[ON:Scribing|Scribing]].  It can be found at the [[ON:Davon's Watch|Davon's Watch]] Mages Guild, on a table at the bottom of the right-hand stairway.  It is generally incompatible with offensive Signature and Affix scripts.
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Mender's Bond}}||Mender's Bond
+|Grants the ally and other allies in the link a [[ON:Damage Shield|damage shield]] that absorbs 942 damage every 1 second.
+|-
+|{{ESO Grimoire Icon|Smash}}||Smash<br>(Warding Smash)
+|Grants you and your allies a [[ON:Damage Shield|damage shield]] that absorbs 6047 damage for 6 seconds. Beneficial Signature and Affix scripts only apply to you.{{huh}}
+|-
+|{{ESO Grimoire Icon|Wield Soul}}||Wield Soul<br>(Warding Soul)
+|Grants you or an ally a [[ON:Damage Shield|damage shield]] that absorbs 6522 damage for 6 seconds, scaling off the higher of your Max Health or Magicka and capped at 55% of your Max Health. Beneficial Signature and Affix scripts apply to you or an ally.
+|-
+|{{ESO Grimoire Icon|Soul Burst}}||Soul Burst<br>(Warding Burst)
+|Grants you and your allies a [[ON:Damage Shield|damage shield]] that absorbs 5568 damage for 6 seconds, scaling off the higher of your Max Health or Magicka, and capped at 55% of your Max Health. Beneficial and Affix scripts apply to you or an ally.
+|-
+|{{ESO Grimoire Icon|Ulfsild's Contingency}}||Ulfsild's Contingency<br>(Warding Contingency)
+|Grants a [[ON:Damage Shield|damage shield]] to you and your allies that absorbs 5622 damage for 8 seconds, scaling off the higher of your Max Health or Magicka and capped at 55% of your Max Health. Beneficial Signature and Affix scripts apply to you or an ally.
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Shield".
+
+{{Online_Scribing}}
+[[Category:Online-Focus Scripts]]
+
+======== Online:Disease Damage (script) ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-primary-Disease.png|right]]
+
+'''Disease Damage''' is a Focus Script used in [[ON:Scribing|Scribing]].  It can be earned by completing [[ON:Mages Guild|Mages Guild]] daily quests, DLC daily delve quests, or [[ON:Rewards for the Worthy|Rewards for the Worthy]] chests from earning [[ON:Alliance Points|Alliance Points]].  Or it may be purchased from [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|The Scholarium]] for {{ESO Price|40,000}} ({{ESO Price|8,000}}) or [[ON:Filer Ool|Filer Ool]] in the [[ON:Infinite Archive|Infinite Archive]] for {{ESO AF|15,000}} ({{ESO AF|3,000}}).  (The prices are lower if another character has already learned the script.)
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Vault}}||Vault<br>(Pestilent Vault)
+|Deals 3777 [[ON:Disease Damage|Disease Damage]] to enemies. Beneficial Signature and Affix scripts apply only to you.
+|-
+|{{ESO Grimoire Icon|Trample}}||Trample<br>(Pestilent Trample)
+|Deals 6233 [[ON:Disease Damage|Disease Damage]] to all enemies.
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Disease".
+
+{{Online_Scribing}}
+[[Category:Online-Focus Scripts]]
+
+======== Online:Dispel ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-primary-Dispelled.png|right]]
+
+'''Dispel''' is a Focus Script used in [[ON:Scribing|Scribing]].  It can be earned by completing [[ON:Mages Guild|Mages Guild]] daily quests, DLC daily delve quests, or [[ON:Rewards for the Worthy|Rewards for the Worthy]] chests from earning [[ON:Alliance Points|Alliance Points]].  Or it may be purchased from [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|The Scholarium]] for {{ESO Price|40,000}} ({{ESO Price|8,000}}) or [[ON:Filer Ool|Filer Ool]] in the [[ON:Infinite Archive|Infinite Archive]] for {{ESO AF|15,000}} ({{ESO AF|3,000}}).  (The prices are lower if another character has already learned the script.)
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Elemental Explosion}}||Elemental Explosion<br>(Dispelling Explosion)
+|Remove up to 3 enemy area effect abilities.
+|-
+|{{ESO Grimoire Icon|Trample}}||Trample<br>(Dispelling Trample)
+|Deals 3116 [[ON:Physical Damage|Physical Damage]] to all enemies. Removes up to 1 [[ON:Damage Shield|damage shield]] effect from enemy players.<sup>†</sup>
+|}
+<sup>†</sup>Note that this has no effect on NPC enemies using Damage Shields, only other players.
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Dispel".
+
+{{Online_Scribing}}
+[[Category:Online-Focus Scripts]]
+
+======== Online:Flame Damage (script) ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-primary-Flame.png|right]]
+
+'''Flame Damage''' is a Focus Script used in [[ON:Scribing|Scribing]].  It can be earned by completing [[ON:Mages Guild|Mages Guild]] daily quests, DLC daily delve quests, or [[ON:Rewards for the Worthy|Rewards for the Worthy]] chests from earning [[ON:Alliance Points|Alliance Points]].  Or it may be purchased from [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|The Scholarium]] for {{ESO Price|40,000}} ({{ESO Price|8,000}}) or [[ON:Filer Ool|Filer Ool]] in the [[ON:Infinite Archive|Infinite Archive]] for {{ESO AF|15,000}} ({{ESO AF|3,000}}).  (The prices are lower if another character has already learned the script.)
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Elemental Explosion}}||[[ON:Elemental Explosion|Elemental Explosion]]<br>(Fiery Explosion)
+|Deals 8225 [[ON:Flame Damage|Flame Damage]] to enemies.
+|-
+|{{ESO Grimoire Icon|Vault}}||[[ON:Vault|Vault]]<br>(Fiery Vault)
+|Deals 3777 [[ON:Flame Damage|Flame Damage]] to enemies. Beneficial Signature and Affix scripts apply only to you.
+|-
+|{{ESO Grimoire Icon|Torchbearer}}||[[ON:Torchbearer|Torchbearer]]<br>(Fiery Torch)
+|Deals 3186 [[ON:Flame Damage|Flame Damage]] to enemies with each sweep. Beneficial Signature and Affix scripts only apply to you.
+|-
+|{{ESO Grimoire Icon|Ulfsild's Contingency}}||[[ON:Ulfsild's Contingency|Ulfsild's Contingency]]<br>(Fiery Contingency)
+|Deals 4155 [[ON:Flame Damage|Flame Damage]] to enemies. Beneficial Signature and Affix scripts only apply to you.
+|-
+|{{ESO Grimoire Icon|Banner Bearer}}||[[ON:Banner Bearer|Banner Bearer]]<br>(Fiery Banner)
+|Increases damage done with damage over time effects by 6%.<br>Reduce your {{ESO Health Link}}, {{ESO Magicka Link}}, and {{ESO Stamina Link}} Recovery by 33%.
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Fire".
+
+{{Online_Scribing}}
+[[Category:Online-Focus Scripts]]
+
+======== Online:Frost Damage (script) ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-primary-Frost.png|right]]
+
+'''Frost Damage''' is a Focus Script used in [[ON:Scribing|Scribing]].  It can be earned by completing [[ON:Mages Guild|Mages Guild]] daily quests, DLC daily delve quests, or [[ON:Rewards for the Worthy|Rewards for the Worthy]] chests from earning [[ON:Alliance Points|Alliance Points]].  Or it may be purchased from [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|The Scholarium]] for {{ESO Price|40,000}} ({{ESO Price|8,000}}) or [[ON:Filer Ool|Filer Ool]] in the [[ON:Infinite Archive|Infinite Archive]] for {{ESO AF|15,000}} ({{ESO AF|3,000}}).  (The prices are lower if another character has already learned the script.)
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Elemental Explosion}}||Elemental Explosion<br>(Chilling Explosion)
+|Deals 8225 [[ON:Frost Damage|Frost damage]] to enemies.
+|-
+|{{ESO Grimoire Icon|Ulfsild's Contingency}}||Ulfsild's Contingency<br>(Chilling Contigency)
+|Deals 4155 [[ON:Frost Damage|Frost damage]] to enemies. Beneficial Signature and Affix scripts only apply to you.
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Frost".
+
+{{Online_Scribing}}
+[[Category:Online-Focus Scripts]]
+
+======== Online:Generate Ultimate ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-primary-Gain Ultimate.png|right]]
+
+'''Generate Ultimate''' is a Focus Script used in [[ON:Scribing|Scribing]].  It can be earned by completing [[ON:Mages Guild|Mages Guild]] daily quests, DLC daily delve quests, or [[ON:Rewards for the Worthy|Rewards for the Worthy]] chests from earning [[ON:Alliance Points|Alliance Points]].  Or it may be purchased from [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|The Scholarium]] for {{ESO Price|40,000}} ({{ESO Price|8,000}}) or [[ON:Filer Ool|Filer Ool]] in the [[ON:Infinite Archive|Infinite Archive]] for {{ESO AF|15,000}} ({{ESO AF|3,000}}).  (The prices are lower if another character has already learned the script.)
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Mender's Bond}}||Mender's Bond
+|Transfers {{ESO Ultimate Link|1}} from you to the ally every 1 second.
+|-
+|{{ESO Grimoire Icon|Torchbearer}}||Torchbearer<br>(Heroic Torch)
+|Generates {{ESO Ultimate Link|1}} to you and your allies with each sweep.  Beneficial Signature and Affix scripts apply to you and your allies.
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Ultimate".
+
+{{Online_Scribing}}
+[[Category:Online-Focus Scripts]]
+
+======== Online:Healing (script) ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-primary-Healing.png|right]]
+
+'''Healing''' is a Focus Script used in [[ON:Scribing|Scribing]].  It is earned for free by completing [[ON:The Wing of the Indrik|The Wing of the Indrik]] quest.  It is generally incompatible with offensive Signature and Affix scripts.
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Mender's Bond}}||Mender's Bond
+|Heals the ally and other allies in the link for {{ESO Health Link|754}} every 1 second.
+|-
+|{{ESO Grimoire Icon|Smash}}||Smash<br>(Healing Smash)
+|Heals you and your allies for {{ESO Health Link|6047}}.  Beneficial Signature and Affix scripts only apply to you.
+|-
+|{{ESO Grimoire Icon|Vault}}||Vault<br>(Healing Vault)
+|Heals you and your allies for {{ESO Health Link|3777}}.  Beneficial Signature and Affix scripts apply to you and your allies.
+|-
+|{{ESO Grimoire Icon|Wield Soul}}||Wield Soul<br>(Healing Soul)
+|Heals you or an ally for {{ESO Health Link|9570}}.  Beneficial Signature and Affix scripts apply to you or an ally.
+|-
+|{{ESO Grimoire Icon|Soul Burst}}||Soul Burst<br>(Healing Burst)
+|Heals you and your allies for {{ESO Health Link|5666}}.  Beneficial and Affix scripts apply to you and your allies.
+|-
+|{{ESO Grimoire Icon|Torchbearer}}||Torchbearer<br>(Healing Torch)
+|Heals you and your allies for {{ESO Health Link|4343}} with each sweep.  Beneficial Signature and Affix scripts apply to you and your allies.
+|-
+|{{ESO Grimoire Icon|Ulfsild's Contingency}}||Ulfsild's Contingency<br>(Healing Contingency)
+|Heals your and your allies for {{ESO Health Link|6233}}.  Beneficial Signature and Affix scripts apply to you and your allies.
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script is too blurry to read.
+
+{{Online_Scribing}}
+[[Category:Online-Focus Scripts]]
+
+======== Online:Immobilize (script) ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-primary-Immobilized.png|right]]
+
+'''Immobilize''' is a Focus Script used in [[ON:Scribing|Scribing]].  It can be earned by completing [[ON:Mages Guild|Mages Guild]] daily quests, DLC daily delve quests, or [[ON:Rewards for the Worthy|Rewards for the Worthy]] chests from earning [[ON:Alliance Points|Alliance Points]].  Or it may be purchased from [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|The Scholarium]] for {{ESO Price|40,000}} ({{ESO Price|8,000}}) or [[ON:Filer Ool|Filer Ool]] in the [[ON:Infinite Archive|Infinite Archive]] for {{ESO AF|15,000}} ({{ESO AF|3,000}}).  (The prices are lower if another character has already learned the script.)
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Mender's Bond}}||[[ON:Mender's Bond|Mender's Bond]]<br>(Binding Bond)
+|Removes and grants immunity to [[ON:snare|snare]]s and other [[ON:Immobilize|immobilizations]] for 1 second to the ally and other allies in the link.
+|-
+|{{ESO Grimoire Icon|Shield Throw}}||[[ON:Shield Throw|Shield Throw]]<br>(Binding Throw)
+|Deals 2145 [[ON:Physical Damage|Physical Damage]] to an enemy and [[ON:Immobilize|immobilizes]] them for 3 seconds.
+|-
+|{{ESO Grimoire Icon|Vault}}||[[ON:Vault|Vault]]<br>(Binding Vault)
+|Deals 1888 [[ON:Physical Damage|Physical Damage]] to enemies and [[ON:Immobilize|immobilizes]] them for 3 seconds. Beneficial Signature and Affix scripts apply only to you.
+|-
+|{{ESO Grimoire Icon|Soul Burst}}||[[ON:Soul Burst|Soul Burst]]<br>(Binding Burst)
+|[[ON:Immobilize|Immobilizes]] enemies for 3 seconds. Beneficial Signature and Affix scripts only apply to you.
+|-
+|{{ESO Grimoire Icon|Ulfsild's Contingency}}||[[ON:Ulfsild's Contingency|Ulfsild's Contingency]]<br>(Binding Contingency)
+|Deals 2077 [[ON:Magic Damage|Magic Damage]] to enemies and [[ON:Immobilize|immobilizes]] them for 6 seconds. Beneficial Signature and Affix scripts only apply to you.
+|-
+|{{ESO Grimoire Icon|Banner Bearer}}||[[ON:Banner Bearer|Banner Bearer]]<br>(Binding Banner)
+|You cleanse yourself of snares and immobilizations and are immune to them while the banner is active.<br>Cost: {{ESO Health Link|720}} and {{ESO Stamina Link|720}} every two seconds
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Immobilize".  (It is written twice, one of them rotated upside-down.)
+
+{{Online_Scribing}}
+[[Category:Online-Focus Scripts]]
+
+======== Online:Knockback (script) ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-primary-Knockback.png|right]]
+
+'''Knockback''' is a Focus Script used in [[ON:Scribing|Scribing]].  It can be earned by completing [[ON:Mages Guild|Mages Guild]] daily quests, DLC daily delve quests, or [[ON:Rewards for the Worthy|Rewards for the Worthy]] chests from earning [[ON:Alliance Points|Alliance Points]].  Or it may be purchased from [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|The Scholarium]] for {{ESO Price|40,000}} ({{ESO Price|8,000}}) or [[ON:Filer Ool|Filer Ool]] in the [[ON:Infinite Archive|Infinite Archive]] for {{ESO AF|15,000}} ({{ESO AF|3,000}}).  (The prices are lower if another character has already learned the script.)
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Elemental Explosion}}||Elemental Explosion<br>(Repelling Explosion)
+|[[ON:Knockback|Knocks Enemies back]] 12 meters.
+|-
+|{{ESO Grimoire Icon|Shield Throw}}||Shield Throw<br>(Repelling Throw)
+|Deals 2145 [[ON:Physical Damage|Physical Damage]] to an enemy and [[ON:Knockback|knocks them back]] 8 meters.
+|-
+|{{ESO Grimoire Icon|Smash}}||Smash<br>(Repelling Smash)
+|Deals 2055 [[ON:Physical Damage|Physical Damage]] to enemies and knocks them back 8 meters and stuns them for 1.8 seconds.  Beneficial Signature and Affix scripts only apply to you.
+|-
+|{{ESO Grimoire Icon|Torchbearer}}||Torchbearer<br>(Repelling Torch)
+|[[ON:Knockback|Knocks enemies back]] 5 meters with each sweep.
+|-
+|{{ESO Grimoire Icon|Ulfsild's Contingency}}||Ulfsild's Contingency<br>(Repelling Contingency)
+|[[ON:Knockback|Knocks enemies back]] 8 meters.  Beneficial Signature and Affix scripts only apply to you.
+|-
+|{{ESO Grimoire Icon|Trample}}||Trample<br>(Repelling Trample)
+|Deals 3116 [[ON:Physical Damage|Physical Damage]] to all enemies and [[ON:Knockback|knocks them back]] 8 meters.
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Push".
+
+{{Online_Scribing}}
+[[Category:Online-Focus Scripts]]
+
+======== Online:Magic Damage (script) ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-primary-Magicka.png|right]]
+
+'''Magic Damage''' is a Focus Script used in [[ON:Scribing|Scribing]].  It is earned for free during [[ON:The Second Era of Scribing|The Second Era of Scribing]] quest.
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Elemental Explosion}}||[[ON:Elemental Explosion|Elemental Explosion]]<br>(Magical Explosion)
+|Deals 8225 [[ON:Magic Damage|Magic Damage]] to enemies.
+|-
+|{{ESO Grimoire Icon|Mender's Bond}}||[[ON:Mender's Bond|Mender's Bond]]<br>(Magical Bond)
+|Grant's the ally magical thorns which deal 440 [[ON:Magic Damage|Magic Damage]] to attackers, scaling off the ally's stats.
+|-
+|{{ESO Grimoire Icon|Shield Throw}}||[[ON:Shield Throw|Shield Throw]]<br>(Magical Throw)
+|Deals 4290 [[ON:Magic Damage|Magic Damage]] to an enemy.
+|-
+|{{ESO Grimoire Icon|Smash}}||[[ON:Smash|Smash]]<br>(Magical Smash)
+|Deals 4133 [[ON:Magic Damage|Magic Damage]] to enemies. Beneficial Signature and Affix scripts only apply to you.
+|-
+|{{ESO Grimoire Icon|Traveling Knife}}||[[ON:Traveling Knife|Traveling Knife]]<br>(Magic Knife)
+|Deals 2014 [[ON:Magic Damage|Magic Damage]] to an enemy and 3022 Magic Damage to enemies between you and them on return.
+|-
+|{{ESO Grimoire Icon|Wield Soul}}||[[ON:Wield Soul|Wield Soul]]<br>(Magical Soul)
+|Deals 5607 [[ON:Magic Damage|Magic Damage]] to an enemy. Beneficial Signature and Affix scripts only apply to you.
+|-
+|{{ESO Grimoire Icon|Soul Burst}}||[[ON:Soul Burst|Soul Burst]]<br>(Magical Burst)
+|Deals 3777 [[ON:Magic Damage|Magic Damage]] to enemies. Beneficial Signature and Affix scripts only apply to you.
+|-
+|{{ESO Grimoire Icon|Ulfsild's Contingency}}||[[ON:Ulfsild's Contingency|Ulfsild's Contingency]]<br>(Magical Contingency)
+|Deals 4155 [[ON:Magic Damage|Magic Damage]] to enemies. Beneficial Signature and Affix scripts only apply to you.
+|-
+|{{ESO Grimoire Icon|Banner Bearer}}||[[ON:Banner Bearer|Banner Bearer]]<br>(Magical Banner)
+|Increases Magical damage done by 6%.<br>Reduce your {{ESO Health Link}}, {{ESO Magicka Link}}, and {{ESO Stamina Link}} Recovery by 33%.
+|-
+|{{ESO Grimoire Icon|Trample}}||[[ON:Trample|Trample]]<br>(Magical Trample)
+|Deals 6233 [[ON:Magic Damage|Magic Damage]] to all enemies.
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Magicka".
+
+{{Online_Scribing}}
+[[Category:Online-Focus Scripts]]
+
+======== Online:Mitigation ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-primary-Transfer_Buff.png|right]]
+
+'''Mitigation''' is a Focus Script used in [[ON:Scribing|Scribing]].  It was originally unique to the [[ON:Mender's Bond|Mender's Bond]] Grimoire, but now has a second use with [[ON:Banner Bearer|Banner Bearer]].  It can be earned by completing [[ON:Mages Guild|Mages Guild]] daily quests, DLC daily delve quests, or [[ON:Rewards for the Worthy|Rewards for the Worthy]] chests from earning [[ON:Alliance Points|Alliance Points]].  Or it may be purchased from [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|The Scholarium]] for {{ESO Price|40,000}} ({{ESO Price|8,000}}) or [[ON:Filer Ool|Filer Ool]] in the [[ON:Infinite Archive|Infinite Archive]] for {{ESO AF|15,000}} ({{ESO AF|3,000}}).  (The prices are lower if another character has already learned the script.)
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Mender's Bond}}||[[ON:Mender's Bond|Mender's Bond]]<br>(Fortifying Bond)
+|Transfers 10% of the damage the allied player or companion and other allied players or companions in the link take to you.
+|-
+|{{ESO Grimoire Icon|Banner Bearer}}||[[ON:Banner Bearer|Banner Bearer]]<br>(Fortifying Banner)
+|Reduces damage taken by 6%.<br>Reduce your {{ESO Health Link}}, {{ESO Magicka Link}}, and {{ESO Stamina Link}} Recovery by 33%.
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Transfer".
+
+{{Online_Scribing}}
+[[Category:Online-Focus Scripts]]
+
+======== Online:Multi-Target ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-primary-Multihit.png|right]]
+
+'''Multi-Target''' is a Focus Script used in [[ON:Scribing|Scribing]].  It can be earned by completing [[ON:Mages Guild|Mages Guild]] daily quests, DLC daily delve quests, or [[ON:Rewards for the Worthy|Rewards for the Worthy]] chests from earning [[ON:Alliance Points|Alliance Points]].  Or it may be purchased from [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|The Scholarium]] for {{ESO Price|40,000}} ({{ESO Price|8,000}}) or [[ON:Filer Ool|Filer Ool]] in the [[ON:Infinite Archive|Infinite Archive]] for {{ESO AF|15,000}} ({{ESO AF|3,000}}).  (The prices are lower if another character has already learned the script.)
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Shield Throw}}||[[ON:Shield Throw|Shield Throw]]<br>(Shattering Throw)
+|Deals 2145 [[ON:Physical Damage|Physical Damage]] to an enemy and bounces up to 2 times to random nearby enemies, dealing 2860 Physical Damage and 3575 Physical Damage.
+|-
+|{{ESO Grimoire Icon|Traveling Knife}}||[[ON:Traveling Knife|Traveling Knife]]<br>(Shattering Knife)
+|Deals 2014 [[ON:Physical Damage|Physical Damage]] to an enemy and 3022 to enemies around them.
+|-
+|{{ESO Grimoire Icon|Banner Bearer}}||[[ON:Banner Bearer|Banner Bearer]]<br>(Shattering Banner)
+|Increases damage done with area of effect attacks by 6%.<br>Reduce your {{ESO Health Link}}, {{ESO Magicka Link}}, and {{ESO Stamina Link}} Recovery by 33%.
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Multi Hit".
+
+{{Online_Scribing}}
+[[Category:Online-Focus Scripts]]
+
+======== Online:Physical Damage (script) ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-primary-Increase Damage.png|right]]
+
+'''Physical Damage''' is a Focus Script used in [[ON:Scribing|Scribing]].  It can be found inside the west wing of the [[ON:Vulkhel Guard|Vulkhel Guard]] Mages Guild, on the upper level.
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Shield Throw}}||[[ON:Shield Throw|Shield Throw]]<br>(Sundering Throw)
+|Deals 4290 [[ON:Physical Damage|Physical Damage]] to an enemy.
+|-
+|{{ESO Grimoire Icon|Smash}}||[[ON:Smash|Smash]]<br>(Sundering Smash)
+|Deals 4133 [[ON:Physical Damage|Physical Damage]] to enemies. Beneficial Signature and Affix scripts only apply to you.
+|-
+|{{ESO Grimoire Icon|Traveling Knife}}||[[ON:Traveling Knife|Traveling Knife]]<br>(Sundering Knife)
+|Deals 2014 [[ON:Physical Damage|Physical Damage]] to an enemy and 3022 Physical Damage to enemies between you and them on return.
+|-
+|{{ESO Grimoire Icon|Wield Soul}}||[[ON:Wield Soul|Wield Soul]]<br>(Sundering Soul)
+|Deals 5713 [[ON:Physical Damage|Physical Damage]] to an enemy. Beneficial Signature and Affix scripts only apply to you.
+|-
+|{{ESO Grimoire Icon|Soul Burst}}||[[ON:Soul Burst|Soul Burst]]<br>(Sundering Burst)
+|Deals 3777 [[ON:Physical Damage|Physical Damage]] to enemies. Beneficial Signature and Affix scripts only apply to you.
+|-
+|{{ESO Grimoire Icon|Torchbearer}}||[[ON:Torchbearer|Torchbearer]]<br>(Sundering Torch)
+|Deals 3186 [[ON:Physical Damage|Physical Damage]] to enemies with each sweep. Beneficial Signature and Affix scripts only apply to you.
+|-
+|{{ESO Grimoire Icon|Banner Bearer}}||[[ON:Banner Bearer|Banner Bearer]]<br>(Sundering Banner)
+|Increases Martial damage done by 6%.<br>Reduce your {{ESO Health Link}}, {{ESO Magicka Link}}, and {{ESO Stamina Link}} Recovery by 33%.
+|-
+|{{ESO Grimoire Icon|Trample}}||[[ON:Trample|Trample]]<br>(Sundering Trample)
+|Deals 6233 [[ON:Physical Damage|Physical Damage]] to all enemies.
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script is difficult to read.  The word on the left is clearly "Damage", but on the left it is too blurry to make out.  It starts with an "S" and a "P" and "F" can be seen, but the others are illegible.
+
+{{Online_Scribing}}
+[[Category:Online-Focus Scripts]]
+
+======== Online:Poison Damage (script) ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-primary-Poison.png|right]]
+
+'''Poison Damage''' is a Focus Script used in [[ON:Scribing|Scribing]].  It can be earned by completing [[ON:Mages Guild|Mages Guild]] daily quests, DLC daily delve quests, or [[ON:Rewards for the Worthy|Rewards for the Worthy]] chests from earning [[ON:Alliance Points|Alliance Points]].  Or it may be purchased from [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|The Scholarium]] for {{ESO Price|40,000}} ({{ESO Price|8,000}}) or [[ON:Filer Ool|Filer Ool]] in the [[ON:Infinite Archive|Infinite Archive]] for {{ESO AF|15,000}} ({{ESO AF|3,000}}).  (The prices are lower if another character has already learned the script.)
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Traveling Knife}}||Traveling Knife<br>(Venomous Knife)
+|Deals 2014 [[ON:Physical Damage|Physical Damage]] to an enemy and 3022 [[ON:Poison Damage|Poison Damage]] to enemies between you and them on return.
+|-
+|{{ESO Grimoire Icon|Vault}}||Vault<br>(Venomous Vault)
+|Deals 3777 [[ON:Poison Damage|Poison Damage]] to enemies. Beneficial Signature and Affix scripts apply only to you.
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Poison".
+
+{{Online_Scribing}}
+[[Category:Online-Focus Scripts]]
+
+======== Online:Pull (script) ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-primary-Pull.png|right]]
+
+'''Pull''' is a Focus Script used in [[ON:Scribing|Scribing]].  It can be earned by completing [[ON:Mages Guild|Mages Guild]] daily quests, DLC daily delve quests, [[ON:Rewards for the Worthy|Rewards for the Worthy]] chests from earning [[ON:Alliance Points|Alliance Points]] or very rarely as an unbound drop from slain overland enemies.  Or it may be purchased from [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|The Scholarium]] for {{ESO Price|40,000}} ({{ESO Price|8,000}}) or [[ON:Filer Ool|Filer Ool]] in the [[ON:Infinite Archive|Infinite Archive]] for {{ESO AF|15,000}} ({{ESO AF|3,000}}).  (The prices are lower if another character has already learned the script.)
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Shield Throw}}||Shield Throw<br>(Leashing Throw)
+|Deals 2145 [[ON:Physical Damage|Physical Damage]] to an enemy, [[ON:pull|pull]]s them to you, and [[ON:taunt|taunt]]s them for 15 seconds if they are not already taunted.
+|-
+|{{ESO Grimoire Icon|Traveling Knife}}||Traveling Knife<br>(Leashing Knife)
+|Deals 2014 [[ON:Physical Damage|Physical Damage]] to an enemy and [[ON:pull|pull]]s them and enemies between you and them to you on return.
+|-
+|{{ESO Grimoire Icon|Wield Soul}}||Wield Soul<br>(Leashing Soul)
+|Deals 2803 [[ON:Magic Damage|Magic Damage]] to an enemy, [[ON:pull|pull]]s them to you, and [[ON:taunt|taunt]]s them for 16 seconds if they are not already taunted. Beneficial Signature and Affix scripts only apply to you.
+|-
+|{{ESO Grimoire Icon|Soul Burst}}||Soul Burst<br>(Leashing Burst)
+|After 2 seconds, [[ON:pull|pull]]s enemies within 8 meters to you. Beneficial Signature and Affix scripts only apply to you.
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Pull".
+
+{{Online_Scribing}}
+[[Category:Online-Focus Scripts]]
+
+======== Online:Restore Resources ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-primary-Resource Restore.png|right]]
+
+'''Restore Resources''' is a Focus Script used in [[ON:Scribing|Scribing]].  It was originally unique to the [[ON:Mender's Bond|Mender's Bond]] Grimoire, but now has a second use with [[ON:Banner Bearer|Banner Bearer]].  It can be earned by completing [[ON:Mages Guild|Mages Guild]] daily quests, DLC daily delve quests, or [[ON:Rewards for the Worthy|Rewards for the Worthy]] chests from earning [[ON:Alliance Points|Alliance Points]].  Or it may be purchased from [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|The Scholarium]] for {{ESO Price|40,000}} ({{ESO Price|8,000}}) or [[ON:Filer Ool|Filer Ool]] in the [[ON:Infinite Archive|Infinite Archive]] for {{ESO AF|15,000}} ({{ESO AF|3,000}}).  (The prices are lower if another character has already learned the script.)  
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Mender's Bond}}||[[ON:Mender's Bond|Mender's Bond]]<br>(Restorative Bond)
+|Restores 215 {{ESO Magicka Link}} and {{ESO Stamina Link}} to the ally and other allies in the link every 1 second.
+|-
+|{{ESO Grimoire Icon|Banner Bearer}}||[[ON:Banner Bearer|Banner Bearer]]<br>(Restorative Banner)
+|Reduce the cost of non-Ultimate abilities by 8%.<br>Reduce your {{ESO Health Link}}, {{ESO Magicka Link}}, and {{ESO Stamina Link}} Recovery by 33%.
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Restoration".
+
+{{Online_Scribing}}
+[[Category:Online-Focus Scripts]]
+
+======== Online:Shock Damage (script) ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-primary-Shock.png|right]]
+
+'''Shock Damage''' is a Focus Script used in [[ON:Scribing|Scribing]].  It can be earned by completing [[ON:Mages Guild|Mages Guild]] daily quests, DLC daily delve quests, or [[ON:Rewards for the Worthy|Rewards for the Worthy]] chests from earning [[ON:Alliance Points|Alliance Points]].  Or it may be purchased from [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|The Scholarium]] for {{ESO Price|40,000}} ({{ESO Price|8,000}}) or [[ON:Filer Ool|Filer Ool]] in the [[ON:Infinite Archive|Infinite Archive]] for {{ESO AF|15,000}} ({{ESO AF|3,000}}).  (The prices are lower if another character has already learned the script.)
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Elemental Explosion}}||[[ON:Elemental Explosion|Elemental Explosion]]<br>(Shocking Explosion)
+|Deals 8225 [[ON:Shock Damage|Shock Damage]] to enemies.
+|-
+|{{ESO Grimoire Icon|Wield Soul}}||[[ON:Wield Soul|Wield Soul]]<br>(Shocking Soul)
+|Deals 5607 [[ON:Shock Damage|Shock Damage]] to an enemy. Beneficial Signature and Affix scripts only apply to you.
+|-
+|{{ESO Grimoire Icon|Soul Burst}}||[[ON:Soul Burst|Soul Burst]]<br>(Shocking Burst)
+|Deals 3777 [[ON:Shock Damage|Shock Damage]] to enemies. Beneficial Signature and Affix scripts only apply to you.
+|-
+|{{ESO Grimoire Icon|Banner Bearer}}||[[ON:Banner Bearer|Banner Bearer]]<br>(Shocking Banner)
+|Increases damage done with direct damage by 6%.<br>Reduce your {{ESO Health Link}}, {{ESO Magicka Link}}, and {{ESO Stamina Link}} Recovery by 33%.
+|-
+|{{ESO Grimoire Icon|Ulfsild's Contingency}}||Ulfsild's Contingency<br>(Shocking Contigency)
+|Deals 4155 [[ON:Shock Damage|Shock damage]] to enemies. Beneficial Signature and Affix scripts only apply to you.
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Shock".
+
+{{Online_Scribing}}
+[[Category:Online-Focus Scripts]]
+
+======== Online:Stun (script) ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-primary-Stunned.png|right]]
+
+'''Stun''' is a Focus Script used in [[ON:Scribing|Scribing]].  It can be found on a table in the central area of the [[ON:Daggerfall|Daggerfall]] Mages Guild.
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Elemental Explosion}}||Elemental Explosion<br>(Dazing Explosion)
+|[[ON:Stun|Stun]]s enemies for 5 seconds.
+|-
+|{{ESO Grimoire Icon|Smash}}||Smash<br>(Dazing Smash)
+|Deals 2055 [[ON:Physical Damage|Physical Damage]] to enemies and [[ON:fear|fear]]s them for 3 seconds. Beneficial Signature and Affix scripts only apply to you.
+|-
+|{{ESO Grimoire Icon|Traveling Knife}}||Traveling Knife<br>(Dazing Knife)
+|Deals 2014 [[ON:Physical Damage|Physical Damage]] to an enemy and [[ON:stun|stun]]s them and enemies between you and them for 3 seconds on return.
+|-
+|{{ESO Grimoire Icon|Wield Soul}}||Wield Soul<br>(Dazing Soul)
+|Deals 2803 [[ON:Magic Damage|Magic Damage]] to an enemy and stuns for 3 seconds. Beneficial Signature and Affix scripts only apply to you.
+|-
+|{{ESO Grimoire Icon|Torchbearer}}||Torchbearer<br>(Dazing Torch)
+|Reduces the [[ON:Movement Speed|Movement Speed]] of enemies by 40% for 4 seconds on the first sweep, [[ON:immobilize|immobilize]]s for 3 seconds on the second sweep, and [[ON:stun|stun]]s for 3 seconds on the third sweep. Beneficial Signature and Affix scripts only apply to you.
+|-
+|{{ESO Grimoire Icon|Trample}}||Trample<br>(Dazing Trample)
+|Deals 3116 [[ON:Physical Damage|Physical Damage]] to all enemies and [[ON:stun|stun]]s them for 3 seconds.
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Stun".
+
+{{Online_Scribing}}
+[[Category:Online-Focus Scripts]]
+
+======== Online:Taunt (script) ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-primary-Taunt.png|right]]
+
+'''Taunt''' is a Focus Script used in [[ON:Scribing|Scribing]].  It can be earned by completing [[ON:Mages Guild|Mages Guild]] daily quests, DLC daily delve quests, or [[ON:Rewards for the Worthy|Rewards for the Worthy]] chests from earning [[ON:Alliance Points|Alliance Points]].  Or it may be purchased from [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|The Scholarium]] for {{ESO Price|40,000}} ({{ESO Price|8,000}}) or [[ON:Filer Ool|Filer Ool]] in the [[ON:Infinite Archive|Infinite Archive]] for {{ESO AF|15,000}} ({{ESO AF|3,000}}).  (The prices are lower if another character has already learned the script.)
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Shield Throw}}||Shield Throw<br>(Goading Throw)
+|Deals 2145 [[ON:Physical Damage|Physical Damage]] to an enemy and [[ON:taunt|taunt]]s them for 15 seconds.
+|-
+|{{ESO Grimoire Icon|Vault}}||Vault<br>(Goading Vault)
+|Deals 1888 [[ON:Physical Damage|Physical Damage]] to enemies and [[ON:taunt|taunt]]s one of them to attack you for 15 seconds. Beneficial Signature and Affix scripts apply only to you.
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Taunt".
+
+{{Online_Scribing}}
+[[Category:Online-Focus Scripts]]
+
+======== Online:Trauma ========
+{{Trail|Scribing}}
+[[File:ON-icon-scribing-primary-Trauma.png|right]]
+
+'''Trauma''' is a Focus Script used in [[ON:Scribing|Scribing]].  It can be earned by completing [[ON:Mages Guild|Mages Guild]] daily quests, DLC daily delve quests, or [[ON:Rewards for the Worthy|Rewards for the Worthy]] chests from earning [[ON:Alliance Points|Alliance Points]].  Or it may be purchased from [[ON:Chronicler Firandil|Chronicler Firandil]] in [[ON:The Scholarium|The Scholarium]] for {{ESO Price|40,000}} ({{ESO Price|8,000}}) or [[ON:Filer Ool|Filer Ool]] in the [[ON:Infinite Archive|Infinite Archive]] for {{ESO AF|15,000}} ({{ESO AF|3,000}}).  (The prices are lower if another character has already learned the script.)
+
+{{NewLine}}
+{|class=wikitable
+!colspan=2|Grimoire!!Effects
+|-
+|{{ESO Grimoire Icon|Elemental Explosion}}||Elemental Explosion<br>(Traumatic Explosion)
+|Afflicts enemies with 4032 [[ON:Healing Absorption|Healing Absorption]] for 3 seconds.
+|-
+|{{ESO Grimoire Icon|Trample}}||Trample<br>(Traumatic Trample)
+|Afflicts all enemies with 3116 [[ON:Healing Absorption|Healing Absorption]] for 3 seconds.
+|}
+
+==Notes==
+*The [[Lore:Daedric Alphabet|Daedric text]] on the script reads "Trauma".
+
+{{Online_Scribing}}
+[[Category:Online-Focus Scripts]]
+

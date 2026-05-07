@@ -1,0 +1,78 @@
+== Raw Wikitext: Online:Craft (Champion Green Tree) ==
+
+== [[ON:Craft|Craft]] ==
+The Craft tree grants you boons in sneaking, [[Online:Legerdemain|unlawful activity]], and [[Online:Crafting|crafting]].
+{| class="wikitable" style="width:75%"
+|-
+! colspan=2 | Base Perks !! Effect !! Cost per Stage !! Stages
+|-
+|[[File:ON-champion-Star 02.png|40px]]||'''[[ON:Breakfall|Breakfall]]'''||Reduces your fall damage taken by 7% per stage.||style="text-align:center"|10||style="text-align:center"|5
+|-
+|[[File:ON-champion-Star 02.png|40px]]||'''[[ON:Gilded Fingers|Gilded Fingers]]'''||Increases your gold gained by 2% per stage.||style="text-align:center"|10||style="text-align:center"|5
+|-
+|[[File:ON-champion-Star 02.png|40px]]||'''[[ON:Out of Sight (champion)|Out of Sight]]'''||Reduces the radius you can be detected while Sneaking by 1 meter per stage.||style="text-align:center"|10||style="text-align:center"|3
+|-
+|[[File:ON-champion-Star 02.png|40px]]||'''[[ON:Professional Upkeep|Professional Upkeep]]'''||Reduces the cost of repairing your armor by 1% per stage.||style="text-align:center"|1||style="text-align:center"|50
+|}
+{| class="wikitable" style="width:75%"
+|-
+! colspan=2 | Base Active Perks !! Effect !! Cost per Stage !! Stages
+|-
+|[[File:ON-champion-Star 01.png|40px]]||'''[[ON:Steed's Blessing|Steed's Blessing]]'''||Increase your out of combat Movement Speed by .4% per stage.||style="text-align:center"|1||style="text-align:center"|50
+|-
+|[[File:ON-champion-Star 01.png|40px]]||'''[[ON:Sustaining Shadows|Sustaining Shadows]]'''||Reduces the cost of Sneak by 1% per stage.||style="text-align:center"|1||style="text-align:center"|50
+|}
+{| class="wikitable" style="width:75%"
+|-
+! colspan=2 | Passive Perks !! Effect !! Cost per Stage !! Stages
+|-
+|[[File:ON-champion-Star 02.png|40px]]||'''[[ON:Cutpurse's Art|Cutpurse's Art]]'''||Increases the chance to get higher-quality loot when pickpocketing.||style="text-align:center"|25||style="text-align:center"|1
+|-
+|[[File:ON-champion-Star 02.png|40px]]||'''[[ON:Discipline Artisan|Discipline Artisan]]'''||Increases experience gain for currently active skills and their skill lines  by 3% per stage.||style="text-align:center"|10||style="text-align:center"|5
+|-
+|[[File:ON-champion-Star 02.png|40px]]||'''[[ON:Fleet Phantom|Fleet Phantom]]'''||Reduces the Movement Speed penalty of Sneak by 5% per stage.||style="text-align:center"|8||style="text-align:center"|5
+|-
+|[[File:ON-champion-Star 02.png|40px]]||'''[[ON:Fortune's Favor|Fortune's Favor]]'''||Increases the amount of gold you find in treasure chests and safeboxes by 10% per stage.||style="text-align:center"|10||style="text-align:center"|5
+|-
+|[[File:ON-champion-Star 02.png|40px]]||'''[[ON:Homemaker|Homemaker]]'''||You have a 10% chance to find a second furnishing plan whenever you find a furnishing plan in the world.||style="text-align:center"|25||style="text-align:center"|1
+|-
+|[[File:ON-champion-Star 02.png|40px]]||'''[[ON:Infamous|Infamous]]'''||Increases the value of fenced items by 25%.||style="text-align:center"|25||style="text-align:center"|1
+|-
+|[[File:ON-champion-Star 02.png|40px]]||'''[[ON:Inspiration Boost|Inspiration Boost]]'''||Increases your crafting inspiration gained by 10% per stage.||style="text-align:center"|15||style="text-align:center"|3
+|-
+|[[File:ON-champion-Star 02.png|40px]]||'''[[ON:Liquid Efficiency|Liquid Efficiency]]'''||Whenever you use a potion or poison you have a 10% chance to not consume it.||style="text-align:center"|50||style="text-align:center"|1
+|-
+|[[File:ON-champion-Star 02.png|40px]]||'''[[ON:Meticulous Disassembly|Meticulous Disassembly]]'''||Improves the chances of extracting Woodworking, Blacksmithing, Clothing, and Jewelry Crafting ingredients and allows the refining of more powerful resins, tempers, tannins, and platings from raw materials.||style="text-align:center"|50||style="text-align:center"|1
+|-
+|[[File:ON-champion-Star 02.png|40px]]||'''[[ON:Plentiful Harvest|Plentiful Harvest]]'''||You have a 10% chance to gain double the yield from normal resource nodes per stage.||style="text-align:center"|10||style="text-align:center"|5
+|-
+|[[File:ON-champion-Star 02.png|40px]]||'''[[ON:Rationer|Rationer]]'''||Adds 10 minutes to the duration of any eaten food or drink per stage.||style="text-align:center"|10||style="text-align:center"|3
+|-
+|[[File:ON-champion-Star 02.png|40px]]||'''[[ON:Soul Reservoir|Soul Reservoir]]'''||When you resurrect yourself or another player you have a 33% chance to not consume a Soul Gem.||style="text-align:center"|30||style="text-align:center"|1
+|-
+|[[File:ON-champion-Star 02.png|40px]]||'''[[ON:Steadfast Enchantment|Steadfast Enchantment]]'''||Your Weapon Enchantments have a 10% chance to not consume a charge when activated per stage.||style="text-align:center"|10||style="text-align:center"|5
+|-
+|[[File:ON-champion-Star 02.png|40px]]||'''[[ON:Treasure Hunter (champion)|Treasure Hunter]]'''||Increases the quality of items you find in treasure chests.||style="text-align:center"|50||style="text-align:center"|1
+|-
+|[[File:ON-champion-Star 02.png|40px]]||'''[[ON:Wanderer|Wanderer]]'''||Reduces the cost of Wayshrine usage by 10% per stage.||style="text-align:center"|10||style="text-align:center"|5
+|}
+{| class="wikitable" style="width:75%"
+|-
+! colspan=2 | Active Perks !! Effect !! Cost per Stage !! Stages
+|-
+|[[File:ON-champion-Star 01.png|40px]]||'''[[ON:Angler's Instincts|Angler's Instincts]]'''||Increases your chance of catching higher quality fish, akin to fishing with another player. This effect can stack other similar bonuses.||style="text-align:center"|25||style="text-align:center"|1
+|-
+|[[File:ON-champion-Star 01.png|40px]]||'''[[ON:Fade Away|Fade Away]]'''||Escaping from a Guard wipes 25% of your current Heat, but not Bounty.||style="text-align:center"|50||style="text-align:center"|1
+|-
+|[[File:ON-champion-Star 01.png|40px]]||'''[[ON:Friends in Low Places|Friends in Low Places]]'''||Removes 1000 gold from your bounty once per day when committing a crime where bounty is added. You must be level 50 for this passive to activate, and your current bounty must be at or greater than 1000 gold.||style="text-align:center"|25||style="text-align:center"|1
+|-
+|[[File:ON-champion-Star 01.png|40px]]||'''[[ON:Gifted Rider|Gifted Rider]]'''||Increases your Mount Speed by 2% per stage.||style="text-align:center"|10||style="text-align:center"|5
+|-
+|[[File:ON-champion-Star 01.png|40px]]||'''[[ON:Master Gatherer|Master Gatherer]]'''||Reduces the time it takes to harvest by 10% per stage.||style="text-align:center"|15||style="text-align:center"|5
+|-
+|[[File:ON-champion-Star 01.png|40px]]||'''[[ON:Reel Technique|Reel Technique]]'''||Decreases the time it takes for a fish to bite by 25%.||style="text-align:center"|50||style="text-align:center"|1
+|-
+|[[File:ON-champion-Star 01.png|40px]]||'''[[ON:Shadowstrike|Shadowstrike]]'''||When you kill an enemy with Blade of Woe, you become invisible for 5 seconds after a short delay while distracting nearby enemies or potential witnesses. While under this effect you can cast Blade of Woe.||style="text-align:center"|75||style="text-align:center"|1
+|-
+|[[File:ON-champion-Star 01.png|40px]]||'''[[ON:War Mount|War Mount]]'''||Improves your mastery with mounts, removing all mount Stamina costs outside of combat.||style="text-align:center"|75||style="text-align:center"|1
+|}

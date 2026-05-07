@@ -1,0 +1,242 @@
+{
+  "slots": {
+    "armor": {
+      "head":      { "type": "armor", "weight_class": true, "active": "always", "monster_slot": true, "enchant_size": "large" },
+      "shoulders": { "type": "armor", "weight_class": true, "active": "always", "monster_slot": true, "enchant_size": "small" },
+      "chest":     { "type": "armor", "weight_class": true, "active": "always", "enchant_size": "large" },
+      "hands":     { "type": "armor", "weight_class": true, "active": "always", "enchant_size": "small" },
+      "belt":      { "type": "armor", "weight_class": true, "active": "always", "enchant_size": "small" },
+      "legs":      { "type": "armor", "weight_class": true, "active": "always", "enchant_size": "large" },
+      "feet":      { "type": "armor", "weight_class": true, "active": "always", "enchant_size": "small" }
+    },
+    "jewelry": {
+      "necklace": { "type": "jewelry", "active": "always" },
+      "ring1":    { "type": "jewelry", "active": "always" },
+      "ring2":    { "type": "jewelry", "active": "always" }
+    },
+    "weapons": {
+      "front_main": { "type": "weapon", "active": "front_bar" },
+      "front_off":  { "type": "weapon", "active": "front_bar", "note": "Empty if front is 2H" },
+      "back_main":  { "type": "weapon", "active": "back_bar" },
+      "back_off":   { "type": "weapon", "active": "back_bar", "note": "Empty if back is 2H" }
+    }
+  },
+
+  "weapon_types": {
+    "one_hand": {
+      "set_pieces_counted": 1,
+      "types": ["Dagger", "Sword", "Mace", "Axe"],
+      "requires_off_hand": true,
+      "off_hand_options": ["Dagger", "Sword", "Mace", "Axe", "Shield"]
+    },
+    "two_hand": {
+      "set_pieces_counted": 2,
+      "types": ["Greatsword", "Maul", "Battle Axe", "Bow", "Inferno Staff", "Ice Staff", "Lightning Staff", "Restoration Staff"],
+      "note": "Since Update 18 (Summerset, 2018), all 2H weapons count as 2 set pieces."
+    }
+  },
+
+  "armor_weight_classes": ["Light", "Medium", "Heavy"],
+
+  "enchant_scaling": {
+    "large_pieces": {
+      "slots": ["head", "chest", "legs", "shield"],
+      "multiplier": 1.0,
+      "note": "Full glyph value"
+    },
+    "small_pieces": {
+      "slots": ["shoulders", "hands", "belt", "feet"],
+      "multiplier": 0.4,
+      "note": "40% of listed glyph value"
+    },
+    "weapon": {
+      "note": "Proc-based enchants with cooldown (typically 4s). Infused trait increases effect by 30% and reduces cooldown by 50% (to 2s)."
+    },
+    "jewelry": {
+      "note": "Always-on flat bonuses. Infused trait increases effect by 60%."
+    }
+  },
+
+  "set_types": {
+    "standard": {
+      "max_pieces": 5,
+      "bonus_thresholds": [2, 3, 4, 5],
+      "available_slots": "any"
+    },
+    "monster": {
+      "max_pieces": 2,
+      "bonus_thresholds": [1, 2],
+      "restricted_slots": ["head", "shoulders"],
+      "note": "Always Head + Shoulders. Always active since armor doesn't swap."
+    },
+    "mythic": {
+      "max_pieces": 1,
+      "bonus_thresholds": [1],
+      "equip_limit": 1,
+      "note": "Only ONE mythic item allowed. Each mythic has a fixed slot (e.g., ring, necklace, head)."
+    },
+    "arena": {
+      "max_pieces": 2,
+      "bonus_thresholds": [1, 2],
+      "restricted_slots": "weapons_only",
+      "note": "Arena/master/vateshran weapon sets. A 2H weapon gets both bonuses (counts as 2pc). DW needs both weapons from same set for 2pc."
+    }
+  },
+
+  "bar_system": {
+    "always_active_slots": ["head", "shoulders", "chest", "hands", "belt", "legs", "feet", "necklace", "ring1", "ring2"],
+    "front_bar_only_slots": ["front_main", "front_off"],
+    "back_bar_only_slots": ["back_main", "back_off"],
+
+    "set_piece_counts_per_bar": {
+      "explanation": "On any given bar, you have 10 always-active slots + that bar's weapon slots. 2H weapons contribute 2 set pieces despite being 1 physical item.",
+
+      "dual_wield_front": {
+        "always_active": 10,
+        "front_weapons": 2,
+        "total_front": 12,
+        "note": "2 separate 1H weapons, each counts as 1 set piece"
+      },
+      "two_hand_front": {
+        "always_active": 10,
+        "front_weapons": 2,
+        "total_front": 12,
+        "note": "1 physical weapon but counts as 2 set pieces"
+      },
+      "bow_back": {
+        "always_active": 10,
+        "back_weapons": 2,
+        "total_back": 12,
+        "note": "Bow is 2H, counts as 2 set pieces"
+      }
+    }
+  },
+
+  "common_builds": {
+    "dw_bow_no_mythic": {
+      "name": "DW/Bow Standard (no mythic)",
+      "description": "Dual Wield front + Bow back. Monster + 2x 5pc sets. Both sets active on both bars.",
+      "slots": {
+        "head": "monster", "shoulders": "monster",
+        "chest": "body_set", "hands": "body_set", "belt": "body_set", "legs": "body_set", "feet": "body_set",
+        "necklace": "weapon_set", "ring1": "weapon_set", "ring2": "weapon_set",
+        "front_main": "weapon_set", "front_off": "weapon_set",
+        "back_main": "weapon_set (bow, 2H = 2pc)"
+      },
+      "front_bar": {
+        "monster": "2pc (head + shoulders)",
+        "body_set": "5pc (chest + hands + belt + legs + feet)",
+        "weapon_set": "5pc (necklace + ring1 + ring2 + 2 daggers)"
+      },
+      "back_bar": {
+        "monster": "2pc (head + shoulders)",
+        "body_set": "5pc (chest + hands + belt + legs + feet)",
+        "weapon_set": "5pc (necklace + ring1 + ring2 + bow[2pc])"
+      },
+      "note": "Both 5pc sets fully active on BOTH bars because bow counts as 2 pieces."
+    },
+
+    "dw_bow_arena_backbar": {
+      "name": "DW/Bow with Arena weapon on back bar",
+      "description": "Front bar DW from weapon_set. Back bar uses arena bow (e.g., Maelstrom Bow). Weapon_set drops to 3pc on back bar.",
+      "slots": {
+        "head": "monster", "shoulders": "monster",
+        "chest": "body_set", "hands": "body_set", "belt": "body_set", "legs": "body_set", "feet": "body_set",
+        "necklace": "weapon_set", "ring1": "weapon_set", "ring2": "weapon_set",
+        "front_main": "weapon_set", "front_off": "weapon_set",
+        "back_main": "arena_set (bow, 2H = 2pc)"
+      },
+      "front_bar": {
+        "monster": "2pc",
+        "body_set": "5pc",
+        "weapon_set": "5pc (3 jewelry + 2 daggers)"
+      },
+      "back_bar": {
+        "monster": "2pc",
+        "body_set": "5pc",
+        "weapon_set": "3pc (jewelry only — LOST 5pc bonus!)",
+        "arena_set": "2pc (bow counts as 2)"
+      },
+      "note": "Trades weapon_set 5pc on back bar for arena 2pc bonus. Common for Maelstrom Bow builds."
+    },
+
+    "dw_bow_mythic_ring": {
+      "name": "DW/Bow with Mythic Ring",
+      "description": "Mythic takes a ring slot. Rearrange to keep both 5pc sets.",
+      "slots": {
+        "head": "monster",
+        "shoulders": "body_set",
+        "chest": "body_set", "hands": "body_set", "legs": "body_set", "feet": "body_set",
+        "belt": "weapon_set",
+        "necklace": "weapon_set", "ring1": "weapon_set", "ring2": "mythic",
+        "front_main": "weapon_set", "front_off": "weapon_set",
+        "back_main": "weapon_set (bow, 2H = 2pc)"
+      },
+      "front_bar": {
+        "monster": "1pc (head only)",
+        "mythic": "1pc",
+        "body_set": "5pc (shoulders + chest + hands + legs + feet)",
+        "weapon_set": "5pc (belt + necklace + ring1 + 2 daggers)"
+      },
+      "back_bar": {
+        "monster": "1pc (head only)",
+        "mythic": "1pc",
+        "body_set": "5pc (shoulders + chest + hands + legs + feet)",
+        "weapon_set": "5pc (belt + necklace + ring1 + bow[2pc])"
+      },
+      "note": "Monster drops to 1pc. Both 5pc sets stay active on both bars. Mythic ring replaces ring2."
+    },
+
+    "dw_bow_mythic_ring_with_arena": {
+      "name": "DW/Bow with Mythic Ring + Arena back bar",
+      "description": "Mythic ring + arena bow on back bar. Weapon_set loses 5pc on back bar.",
+      "slots": {
+        "head": "monster",
+        "shoulders": "body_set",
+        "chest": "body_set", "hands": "body_set", "legs": "body_set", "feet": "body_set",
+        "belt": "weapon_set",
+        "necklace": "weapon_set", "ring1": "weapon_set", "ring2": "mythic",
+        "front_main": "weapon_set", "front_off": "weapon_set",
+        "back_main": "arena_set (bow)"
+      },
+      "front_bar": {
+        "monster": "1pc",
+        "mythic": "1pc",
+        "body_set": "5pc",
+        "weapon_set": "5pc (belt + necklace + ring1 + 2 daggers)"
+      },
+      "back_bar": {
+        "monster": "1pc",
+        "mythic": "1pc",
+        "body_set": "5pc",
+        "weapon_set": "3pc (belt + necklace + ring1)",
+        "arena_set": "2pc (bow)"
+      }
+    },
+
+    "two_hand_bow": {
+      "name": "2H/Bow (no DW)",
+      "description": "Two-handed melee front + Bow back. Same math as DW since 2H also counts as 2pc.",
+      "note": "Identical set piece math to DW builds. 2H front = 2pc, bow back = 2pc."
+    },
+
+    "staff_staff": {
+      "name": "Dual Staff (Mag DPS/Healer)",
+      "description": "Destruction staff front + Restoration/Destruction staff back.",
+      "note": "Both bars have 2H weapons (staves). Same math: 3 jewelry + staff(2pc) = 5pc on each bar."
+    }
+  },
+
+  "constraints_summary": {
+    "max_standard_sets": 2,
+    "max_monster_sets": 1,
+    "max_mythic_items": 1,
+    "max_arena_sets": "1 per bar (can have different arena sets on each bar)",
+    "total_set_pieces_per_bar": 12,
+    "valid_combinations": [
+      "2x 5pc + 1x monster 2pc = 12 pieces",
+      "2x 5pc + 1x mythic 1pc + 1x monster 1pc = 12 pieces",
+      "1x 5pc + 1x monster 2pc + 1x arena 2pc + remaining from another set = 12 pieces (on arena bar)"
+    ]
+  }
+}

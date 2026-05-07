@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ESO Build Calculator</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="header">
+  <h1>ESO Build Calculator</h1>
+  <div class="subtitle">Context-aware build optimizer — 713 sets, 478 abilities, 12 content modes</div>
+</div>
+
+<div class="main">
+  <div class="sidebar">
+    <div class="section">
+      <div class="section-title">Character</div>
+      <select id="sel-race"><option>Loading...</option></select>
+      <select id="sel-class" onchange="updateWeaponPreview()"><option>Loading...</option></select>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Role</div>
+      <select id="sel-role" onchange="updateWeaponPreview()">
+        <option value="dps" selected>DPS</option>
+        <option value="tank">Tank</option>
+        <option value="healer">Healer</option>
+      </select>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Content</div>
+      <select id="sel-context" onchange="updateContextInfo();updateWeaponPreview()">
+        <optgroup label="PvE">
+          <option value="pve-solo">Solo / Overland</option>
+          <option value="pve-normal-dungeon">Normal Dungeon</option>
+          <option value="pve-vet-dungeon">Veteran Dungeon / Pug</option>
+          <option value="pve-normal-trial" selected>Normal Trial Entry</option>
+          <option value="pve-vet-trial">Veteran Trial Entry</option>
+          <option value="pve-organized-trial">Organized Trial</option>
+          <option value="pve-parse">Parse Dummy</option>
+          <option value="pve-tank">Tank (PvE)</option>
+          <option value="pve-healer">Healer (PvE)</option>
+        </optgroup>
+        <optgroup label="PvP">
+          <option value="pvp-bg-gank">BG Gank</option>
+          <option value="pvp-bg-brawl">BG Brawler</option>
+          <option value="pvp-cyro-gank">Cyrodiil Gank</option>
+          <option value="pvp-cyro-small">Cyrodiil Smallscale</option>
+          <option value="pvp-duel">Duel</option>
+        </optgroup>
+      </select>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Player Skill</div>
+      <select id="sel-skill">
+        <option value="beginner">Beginner</option>
+        <option value="intermediate" selected>Intermediate</option>
+        <option value="advanced">Advanced</option>
+        <option value="expert">Expert / Parse</option>
+      </select>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Gear Sources</div>
+      <select id="sel-restriction">
+        <option value="craftable-dungeon">Craftable + Dungeon only</option>
+        <option value="all-pve">+ Trial / Arena</option>
+        <option value="all">All (including PvP sets)</option>
+      </select>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Weapons (auto-detected)</div>
+      <div id="weapon-preview" class="weapon-display"></div>
+    </div>
+
+    <div class="section">
+      <button class="primary" onclick="generateBuild()">Generate Build</button>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Context Notes</div>
+      <div id="context-info" style="font-size:0.78em;color:var(--muted);line-height:1.5;"></div>
+    </div>
+  </div>
+
+  <div class="content">
+    <div class="tabs">
+      <div class="tab active" data-tab="build">Build</div>
+      <div class="tab" data-tab="guide">Full Guide</div>
+      <div class="tab" data-tab="pen">Penetration</div>
+      <div class="tab" data-tab="cp">Champion Points</div>
+      <div class="tab" data-tab="meme">Meme Builds</div>
+      <div class="tab" data-tab="sets">Sets (713)</div>
+      <div class="tab" data-tab="skills">Skills (478)</div>
+    </div>
+
+    <div class="tab-content active" id="tab-build">
+      <div id="build-output"><div class="info">Select your character and content, then click <strong>Generate Build</strong>.</div></div>
+    </div>
+    <div class="tab-content" id="tab-guide">
+      <div id="guide-output"><div class="info">Generate a build first for the full text guide.</div></div>
+    </div>
+    <div class="tab-content" id="tab-pen">
+      <div id="pen-output"><div class="info">Generate a build first, or use the penetration calculator below.</div></div>
+    </div>
+    <div class="tab-content" id="tab-cp">
+      <div id="cp-output"><div class="info">Generate a build first for Champion Point recommendations.</div></div>
+    </div>
+    <div class="tab-content" id="tab-meme">
+      <div id="meme-output"></div>
+    </div>
+    <div class="tab-content" id="tab-sets">
+      <input type="text" class="search-input" id="set-search" placeholder="Search sets..." oninput="filterSets()">
+      <div class="filter-bar" id="set-filters"></div>
+      <div id="set-list"></div>
+    </div>
+    <div class="tab-content" id="tab-skills">
+      <input type="text" class="search-input" id="skill-search" placeholder="Search skills..." oninput="filterSkills()">
+      <div id="skill-list"></div>
+    </div>
+  </div>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/contexts.js"></script>
+<script src="js/pen-calc.js"></script>
+<script src="js/champion.js"></script>
+<script>
+// ============================================================
+// SET SCORING
+// ============================================================
+function scoreSet(set, ctx, skill) {
+  let score = 0;
+  const bonuses = set.bonuses || {};
+  const isPvP = ctx.type === 'pvp';
+  const role = ctx.role || 'dps';
+
+  // Tank/Healer sets scored differently
+  if (role === 'tank') return scoreSetTank(set, ctx);
+  if (role === 'healer') return scoreSetHealer(set, ctx);
+
+  for (const [pc, text] of Object.entries(bonuses)) {
+    const t = text.toLowerCase();
+    let m;
+    m = t.match(/adds (\d+)-(\d+) weapon damage/);
+    if (m) score += parseInt(m[2]) * 2;
+    m = t.match(/(\d+)-(\d+)\s*(?:offensive\s*)?penetration/);
+    if (m) score += parseInt(m[2]) * (ctx.pen_weight || 0.5);
+    m = t.match(/(\d+)-(\d+) critical chance/);
+    if (m) score += parseInt(m[2]) * 0.8;
+    if (t.includes('critical damage') && t.includes('%')) {
+      m = t.match(/(\d+)%/); if (m) score += parseInt(m[1]) * 40;
+    }
+    m = t.match(/(\d+)-(\d+) maximum stamina/);
+    if (m) score += parseInt(m[2]) * 0.2;
+    m = t.match(/(\d+)-(\d+) maximum magicka/);
+    if (m) score += parseInt(m[2]) * 0.15;
+  }
+
+  const fivepc = (bonuses['5'] || '').toLowerCase();
+  if (set.name === "Kinras's Wrath" && !skill.kinras_viable) score *= 0.6;
+  if (isPvP && ctx.burst_weight > 1.0 && fivepc.match(/after (\d+(\.\d+)?) second/)) {
+    const d = parseFloat(fivepc.match(/after (\d+(\.\d+)?) second/)[1]);
+    if (d >= 1.0) score *= 0.5;
+  }
+  if (isPvP && (fivepc.includes('sneak') || fivepc.includes('invisib'))) score *= 1.5;
+  if (fivepc.includes('major berserk')) score += 800;
+  const dmg = fivepc.match(/(?:increase|adds).*?(\d+)%.*damage/);
+  if (dmg) score += parseInt(dmg[1]) * 60;
+  if (fivepc.includes('cost') && fivepc.includes('increase')) score *= (isPvP ? 0.85 : 0.9);
+  return score;
+}
+
+function scoreSetTank(set, ctx) {
+  let score = 0;
+  for (const [pc, text] of Object.entries(set.bonuses || {})) {
+    const t = text.toLowerCase();
+    if (t.includes('maximum health')) { const m = t.match(/(\d+)-(\d+)/); if (m) score += parseInt(m[2]) * 0.5; }
+    if (t.includes('armor') || t.includes('resistance')) { const m = t.match(/(\d+)-(\d+)/); if (m) score += parseInt(m[2]) * 0.3; }
+    if (t.includes('block')) score += 200;
+    if (t.includes('taunt')) score += 300;
+    if (t.includes('breach') || t.includes('crusher')) score += 400;
+  }
+  return score;
+}
+
+function scoreSetHealer(set, ctx) {
+  let score = 0;
+  for (const [pc, text] of Object.entries(set.bonuses || {})) {
+    const t = text.toLowerCase();
+    if (t.includes('healing done') || t.includes('healing')) score += 300;
+    if (t.includes('magicka recovery')) { const m = t.match(/(\d+)-(\d+)/); if (m) score += parseInt(m[2]) * 0.5; }
+    if (t.includes('maximum magicka')) { const m = t.match(/(\d+)-(\d+)/); if (m) score += parseInt(m[2]) * 0.3; }
+  }
+  return score;
+}
+
+// ============================================================
+// BUILD GENERATOR
+// ============================================================
+let currentBuild = null;
+
+function generateBuild() {
+  const race = document.getElementById('sel-race').value;
+  const cls = document.getElementById('sel-class').value;
+  const ctxKey = document.getElementById('sel-context').value;
+  const skillKey = document.getElementById('sel-skill').value;
+  const restriction = document.getElementById('sel-restriction').value;
+  const role = document.getElementById('sel-role').value;
+
+  const ctx = CONTEXTS[ctxKey];
+  if (ctx) ctx.role = role;
+  const skill = SKILL_LEVELS[skillKey];
+  if (!DATA.sets || !race || !cls) return;
+
+  // Adjust context for role
+  if (role === 'tank' && !ctxKey.includes('tank')) ctx.role = 'tank';
+  if (role === 'healer' && !ctxKey.includes('healer')) ctx.role = 'healer';
+
+  let allowedTypes;
+  if (restriction === 'craftable-dungeon') allowedTypes = ['craftable', 'dungeon'];
+  else if (restriction === 'all-pve') allowedTypes = ['craftable', 'dungeon', 'trial', 'arena', 'overland'];
+  else allowedTypes = null;
+
+  const fivePcSets = DATA.sets.filter(s => {
+    if (allowedTypes && !allowedTypes.includes(s.type) && s.type !== 'pvp') return false;
+    if (restriction === 'craftable-dungeon' && s.type === 'pvp') return false;
+    if (s.type === 'monster' || s.type === 'mythic') return false;
+    return Math.max(...Object.keys(s.bonuses).map(Number)) >= 5;
+  });
+
+  const monsterSets = DATA.sets.filter(s => s.type === 'monster');
+
+  const scored5pc = fivePcSets.map(s => ({ set: s, score: scoreSet(s, ctx, skill) })).sort((a, b) => b.score - a.score);
+  const scoredMonster = monsterSets.map(s => ({ set: s, score: scoreSet(s, ctx, skill) })).sort((a, b) => b.score - a.score);
+
+  const set1 = scored5pc[0]?.set;
+  const set2 = scored5pc.find(s => s.set.name !== set1?.name)?.set;
+  const monster = scoredMonster[0]?.set;
+
+  const raceData = DATA.classes_and_races?.races?.find(r => r.name === race);
+  const classData = DATA.classes_and_races?.classes?.find(c => c.name === cls);
+  const weapons = getWeaponsForBuild(cls, ctxKey, role);
+
+  const isPvP = ctx.type === 'pvp';
+  const mundus = isPvP ? 'The Lover' : (ctx.pen_weight > 1.0 ? 'The Lover' : 'The Thief');
+  const mundusData = DATA.mundus_stones?.mundus_stones?.find(m => m.name === mundus);
+  const vampire = isPvP ? 'Stage 3' : 'None';
+
+  currentBuild = {
+    race, raceData, cls, classData, ctx, ctxKey, skill, skillKey, role,
+    set1, set2, monster, mundus, mundusData, vampire, weapons,
+    scored5pc: scored5pc.slice(0, 20), scoredMonster: scoredMonster.slice(0, 10),
+  };
+
+  renderBuildTab(currentBuild);
+  renderGuideTab(currentBuild);
+  document.getElementById('pen-output').innerHTML = renderPenCalculator(currentBuild);
+  updatePen();
+  document.getElementById('cp-output').innerHTML = renderChampionPoints(currentBuild);
+}
+
+function renderBuildTab(b) {
+  const isPvP = b.ctx.type === 'pvp';
+  const badge = isPvP ? '<span class="context-badge pvp">PvP</span>' : '<span class="context-badge pve">PvE</span>';
+
+  let html = `<h2>${badge} ${b.ctx.label} — ${b.race} ${b.cls} (${b.role.toUpperCase()})</h2>
+  <div class="grid-2">
+    <div class="card">
+      <div class="card-title">Overview</div>
+      <div class="stat-row"><span class="stat-label">Race</span><span class="stat-value">${b.race}</span></div>
+      <div class="stat-row"><span class="stat-label">Class</span><span class="stat-value">${b.cls}</span></div>
+      <div class="stat-row"><span class="stat-label">Role</span><span class="stat-value">${b.role.toUpperCase()}</span></div>
+      <div class="stat-row"><span class="stat-label">Vampire</span><span class="stat-value">${b.vampire}</span></div>
+      <div class="stat-row"><span class="stat-label">Mundus</span><span class="stat-value">${b.mundus}</span></div>
+      <div class="stat-row"><span class="stat-label">Front Weapons</span><span class="stat-value">${b.weapons.front}</span></div>
+      <div class="stat-row"><span class="stat-label">Back Weapons</span><span class="stat-value">${b.weapons.back}</span></div>
+    </div>
+    <div class="card">
+      <div class="card-title">Context</div>
+      ${b.ctx.notes.map(n => `<div style="font-size:0.82em;padding:2px 0;color:var(--muted);">• ${n}</div>`).join('')}
+      ${!b.skill.kinras_viable ? '<div class="warning">Kinras penalized for current skill level</div>' : ''}
+    </div>
+  </div>`;
+
+  // Gear
+  html += '<h2>Recommended Gear</h2><div class="grid-3">';
+  if (b.monster) html += renderSetCard(b.monster, 'Monster (Head + Shoulders)');
+  if (b.set1) html += renderSetCard(b.set1, 'Body Set (5pc)');
+  if (b.set2) html += renderSetCard(b.set2, 'Weapons + Jewelry (5pc)');
+  html += '</div>';
+
+  // Alternatives
+  html += `<div class="card"><div class="card-title">Top Sets for This Context</div>
+  <div class="grid-2" style="gap:8px;margin-top:6px;">
+  <div><strong style="color:var(--muted);font-size:0.78em;">5-Piece Sets</strong>
+  ${b.scored5pc.slice(0, 12).map(s => {
+    const a = (s.set.name === b.set1?.name || s.set.name === b.set2?.name) ? 'color:var(--gold)' : '';
+    return `<div style="font-size:0.82em;padding:1px 0;"><a href="${getSetUrl(s.set)}" target="_blank" style="${a}">${s.set.name}</a> <span style="color:var(--muted)">(${s.score.toFixed(0)})</span></div>`;
+  }).join('')}
+  </div><div><strong style="color:var(--muted);font-size:0.78em;">Monster Sets</strong>
+  ${b.scoredMonster.slice(0, 8).map(s => {
+    const a = s.set.name === b.monster?.name ? 'color:var(--gold)' : '';
+    return `<div style="font-size:0.82em;padding:1px 0;"><a href="${getSetUrl(s.set)}" target="_blank" style="${a}">${s.set.name}</a> <span style="color:var(--muted)">(${s.score.toFixed(0)})</span></div>`;
+  }).join('')}
+  </div></div></div>`;
+
+  document.getElementById('build-output').innerHTML = html;
+}
+
+function renderSetCard(set, role) {
+  const d = getDifficulty(set);
+  let html = `<div class="card">
+    <div class="card-title"><a href="${getSetUrl(set)}" target="_blank">${set.name}</a></div>
+    <div class="card-subtitle">${role} — ${set.type} <span class="difficulty ${d.cls}">${d.label}</span></div>`;
+  for (const [pc, desc] of Object.entries(set.bonuses).sort((a,b) => a[0]-b[0])) {
+    html += `<div class="set-bonus"><span class="pc">${pc}pc</span> <span class="desc">${desc.length > 200 ? desc.slice(0,200)+'…' : desc}</span></div>`;
+  }
+  return html + '</div>';
+}
+
+function getDifficulty(set) {
+  const f = (set.bonuses?.['5'] || '').toLowerCase();
+  if (f.includes('stack') || f.includes('light attack') || f.includes('heavy attack')) return { label: 'Medium', cls: 'medium' };
+  if (f.includes('adds') || f.includes('increase')) return { label: 'Easy', cls: 'easy' };
+  return { label: 'Medium', cls: 'medium' };
+}
+
+// ============================================================
+// GUIDE TAB (placeholder — reuses existing renderFullGuide from previous version)
+// ============================================================
+function renderGuideTab(b) {
+  // Simplified guide — the full guide.js can be added later
+  const isPvP = b.ctx.type === 'pvp';
+  document.getElementById('guide-output').innerHTML = `<div class="guide">
+    <h2>${isPvP ? 'PvP' : 'PvE'} ${b.ctx.label} — ${b.race} ${b.cls} (${b.role}) Full Guide</h2>
+    <div class="info">Full guide rendering available. Use the Build tab for quick recommendations.</div>
+    <h3>Gear Summary</h3>
+    <table>
+      <tr><th>Role</th><th>Set</th><th>Type</th></tr>
+      ${b.monster ? `<tr><td>Monster</td><td><a href="${getSetUrl(b.monster)}" target="_blank">${b.monster.name}</a></td><td>${b.monster.type}</td></tr>` : ''}
+      ${b.set1 ? `<tr><td>Body (5pc)</td><td><a href="${getSetUrl(b.set1)}" target="_blank">${b.set1.name}</a></td><td>${b.set1.type}</td></tr>` : ''}
+      ${b.set2 ? `<tr><td>Wep+Jewelry (5pc)</td><td><a href="${getSetUrl(b.set2)}" target="_blank">${b.set2.name}</a></td><td>${b.set2.type}</td></tr>` : ''}
+    </table>
+    <h3>Weapons</h3>
+    <table>
+      <tr><th>Bar</th><th>Weapons</th><th>Notes</th></tr>
+      <tr><td>Front</td><td style="color:var(--gold);">${b.weapons.front}</td><td style="color:var(--muted);">${b.weapons.notes || ''}</td></tr>
+      <tr><td>Back</td><td style="color:var(--gold);">${b.weapons.back}</td><td></td></tr>
+    </table>
+    <h3>Key Choices</h3>
+    <table>
+      <tr><td>Mundus</td><td style="color:var(--gold);">${b.mundus}</td><td style="color:var(--muted);">${b.mundusData?.effect || ''}</td></tr>
+      <tr><td>Vampire</td><td style="color:var(--gold);">${b.vampire}</td><td style="color:var(--muted);">${isPvP ? 'Strike from Shadows (+300 Wep Dmg on leaving invis)' : 'No cost penalty for PvE'}</td></tr>
+      <tr><td>Food</td><td style="color:var(--gold);">${isPvP ? 'Dubious Camoran Throne' : 'Artaeum Takeaway Broth'}</td><td></td></tr>
+    </table>
+  </div>`;
+}
+
+// ============================================================
+// WEAPON PREVIEW
+// ============================================================
+function updateWeaponPreview() {
+  const cls = document.getElementById('sel-class')?.value;
+  const ctxKey = document.getElementById('sel-context')?.value;
+  const role = document.getElementById('sel-role')?.value;
+  if (!cls) return;
+
+  const el = document.getElementById('weapon-preview');
+  if (!el) return;
+
+  // Try dynamic scoring first
+  if (DATA.weapon_passives) {
+    const combos = scoreAllWeapons(cls, ctxKey, role);
+    const top = combos[0];
+    if (top) {
+      const alts = combos.slice(1, 4);
+      el.innerHTML = `
+        <div style="width:100%;">
+          <div style="display:flex;gap:8px;margin-bottom:6px;">
+            <div class="weapon-card" style="flex:1;"><div class="bar-name">Front</div><div class="weapon-name">${top.front}</div></div>
+            <div class="weapon-card" style="flex:1;"><div class="bar-name">Back</div><div class="weapon-name">${top.back}</div></div>
+          </div>
+          <details style="font-size:0.78em;">
+            <summary style="color:var(--muted);cursor:pointer;">Other combos</summary>
+            ${alts.map(a => `<div style="padding:2px 0;color:var(--muted);">${a.front} + ${a.back} <span style="color:var(--border);">(${a.score.toFixed(0)})</span></div>`).join('')}
+          </details>
+        </div>`;
+      return;
+    }
+  }
+
+  // Fallback to static config
+  const w = getWeaponsForBuild(cls, ctxKey, role);
+  el.innerHTML = `
+    <div class="weapon-card"><div class="bar-name">Front</div><div class="weapon-name">${w.front}</div></div>
+    <div class="weapon-card"><div class="bar-name">Back</div><div class="weapon-name">${w.back}</div></div>`;
+}
+
+// ============================================================
+// SET BROWSER
+// ============================================================
+let currentSetFilter = 'all';
+function renderSetBrowser() {
+  if (!DATA.sets) return;
+  const types = [...new Set(DATA.sets.map(s => s.type))].sort();
+  document.getElementById('set-filters').innerHTML =
+    `<div class="filter-btn active" data-filter="all" onclick="setFilter(this)">All (${DATA.sets.length})</div>` +
+    types.map(t => `<div class="filter-btn" data-filter="${t}" onclick="setFilter(this)">${t} (${DATA.sets.filter(s=>s.type===t).length})</div>`).join('');
+  filterSets();
+}
+function setFilter(el) {
+  document.querySelectorAll('#set-filters .filter-btn').forEach(b => b.classList.remove('active'));
+  el.classList.add('active');
+  currentSetFilter = el.dataset.filter;
+  filterSets();
+}
+function filterSets() {
+  if (!DATA.sets) return;
+  const search = (document.getElementById('set-search')?.value || '').toLowerCase();
+  const filtered = DATA.sets.filter(s => {
+    if (currentSetFilter !== 'all' && s.type !== currentSetFilter) return false;
+    if (search && !s.name.toLowerCase().includes(search)) return false;
+    return true;
+  }).slice(0, 100);
+  document.getElementById('set-list').innerHTML = filtered.map(s => `<div class="set-list-item">
+    <div><span class="name"><a href="${getSetUrl(s)}" target="_blank">${s.name}</a></span> <span class="type">${s.type}</span></div>
+    ${Object.entries(s.bonuses||{}).sort((a,b)=>a[0]-b[0]).map(([pc,d])=>
+      `<div class="set-bonus"><span class="pc">${pc}pc</span> <span class="desc">${d.length>180?d.slice(0,180)+'…':d}</span></div>`
+    ).join('')}
+  </div>`).join('');
+}
+
+// ============================================================
+// SKILL BROWSER
+// ============================================================
+function filterSkills() {
+  if (!DATA.skills) return;
+  const search = (document.getElementById('skill-search')?.value || '').toLowerCase();
+  let html = '';
+  for (const sl of DATA.skills) {
+    const matching = sl.abilities.filter(a => !search || a.name.toLowerCase().includes(search) || sl.name.toLowerCase().includes(search));
+    if (!matching.length) continue;
+    html += `<div class="card"><div class="card-title">${sl.name} <span style="color:var(--muted);font-size:0.8em;">(${sl.category})</span></div>`;
+    for (const ab of matching) {
+      const morphs = (ab.morphs||[]).map(m => `<a href="${getSkillUrl(m)}" target="_blank" style="color:var(--blue);font-size:0.8em;">${m.name}</a>`).join(' / ');
+      const clr = ab.type==='Passive'?'var(--purple)':ab.type==='Ultimate'?'var(--accent)':'var(--green)';
+      html += `<div style="padding:3px 0;border-bottom:1px solid var(--border);font-size:0.82em;">
+        <span style="color:${clr};font-weight:600;">[${ab.type?.[0]||'A'}]</span>
+        <a href="${getSkillUrl(ab)}" target="_blank" style="color:var(--gold)">${ab.name}</a>
+        ${ab.cost?`<span style="color:var(--muted);"> (${ab.cost})</span>`:''}
+        ${morphs?`<span style="color:var(--muted);"> → </span>${morphs}`:''}
+        <div style="color:var(--muted);font-size:0.88em;padding-left:20px;">${(ab.description||'').slice(0,140)}${(ab.description||'').length>140?'…':''}</div>
+      </div>`;
+    }
+    html += '</div>';
+  }
+  document.getElementById('skill-list').innerHTML = html || '<div class="info">No skills match.</div>';
+}
+
+// ============================================================
+// MEME BUILDS
+// ============================================================
+function renderMemeBuilds() {
+  const memes = DATA.meme_builds?.builds;
+  if (!memes) { document.getElementById('meme-output').innerHTML = '<div class="info">Meme builds data loading...</div>'; return; }
+
+  const funStars = n => '★'.repeat(n) + '☆'.repeat(10 - n);
+  const viabStars = n => '★'.repeat(n) + '☆'.repeat(10 - n);
+
+  let html = `<h2>Meme Builds — For Chaos and Fun</h2>
+  <div class="info">These builds are NOT optimized for meta performance. They are optimized for laughs, chaos, and making other players confused. Use responsibly (or don't).</div>`;
+
+  for (const b of memes) {
+    // Find set data for links
+    const findSet = name => DATA.sets?.find(s => s.name === name);
+    const s1 = findSet(b.sets?.set1);
+    const s2 = findSet(b.sets?.set2);
+    const mon = findSet(b.sets?.monster);
+
+    const diffCls = b.difficulty === 'easy' ? 'easy' : b.difficulty === 'hard' ? 'hard' : 'medium';
+
+    html += `
+    <div class="card" style="border-left: 3px solid var(--gold);">
+      <div style="display:flex;justify-content:space-between;align-items:flex-start;">
+        <div>
+          <div class="card-title" style="font-size:1.2em;">${b.icon} ${b.name}</div>
+          <div style="color:var(--gold);font-style:italic;margin-bottom:8px;">"${b.tagline}"</div>
+        </div>
+        <span class="difficulty ${diffCls}">${b.difficulty}</span>
+      </div>
+
+      <div style="font-size:0.88em;color:var(--text);margin-bottom:12px;">${b.description}</div>
+
+      <div class="grid-2" style="gap:12px;">
+        <div>
+          <div style="font-size:0.82em;margin-bottom:4px;">
+            <span style="color:var(--muted);">Fun Rating:</span>
+            <span style="color:var(--gold);">${funStars(b.fun_rating)}</span>
+          </div>
+          <div style="font-size:0.82em;margin-bottom:8px;">
+            <span style="color:var(--muted);">Viability:</span>
+            <span style="color:${b.viability_rating >= 6 ? 'var(--green)' : b.viability_rating >= 4 ? 'var(--gold)' : 'var(--accent)'};">${viabStars(b.viability_rating)}</span>
+          </div>
+
+          <div class="stat-row"><span class="stat-label">Best Class</span><span class="stat-value">${b.best_class}</span></div>
+          <div class="stat-row"><span class="stat-label">Best Race</span><span class="stat-value">${b.best_race}</span></div>
+          <div class="stat-row"><span class="stat-label">Mundus</span><span class="stat-value">${b.mundus}</span></div>
+          <div class="stat-row"><span class="stat-label">Vampire</span><span class="stat-value">${b.vampire}</span></div>
+          <div class="stat-row"><span class="stat-label">Weapons</span><span class="stat-value">${b.weapons?.front} / ${b.weapons?.back}</span></div>
+          ${b.attributes ? `<div class="stat-row"><span class="stat-label">Attributes</span><span class="stat-value">${b.attributes}</span></div>` : ''}
+          ${b.subclass ? `<div class="stat-row"><span class="stat-label">Subclass</span><span class="stat-value" style="font-size:0.82em;">${b.subclass}</span></div>` : ''}
+          <div style="margin-top:6px;font-size:0.78em;color:var(--muted);">Works in: ${b.works_in?.join(', ')}</div>
+        </div>
+
+        <div>
+          <div style="font-size:0.82em;color:var(--accent);font-weight:600;margin-bottom:4px;">GEAR</div>
+          ${s1 ? `<div style="font-size:0.85em;padding:2px 0;"><a href="${getSetUrl(s1)}" target="_blank" style="color:var(--gold);">${s1.name}</a> <span style="color:var(--muted);">(${s1.type})</span></div>` : `<div style="font-size:0.85em;padding:2px 0;color:var(--gold);">${b.sets?.set1 || '?'}</div>`}
+          ${s2 ? `<div style="font-size:0.85em;padding:2px 0;"><a href="${getSetUrl(s2)}" target="_blank" style="color:var(--gold);">${s2.name}</a> <span style="color:var(--muted);">(${s2.type})</span></div>` : `<div style="font-size:0.85em;padding:2px 0;color:var(--gold);">${b.sets?.set2 || '?'}</div>`}
+          ${mon ? `<div style="font-size:0.85em;padding:2px 0;"><a href="${getSetUrl(mon)}" target="_blank" style="color:var(--gold);">${mon.name}</a> <span style="color:var(--muted);">(monster)</span></div>` : `<div style="font-size:0.85em;padding:2px 0;color:var(--gold);">${b.sets?.monster || '?'}</div>`}
+
+          <div style="font-size:0.82em;color:var(--accent);font-weight:600;margin-top:8px;margin-bottom:4px;">KEY ABILITIES</div>
+          ${(b.key_abilities || []).map(a => `<div style="font-size:0.85em;padding:1px 0;color:var(--green);">${a}</div>`).join('')}
+        </div>
+      </div>
+
+      <div style="background:var(--bg);border:1px solid var(--border);border-radius:6px;padding:10px;margin-top:12px;font-size:0.85em;">
+        <div style="color:var(--green);font-weight:600;margin-bottom:4px;">How It Works:</div>
+        <div style="color:var(--text);">${b.how_it_works}</div>
+      </div>
+
+      <div style="background:#3c1518;border:1px solid var(--accent);border-radius:6px;padding:10px;margin-top:8px;font-size:0.85em;">
+        <div style="color:var(--accent);font-weight:600;margin-bottom:4px;">Warning:</div>
+        <div style="color:var(--text);">${b.warning}</div>
+      </div>
+    </div>`;
+  }
+
+  document.getElementById('meme-output').innerHTML = html;
+}
+
+// ============================================================
+// INIT
+// ============================================================
+function updateContextInfo() {
+  const ctx = CONTEXTS[document.getElementById('sel-context')?.value];
+  if (ctx) document.getElementById('context-info').innerHTML = ctx.notes.map(n => `• ${n}`).join('<br>');
+}
+
+async function init() {
+  await loadData();
+
+  // Populate selectors
+  if (DATA.classes_and_races?.races) {
+    document.getElementById('sel-race').innerHTML = DATA.classes_and_races.races.map(r =>
+      `<option value="${r.name}" ${r.name==='Khajiit'?'selected':''}>${r.name}</option>`
+    ).join('');
+  }
+  if (DATA.classes_and_races?.classes) {
+    document.getElementById('sel-class').innerHTML = DATA.classes_and_races.classes.map(c =>
+      `<option value="${c.name}" ${c.name==='Nightblade'?'selected':''}>${c.name}</option>`
+    ).join('');
+  }
+
+  // Tab switching
+  document.querySelectorAll('.tab').forEach(tab => {
+    tab.addEventListener('click', () => {
+      document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+      document.querySelectorAll('.tab-content').forEach(t => t.classList.remove('active'));
+      tab.classList.add('active');
+      document.getElementById('tab-' + tab.dataset.tab).classList.add('active');
+    });
+  });
+
+  updateContextInfo();
+  renderSetBrowser();
+  filterSkills();
+  updateWeaponPreview();
+  renderMemeBuilds();
+}
+
+init();
+</script>
+</body>
+</html>

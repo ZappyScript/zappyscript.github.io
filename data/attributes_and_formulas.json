@@ -1,0 +1,308 @@
+{
+  "attribute_points": {
+    "total_points": 64,
+    "per_point": {
+      "health": 122,
+      "magicka": 111,
+      "stamina": 111
+    },
+    "base_stats_cp160": {
+      "health": 16000,
+      "magicka": 12000,
+      "stamina": 12000,
+      "note": "Level 50 / CP160 base before any attribute points, gear, buffs, or passives"
+    },
+    "formulas": {
+      "health": "Health = (300 * Level + 1000 + 122 * Points + flat_bonuses) * (1 + pct_bonuses)",
+      "magicka": "Magicka = (220 * Level + 1000 + 111 * Points + flat_bonuses) * (1 + pct_bonuses)",
+      "stamina": "Stamina = (220 * Level + 1000 + 111 * Points + flat_bonuses) * (1 + pct_bonuses)"
+    },
+    "examples": {
+      "all_64_health": { "health": 23808, "magicka": 12000, "stamina": 12000 },
+      "all_64_magicka": { "health": 16000, "magicka": 19104, "stamina": 12000 },
+      "all_64_stamina": { "health": 16000, "magicka": 12000, "stamina": 19104 }
+    }
+  },
+
+  "damage_formula": {
+    "tooltip": {
+      "formula": "Tooltip = SkillCoeff_Resource * Max(MaxMagicka, MaxStamina) + SkillCoeff_Damage * Max(WeaponDamage, SpellDamage) + FlatDamageAmps",
+      "resource_to_damage_ratio": 10.5,
+      "note": "Each skill has two coefficients. The ratio between them is ~10.5:1, meaning 10.5 points of Max Resource ≈ 1 point of Weapon/Spell Damage for tooltip purposes.",
+      "example": {
+        "skill": "Funnel Health",
+        "coeff_resource": 0.0961044,
+        "coeff_damage": 1.00801,
+        "ratio": 10.49
+      },
+      "hybridization": "Since Update 28, abilities use the HIGHER of Weapon Damage / Spell Damage and the HIGHER of Max Magicka / Max Stamina, regardless of the ability's original resource type."
+    },
+
+    "full_pipeline": {
+      "formula_pve": "FinalDamage = Tooltip * (1 + CritChance * CritBonus) * (1 + DamageDone) * ArmorMitigation * (1 + DamageTaken)",
+      "formula_pvp": "FinalDamage = Tooltip * (1 + CritChance * CritBonus) * (1 + DamageDone) * BattleSpirit * ArmorMitigation * (1 + DamageTaken)",
+      "steps_pve": [
+        "1. Calculate Tooltip from skill coefficients + stats",
+        "2. Apply average critical bonus: * (1 + CritChance * (CritDmgBonus - CritResist))",
+        "3. Apply Damage Done modifiers (additive): * (1 + sum_of_all_damage_done_pct)",
+        "4. Apply Armor Mitigation: * (1 - EffectiveResistance / Divisor)",
+        "5. Apply Damage Taken modifiers on target: * (1 + sum_of_damage_taken_pct)"
+      ],
+      "steps_pvp": [
+        "1. Calculate Tooltip from skill coefficients + stats",
+        "2. Apply average critical bonus: * (1 + CritChance * (CritDmgBonus - CritResist))",
+        "3. Apply Damage Done modifiers (additive): * (1 + sum_of_all_damage_done_pct)",
+        "4. Apply Battle Spirit: * 0.50 (mandatory 50% damage reduction in all PvP)",
+        "5. Apply Armor Mitigation: * (1 - EffectiveResistance / 66000)",
+        "6. Apply Damage Taken modifiers on target: * (1 + sum_of_damage_taken_pct)",
+        "7. Target crit resistance further reduces crit bonus portion"
+      ]
+    },
+
+    "average_critical": {
+      "formula": "AvgCritMultiplier = 1 + CritChance * (CritDamageBonus - CritResistance)",
+      "base_crit_damage_bonus": 0.50,
+      "crit_damage_cap": 1.25,
+      "crit_chance_formula": "CritChance = min(1.0, 0.10 + CritRating / 21912)",
+      "crit_rating_for_100pct": 19721,
+      "crit_resistance_conversion": "CritResist / 66 = pct reduction at CP160"
+    },
+
+    "armor_mitigation": {
+      "formula_pve": "Mitigation = 1 - max(0, TargetResistance - FlatPenetration) / 50000",
+      "formula_pvp": "Mitigation = 1 - max(0, TargetResistance - FlatPenetration) / 66000",
+      "typical_pve_boss_resistance": 18200,
+      "player_resistance_cap": 33000,
+      "npc_resistance_cap": 25000,
+      "notes": [
+        "Penetration reduces target resistance before dividing",
+        "Cannot reduce effective resistance below 0 (no negative mitigation)",
+        "33000 resistance = 50% mitigation in PvP (33000/66000)",
+        "18200 boss resistance with 0 pen = 36.4% mitigation (18200/50000)"
+      ]
+    },
+
+    "battle_spirit": {
+      "description": "Mandatory PvP buff applied to ALL players in Cyrodiil, Battlegrounds, and dueling. Cannot be disabled.",
+      "effects": {
+        "max_health_bonus": 5000,
+        "damage_taken_reduction_pct": 50,
+        "healing_received_reduction_pct": 50,
+        "damage_shield_strength_reduction_pct": 50,
+        "ability_range_bonus_meters": 8,
+        "ability_range_bonus_condition": "Only for abilities with 28m+ range, only in Cyrodiil"
+      },
+      "impact_on_calculations": [
+        "ALL damage dealt to players is halved by Battle Spirit before any other mitigation",
+        "Healing received is halved — sustain/healing builds are less effective",
+        "Damage shields absorb 50% less — shield stacking is weaker",
+        "The +5000 Max Health makes players tankier on top of the 50% damage reduction",
+        "A PvE tooltip of 10,000 damage becomes ~5,000 before resistance/crit-resist in PvP",
+        "This is THE reason PvP burst builds need extreme stat stacking to kill"
+      ],
+      "formula_placement": "Battle Spirit applies AFTER tooltip and damage done modifiers, BEFORE armor mitigation. Effective PvP formula: FinalDamage = Tooltip * DamageDone * 0.50 * ArmorMitigation * DamageTaken"
+    },
+
+    "damage_done_modifiers": {
+      "stacking": "All damage done % bonuses are ADDITIVE with each other",
+      "common_sources": {
+        "Minor Berserk": 5,
+        "Major Berserk": 10,
+        "Minor Slayer": 5,
+        "Empower": "40% increase to next Light/Heavy attack only",
+        "CP passives": "varies",
+        "Class/weapon passives": "varies"
+      }
+    },
+
+    "damage_taken_modifiers": {
+      "stacking": "Damage taken modifiers are ADDITIVE with each other, then MULTIPLICATIVE with damage done",
+      "common_sources": {
+        "Minor Vulnerability": 8,
+        "Major Vulnerability": 10,
+        "Off Balance (heavy attacks)": 70
+      }
+    }
+  },
+
+  "base_weapon_damage_cp160": {
+    "staves": 1335,
+    "bows": 1335,
+    "two_handed_melee": 1571,
+    "one_handed": 1331,
+    "dual_wield_combined": 1682,
+    "dual_wield_note": "Main hand full value + off-hand at ~26% = combined ~1682"
+  },
+
+  "recovery": {
+    "base_values": {
+      "health_recovery": 309,
+      "magicka_recovery": 514,
+      "stamina_recovery": 514
+    },
+    "tick_interval_seconds": 2,
+    "formula": "Recovery = (Base + FlatBonuses) * (1 + PctBonuses)"
+  },
+
+  "heavy_attack_restore": {
+    "values_cp160": {
+      "bow": 2724,
+      "two_handed": 2426,
+      "dual_wield": 2426,
+      "one_hand_shield": 2426,
+      "inferno_staff": 2426,
+      "ice_staff": 2426,
+      "lightning_staff": 3633,
+      "restoration_staff": 2426
+    },
+    "off_balance_bonus": 1.0,
+    "note": "Lightning staff restores more. Off-balance targets grant 100% more restore."
+  },
+
+  "status_effect_proc_rates": {
+    "weapon_enchants": 20,
+    "single_target_abilities": 10,
+    "aoe_abilities": 5,
+    "dot_abilities": 3,
+    "aoe_dot_abilities": 1,
+    "note_percent": "Base percentage chance per hit. Destruction Staff passive doubles chance. Charged trait increases chance."
+  },
+
+  "major_minor_buffs": {
+    "offensive": {
+      "Major Brutality": { "effect": "Increases Weapon Damage by 20%", "type": "percent" },
+      "Major Sorcery": { "effect": "Increases Spell Damage by 20%", "type": "percent" },
+      "Minor Brutality": { "effect": "Increases Weapon Damage by 10%", "type": "percent" },
+      "Minor Sorcery": { "effect": "Increases Spell Damage by 10%", "type": "percent" },
+      "Major Savagery": { "effect": "Increases Weapon Critical by 2629", "type": "flat" },
+      "Major Prophecy": { "effect": "Increases Spell Critical by 2629", "type": "flat" },
+      "Minor Savagery": { "effect": "Increases Weapon Critical by 1314", "type": "flat" },
+      "Minor Prophecy": { "effect": "Increases Spell Critical by 1314", "type": "flat" },
+      "Major Berserk": { "effect": "Increases damage done by 10%", "type": "damage_done" },
+      "Minor Berserk": { "effect": "Increases damage done by 5%", "type": "damage_done" },
+      "Minor Slayer": { "effect": "Increases damage to dungeon/trial/arena monsters by 5%", "type": "damage_done" },
+      "Major Slayer": { "effect": "Increases damage to dungeon/trial/arena monsters by 10%", "type": "damage_done" },
+      "Empower": { "effect": "Next Light/Heavy Attack deals 40% more damage", "type": "special" },
+      "Minor Force": { "effect": "Increases Critical Damage by 10%", "type": "crit_damage" },
+      "Major Force": { "effect": "Increases Critical Damage by 20%", "type": "crit_damage" }
+    },
+    "debuffs_on_enemy": {
+      "Major Breach": { "effect": "Reduces Phys+Spell Resistance by 5948", "type": "flat_pen" },
+      "Minor Breach": { "effect": "Reduces Phys+Spell Resistance by 2974", "type": "flat_pen" },
+      "Major Vulnerability": { "effect": "Increases damage taken by 10%", "type": "damage_taken" },
+      "Minor Vulnerability": { "effect": "Increases damage taken by 8%", "type": "damage_taken" },
+      "Major Maim": { "effect": "Reduces damage done by 10%", "type": "damage_done_reduction" },
+      "Minor Maim": { "effect": "Reduces damage done by 5%", "type": "damage_done_reduction" },
+      "Minor Brittle": { "effect": "Increases Critical Damage taken by 10%", "type": "crit_taken" },
+      "Off Balance": { "effect": "Heavy attacks deal 70% more damage and restore 70% more resources", "type": "special" }
+    },
+    "defensive": {
+      "Major Resolve": { "effect": "Increases Phys+Spell Resistance by 5948", "type": "flat" },
+      "Minor Resolve": { "effect": "Increases Phys+Spell Resistance by 2974", "type": "flat" },
+      "Major Protection": { "effect": "Reduces damage taken by 10%", "type": "percent" },
+      "Minor Protection": { "effect": "Reduces damage taken by 5%", "type": "percent" },
+      "Major Evasion": { "effect": "Reduces AoE damage taken by 20%", "type": "percent" },
+      "Minor Evasion": { "effect": "Reduces AoE damage taken by 5%", "type": "percent" },
+      "Major Mending": { "effect": "Increases healing done by 16%", "type": "percent" },
+      "Minor Mending": { "effect": "Increases healing done by 8%", "type": "percent" },
+      "Major Vitality": { "effect": "Increases healing received by 16%", "type": "percent" },
+      "Minor Vitality": { "effect": "Increases healing received by 8%", "type": "percent" }
+    },
+    "sustain": {
+      "Major Intellect": { "effect": "Increases Magicka Recovery by 20%", "type": "percent" },
+      "Minor Intellect": { "effect": "Increases Magicka Recovery by 15%", "type": "percent" },
+      "Major Endurance": { "effect": "Increases Stamina Recovery by 20%", "type": "percent" },
+      "Minor Endurance": { "effect": "Increases Stamina Recovery by 15%", "type": "percent" },
+      "Major Heroism": { "effect": "Generates 3 Ultimate every 1.5 seconds", "type": "flat" },
+      "Minor Heroism": { "effect": "Generates 1 Ultimate every 1.5 seconds", "type": "flat" }
+    }
+  },
+
+  "vampire": {
+    "description": "Vampirism is an optional permanent character state with 4 stages. Higher stages unlock stronger passives but incur harsher penalties. Feeding advances your stage; going 4 hours without feeding reduces it by 1.",
+    "stages": {
+      "1": {
+        "health_recovery_reduction_pct": 10,
+        "fire_damage_taken_increase_pct": 5,
+        "regular_ability_cost_increase_pct": 3,
+        "vampire_ability_cost_reduction_pct": 6,
+        "passives_active": ["Dark Stalker"],
+        "note": "Minimal penalties. Dark Stalker alone is valuable for stealth builds."
+      },
+      "2": {
+        "health_recovery_reduction_pct": 30,
+        "fire_damage_taken_increase_pct": 8,
+        "regular_ability_cost_increase_pct": 5,
+        "vampire_ability_cost_reduction_pct": 10,
+        "passives_active": ["Dark Stalker", "Strike from the Shadows"],
+        "note": "Strike from the Shadows unlocks. Moderate penalties."
+      },
+      "3": {
+        "health_recovery_reduction_pct": 60,
+        "fire_damage_taken_increase_pct": 13,
+        "regular_ability_cost_increase_pct": 8,
+        "vampire_ability_cost_reduction_pct": 16,
+        "passives_active": ["Dark Stalker", "Strike from the Shadows", "Undeath"],
+        "note": "Recommended for PvP burst builds. All three key passives active. Health recovery is badly hurt but manageable with healing abilities."
+      },
+      "4": {
+        "health_recovery_reduction_pct": 100,
+        "fire_damage_taken_increase_pct": 20,
+        "regular_ability_cost_increase_pct": 12,
+        "vampire_ability_cost_reduction_pct": 24,
+        "passives_active": ["Dark Stalker", "Strike from the Shadows", "Undeath", "Unnatural Movement"],
+        "note": "Maximum passives but zero health recovery, +20% fire damage taken, and +12% ability costs. Only for dedicated gank-and-vanish playstyles."
+      }
+    },
+    "passives": {
+      "Dark Stalker": {
+        "stage_required": 1,
+        "effect": "Ignore the Movement Speed penalty of Sneak. Decreases the time it takes to enter Sneak by 50%.",
+        "pvp_value": "Huge for ganking. Sneak approach is faster and smoother. Pairs with Shadowy Disguise for quick re-stealth."
+      },
+      "Strike from the Shadows": {
+        "stage_required": 2,
+        "effect": "When you leave Sneak, invisibility, or Mist Form, your Weapon Damage and Spell Damage is increased by 300 for 6 seconds.",
+        "pvp_value": "Core burst passive. +300 Weapon/Spell Damage when breaking cloak covers your entire burst window. Stacks with all other weapon damage sources multiplicatively through percentage buffs.",
+        "damage_formula_impact": {
+          "flat_weapon_damage_bonus": 300,
+          "duration_seconds": 6,
+          "triggers": ["Leaving Sneak", "Shadowy Disguise ending/attacking", "Mist Form ending"],
+          "note": "At 1.36x total % weapon damage buffs (Major Brutality + FG Slayer + Medium Agility), 300 becomes ~408 effective weapon damage. Adds roughly 2,000 damage to a full PvP burst combo."
+        }
+      },
+      "Undeath": {
+        "stage_required": 3,
+        "effect": "Reduces your damage taken by up to 15-30% based on your missing Health.",
+        "note": "UESP reports up to 30%, skill tooltip may show 15%. Value may vary by update. Scales linearly — more missing health = more reduction.",
+        "pvp_value": "Defensive safety net. When you take a big hit and drop low, subsequent damage is reduced. Helps survive counter-burst while resetting with cloak."
+      },
+      "Unnatural Movement": {
+        "stage_required": 4,
+        "effect": "Reduces the cost of Sprint by 50%. If you continuously Sprint for 3 seconds you automatically become invisible.",
+        "pvp_value": "Strong escape tool. Free invisibility from sprinting. But Stage 4 penalties (+20% fire, +12% ability costs, 0 health recovery) are severe."
+      }
+    },
+    "stage_management": {
+      "advancing": "Feeding on an NPC advances you by 1 stage. Lasts 4 hours per feed, stackable.",
+      "declining": "Go 4 hours without feeding to lose 1 stage.",
+      "shortcuts": {
+        "Corrupting Bloody Mara": "Drink to jump directly to Stage 4.",
+        "Purifying Bloody Mara": "Drink to reduce by 1 stage.",
+        "Armory Station": "Loading a non-vampire armory build resets to Stage 1."
+      }
+    },
+    "build_recommendations": {
+      "stage_1_use_case": "Stealth convenience only. Dark Stalker for sneaking. Minimal penalties.",
+      "stage_2_use_case": "Minimum for burst builds. Strike from the Shadows is the key damage passive. Low penalties.",
+      "stage_3_use_case": "Best balance for PvP. All three combat-relevant passives. -60% health recovery hurts but healable. +13% fire taken is manageable. +8% ability cost is noticeable for sustain.",
+      "stage_4_use_case": "Pure gank specialist. Free sprint-invis is amazing for escape but 0 health recovery and +20% fire damage makes extended fights very dangerous. Dragonknights will melt you.",
+      "recommended_pvp_burst": 3
+    },
+    "interaction_with_damage_formula": {
+      "fire_weakness": "The fire damage taken increase is ADDITIVE with other damage taken modifiers. A DK hitting you with flame abilities at Stage 3 deals 13% more fire damage to you.",
+      "ability_cost_increase": "The regular ability cost increase stacks with other cost modifiers. NMA's +5% cost increase + Stage 3's +8% = +13% total ability cost increase. Impacts sustain significantly.",
+      "strike_from_shadows_in_pipeline": "Strike from the Shadows' +300 Weapon/Spell Damage is a flat bonus applied BEFORE percentage modifiers (Major Brutality, Medium Armor Agility, FG Slayer). This means it is amplified by all your % weapon damage buffs."
+    }
+  }
+}

@@ -1,0 +1,92 @@
+== Warfare (Blue / Mage) ==
+The Warfare tree grants you bonuses related to dealing damage.
+
+=== Base Perks ===
+| Name                 | Effect                                          | Cost/Stage | Stages |
+|----------------------|-------------------------------------------------|------------|--------|
+| Eldritch Insight     | Grants 260 Max Magicka per stage.               | 10         | 2      |
+| Precision            | Grants 160 Critical Chance per stage.            | 10         | 2      |
+| Tireless Discipline  | Grants 260 Max Stamina per stage.               | 10         | 2      |
+
+=== Base Active Perks ===
+| Name                 | Effect                                                    | Cost/Stage | Stages |
+|----------------------|-----------------------------------------------------------|------------|--------|
+| Endless Endurance    | Increase your Max Stamina by 26 per stage.                | 1          | 50     |
+| Untamed Aggression   | Increase your Weapon and Spell damage by 3 per stage.     | 1          | 50     |
+| Arcane Supremacy     | Increases Max Magicka by 26 per stage.                    | 1          | 50     |
+
+=== Active (Slottable) Perks ===
+| Name                 | Effect                                                                                                                                              | Cost/Stage | Stages |
+|----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|------------|--------|
+| Focused Mending      | Increases your Healing Done with single target heals by 2% per stage.                                                                               | 10         | 5      |
+| Swift Renewal        | Increases your Healing Done with healing over time effects by 2% per stage.                                                                          | 10         | 5      |
+| Soothing Tide        | Increases your Healing Done by area of effect heals by 2% per stage.                                                                                | 10         | 5      |
+| Cleansing Revival    | Healing a target under 25% Health removes all harmful effects from them. Once every 24 seconds.                                                      | 50         | 1      |
+| Rejuvenator          | Grants 41 Weapon and Spell Damage to your healing abilities per stage.                                                                               | 10         | 5      |
+| Foresight            | After you drink a potion, the cost of your Magicka and Stamina healing abilities used within 6 seconds are reduced by 75%.                           | 50         | 1      |
+| Reaving Blows        | When you deal Direct Damage you heal for 7% of the damage done.                                                                                     | 50         | 1      |
+| Wrathful Strikes     | Grants 41 Weapon and Spell Damage to your damaging abilities per stage.                                                                              | 10         | 5      |
+| Occult Overload      | Whenever you kill an enemy under the effect of a status effect, they explode for 2560 Oblivion Damage per stage to enemies in 4 meter radius.        | 10         | 5      |
+| Backstabber          | Increases your Critical Damage done by 2% per stage against enemies you are flanking.                                                                | 10         | 5      |
+| Fighting Finesse     | Increases your Critical Damage and Critical Healing done by 4% per stage.                                                                            | 25         | 2      |
+| Deadly Aim           | Increases your damage done with single target attacks by 3% per stage.                                                                               | 25         | 2      |
+| Thaumaturge          | Increases your damage done with damage over time effects by 3% per stage.                                                                            | 25         | 2      |
+| Master-at-Arms       | Increases your damage done with direct damage attacks by 3% per stage.                                                                               | 25         | 2      |
+| Biting Aura          | Increases your damage done with area of effect attacks by 3% per stage.                                                                              | 25         | 2      |
+| Duelist's Rebuff     | Reduces your damage taken by single target attacks by 3% per stage.                                                                                  | 25         | 2      |
+| Unassailable         | Reduces your damage taken by area of effect attacks by 3% per stage.                                                                                 | 25         | 2      |
+| Enduring Resolve     | Reduces your damage taken by damage over time attacks by 3% per stage.                                                                               | 25         | 2      |
+| Riposte              | When you block an attack from an enemy within 7 meters, your next direct damage attack within 5 seconds deals 33% additional damage. Once every 5s.  | 50         | 1      |
+| Bulwark              | While you have a Shield or Frost Staff equipped, your Spell and Physical Resistance is increased by 1900.                                            | 50         | 1      |
+| Last Stand           | When you take damage below 20% Health you gain Major Heroism, granting 3 Ultimate every 1.5 seconds for 9 seconds. Once every 9 seconds.             | 50         | 1      |
+| Reinforced           | When you begin Bracing, you gain a damage shield that absorbs 5140 damage for 3 seconds. Once every 10 seconds.                                      | 50         | 1      |
+| Cutting Defense      | You deal 504 Magic Damage to attackers whenever they damage you with a Direct Damage attack within 7 meters. Scales off higher of Phys/Spell Resist. | 50         | 1      |
+
+=== Subconstellation: Mastered Curation (Healing/Support) ===
+
+==== Passive Perks ====
+| Name                 | Effect                                                    | Cost/Stage | Stages |
+|----------------------|-----------------------------------------------------------|------------|--------|
+| Blessed              | Increases your Healing Done by 1% per stage.              | 10         | 2      |
+
+==== Active Perks ====
+| Name                   | Effect                                                                                                                                                                          | Cost/Stage | Stages |
+|------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|--------|
+| Enlivening Overflow    | Overhealing yourself or an ally grants them Health, Magicka, and Stamina Recovery equal to .5% of your Max Magicka, up to a cap of 150, for 6 seconds. Once every 12s per target. | 50         | 1      |
+| From the Brink         | Whenever you heal yourself or an ally under 25% Health, you grant them a damage shield that absorbs up to 2200 damage per stage, for 6 seconds. Once every 30s per target.       | 10         | 5      |
+| Salve of Renewal       | Whenever you remove a harmful effect from yourself or an ally, sanctify the ground beneath and heal them and allies within 8 meters for 1318 Health per stage. Once every 10s.    | 10         | 5      |
+| Hope Infusion          | Healing yourself or an ally under 50% Health grants them Minor Heroism for 1 second for every 300 Magicka Recovery you have. Once every 10s per target.                           | 50         | 1      |
+
+=== Subconstellation: Staving Death (Damage Resistance) ===
+
+==== Passive Perks ====
+| Name                 | Effect                                                                                                    | Cost/Stage | Stages |
+|----------------------|-----------------------------------------------------------------------------------------------------------|------------|--------|
+| Quick Recovery       | Increases your Healing Taken by 1% per stage.                                                             | 10         | 2      |
+| Hardy                | Reduces the damage you take from Martial attacks by 1% per stage. Affects Physical, Poison, Disease, Bleed. | 10         | 2      |
+| Elemental Aegis      | Reduces the damage you take from Magical attacks by 1% per stage. Affects Magic, Flame, Frost, Shock.      | 10         | 2      |
+| Preparation          | Reduces your damage taken from non-player attacks by 5% per stage.                                        | 10         | 2      |
+
+==== Active Perks ====
+| Name                 | Effect                                                               | Cost/Stage | Stages |
+|----------------------|----------------------------------------------------------------------|------------|--------|
+| Resilience           | Grants 132 Critical Resistance per stage.                            | 10         | 5      |
+| Ironclad             | Reduces your damage taken by direct damage attacks by 3% per stage.  | 25         | 2      |
+
+=== Subconstellation: Extended Might (Damage/Penetration) ===
+
+==== Passive Perks ====
+| Name                 | Effect                                                                                    | Cost/Stage | Stages |
+|----------------------|-------------------------------------------------------------------------------------------|------------|--------|
+| Piercing             | Grants 350 Offensive Penetration per stage.                                               | 10         | 2      |
+| Flawless Ritual      | Increases your chance to apply a Magical status effect by 30% per stage.                  | 20         | 2      |
+| War Mage             | Grants 100 Weapon and Spell Damage to Magical attacks. Affects Magic, Flame, Frost, Shock. | 30         | 1      |
+| Battle Mastery       | Increases your chance to apply a Martial status effect by 30% per stage.                  | 20         | 2      |
+| Mighty               | Grants 100 Weapon and Spell Damage to Martial attacks. Affects Physical, Poison, Disease, Bleed. | 30    | 1      |
+
+==== Active Perks ====
+| Name                 | Effect                                                                                 | Cost/Stage | Stages |
+|----------------------|----------------------------------------------------------------------------------------|------------|--------|
+| Weapons Expert       | Increases your damage done with Light and Heavy Attacks by 3% per stage.               | 10         | 5      |
+| Force of Nature      | Increases your Offensive Penetration by 660 for every status effect your target has.   | 50         | 1      |
+| Exploiter            | Increases your damage done against Off Balance enemies by 2% per stage.                | 10         | 5      |
