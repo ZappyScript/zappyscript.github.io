@@ -14,7 +14,7 @@ async function loadData() {
 
   const promises = files.map(async f => {
     try {
-      const resp = await fetch(`../data/${f}.json`);
+      const resp = await fetch(`data/${f}.json`);
       if (resp.ok) DATA[f] = await resp.json();
       else console.warn(`${f}.json not found (${resp.status})`);
     } catch (e) {
